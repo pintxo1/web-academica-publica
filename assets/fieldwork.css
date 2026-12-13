@@ -1,0 +1,133 @@
+/* Shared editorial identity, with an independent, isolated map workspace. */
+.fieldwork{padding-top:clamp(20px,3vw,40px);padding-bottom:32px}
+.fieldwork .portfolio-body{max-width:none;min-width:0}
+.fieldwork .portfolio-kicker{margin:0 0 7px}
+.fieldwork h1{font-size:clamp(28px,3.3vw,46px);margin:0 0 5px}
+.fieldwork .portfolio-lead{font-size:clamp(14px,1.3vw,17px);max-width:95ch;margin:0 0 14px;letter-spacing:normal}
+.fieldwork-bar{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.fieldwork .fieldwork-bar h2{font-size:21px;margin:0}
+.fieldwork-bar span{color:#555;font-size:12px}
+.fieldwork .fieldwork-notice{font-size:12px;max-width:none;color:#555;margin:0 0 6px}
+.fieldwork-frame{display:block;width:100%;height:75vh;height:75dvh;min-height:440px;max-height:1100px;border:1px solid #d5d9e3;background:#fff}
+.fieldwork-overview{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(16px,3vw,42px);align-items:start}
+.fieldwork-motif{padding:16px;background:#f5f6fa;color:var(--accent);min-width:0}
+.fieldwork-motif svg{display:block;width:100%;height:clamp(130px,24vw,260px)}
+.fieldwork-motif p{color:#333;max-width:none;margin:8px 0 0}
+.fieldwork-reading{min-width:0}
+.fieldwork-reading h3{margin:0 0 8px;color:var(--accent);font-weight:500;font-size:18px}
+.fieldwork-reading a,.fieldwork-guide summary,.fieldwork-back a{color:var(--accent);min-height:44px;display:inline-flex;align-items:center;font-size:14px}
+.fieldwork-guide{margin-top:12px}
+.fieldwork-guide summary{display:list-item;cursor:pointer;padding:9px 0}
+.fieldwork-guide summary:focus-visible{outline:2px solid var(--accent)}
+.fieldwork .fieldwork-back{margin-top:6px}
+@media(max-width:720px){.fieldwork-overview{grid-template-columns:1fr}.fieldwork-frame{height:76dvh;min-height:420px}.fieldwork .portfolio-lead{margin-bottom:10px}}
+@media(max-height:500px) and (orientation:landscape){.fieldwork-frame{height:90dvh;min-height:300px}}
+.fieldwork .fieldwork-source{font-size:12px;color:#555;max-width:none;margin:8px 0}.fieldwork-source a{color:var(--accent);overflow-wrap:anywhere}
+
+/* v0.71.0: the host owns navigation and the principal scientific controls. */
+.fieldwork-live{padding:clamp(12px,1.7vw,23px) clamp(10px,2vw,28px) 18px}
+.fieldwork-live .portfolio-lead{margin:0 0 7px;font-size:clamp(14px,1.1vw,16px)}
+.fieldwork-live h1{font-size:clamp(26px,3vw,40px);margin-bottom:3px}
+.fieldwork-live .fieldwork-bar{justify-content:flex-end;margin-bottom:3px}
+.fieldwork-live .fieldwork-notice{margin:0 0 4px;font-size:12px}
+.fieldwork-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fieldwork-review{min-width:0;background:#fff}
+.fieldwork-controls{background:#f3f4f8;padding:4px 8px;display:grid;gap:2px;color:#111}
+.fieldwork-control-row,.fieldwork-mode-group,.fieldwork-extra{display:flex;align-items:center;flex-wrap:wrap;gap:2px 9px;min-width:0}
+.fieldwork-control-row{justify-content:space-between}
+.fieldwork-exploration{justify-content:flex-start}
+.fieldwork-review button,.fieldwork-review select,.fieldwork-review input{font:inherit}
+.fieldwork-review button{font-size:13px;border:0;border-bottom:1px solid transparent;color:#111;background:transparent;padding:5px 7px;min-height:36px;cursor:pointer;text-align:left}
+.fieldwork-review button[aria-pressed="true"]{font-weight:600;color:var(--accent);border-bottom-color:var(--accent)}
+.fieldwork-review button:disabled{opacity:.55;cursor:default}
+.fieldwork-review button:focus-visible,.fieldwork-review select:focus-visible,.fieldwork-review input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fieldwork-review .fieldwork-extra button:not(.fieldwork-fullscreen){color:var(--accent)}
+.fieldwork-temporal{padding-top:2px;border-top:1px solid #d5d9e3;font-size:12px}
+.fieldwork-temporal .fieldwork-control-row{justify-content:flex-start}
+.fieldwork-temporal label{display:inline-flex;align-items:center;gap:4px;min-height:36px}
+.fieldwork-date-row{display:flex;gap:8px;align-items:center;min-height:32px}
+.fieldwork-date-row input{min-width:0;flex:1;accent-color:var(--accent)}
+.fieldwork-date-row output{font-variant-numeric:tabular-nums;white-space:nowrap}
+.fieldwork-review .fieldwork-frame{height:var(--fieldwork-frame-height,70dvh);min-height:420px;max-height:none;border:0}
+.fieldwork-review:fullscreen{display:flex;flex-direction:column;background:#fff;width:100%;height:100%;overflow:auto}
+.fieldwork-review:fullscreen .fieldwork-controls{flex:none}
+.fieldwork-review:fullscreen .fieldwork-frame{flex:1 1 0;height:auto;min-height:200px}
+.fieldwork-about{width:min(980px,calc(100% - 24px));max-height:88dvh;border:1px solid #bbc4df;background:#fff;color:#111;padding:14px;box-sizing:border-box;font:inherit}
+.fieldwork-about::backdrop{background:#10192388}
+.fieldwork-about-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.fieldwork-about-head h2{color:var(--accent);font-size:clamp(18px,2vw,24px);margin:0}
+.fieldwork-about-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:16px;margin-top:8px}
+.fieldwork-about-layout nav{display:grid;align-content:start;gap:2px;max-height:65dvh;overflow:auto}
+.fieldwork-about-layout nav button[aria-current]{background:#f3f4f8;color:var(--accent);font-weight:600}
+.fieldwork-about-layout article{max-height:65dvh;overflow:auto;min-width:0;padding:0 6px;font-size:14px}
+.fieldwork-about-layout article p{max-width:none;line-height:1.55}
+.fieldwork-about-layout article a{color:var(--accent);overflow-wrap:anywhere}
+.fieldwork-review [hidden]{display:none!important}
+@media(max-width:650px){.fieldwork-review button{min-height:44px}.fieldwork-about-layout{grid-template-columns:1fr;gap:8px}.fieldwork-about-layout nav{display:flex;flex-wrap:wrap;max-height:22dvh}.fieldwork-about-layout article{max-height:48dvh}.fieldwork-control-row{justify-content:flex-start}.fieldwork-live .fieldwork-bar{justify-content:flex-start}}
+
+.fieldwork-mobile-tip{display:none}
+@media(max-width:650px){.fieldwork-review .fieldwork-mobile-tip{display:block;font-size:12px;margin:4px 0;color:#555;max-width:none}}
+
+/* v0.71.1: map-first workspace. Native fullscreen remains a deliberate action. */
+.fieldwork-live{padding-top:10px;padding-bottom:12px}
+.fieldwork-heading-line{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.fieldwork-edition{font-size:12px;color:#555}
+.fieldwork-live .portfolio-kicker{margin:0 0 3px}
+.fieldwork-live h1{font-size:clamp(24px,2.4vw,34px);line-height:1.2;margin:0 0 3px}
+.fieldwork-live .portfolio-lead{max-width:none;line-height:1.4;margin:0 0 3px}
+.fieldwork-live .fieldwork-bar{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.fieldwork-live .fieldwork-notice{margin:0 0 5px;line-height:1.45}
+.fieldwork-controls>.fieldwork-control-row:first-child{justify-content:flex-start;gap:3px 14px}
+.fieldwork-review .fieldwork-extra{gap:4px 8px}
+.fieldwork-review .fieldwork-fullscreen{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff;font-weight:600;border:1px solid var(--accent);padding:5px 10px;white-space:normal}
+.fieldwork-review .fieldwork-fullscreen[aria-pressed="true"]{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.fieldwork-review .fieldwork-fullscreen:hover{box-shadow:inset 0 0 0 1px currentColor}
+.fieldwork-review .fieldwork-about-button{border:1px solid #b8c2df;padding:5px 9px;background:#fff;display:inline-flex;gap:6px;align-items:center}
+.fieldwork-review .fieldwork-about-button:hover{border-color:var(--accent)}
+.fieldwork-review .fieldwork-frame{min-height:380px}
+.fieldwork-review:fullscreen .fieldwork-frame{min-height:200px}
+.fieldwork-about{width:min(1080px,calc(100% - 24px));padding:clamp(14px,2vw,24px);max-height:90dvh}
+.fieldwork-about-head{border-bottom:1px solid #d5d9e3;padding-bottom:8px}
+.fieldwork-about-head button{color:var(--accent);border:1px solid #b8c2df;min-height:40px;padding:5px 10px;flex-shrink:0}
+.fieldwork-about-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,3fr);gap:clamp(14px,2vw,26px);margin-top:12px}
+.fieldwork-about-layout nav{border-right:1px solid #d5d9e3;padding-right:8px}
+.fieldwork-about-layout nav button{line-height:1.45;min-height:40px;white-space:normal;overflow-wrap:anywhere}
+.fieldwork-about-layout article{font-size:15px;line-height:1.6;padding:0 8px}
+.fieldwork-about-layout article h3{margin-top:0;color:var(--accent)}
+.fieldwork-about-layout article p{font-size:inherit;line-height:inherit}
+@media(max-width:650px){.fieldwork-live{padding-top:12px}.fieldwork-review .fieldwork-frame{min-height:420px}.fieldwork-review:fullscreen .fieldwork-frame{min-height:200px}.fieldwork-about-layout{grid-template-columns:1fr;gap:10px}.fieldwork-about-layout nav{border-right:0;border-bottom:1px solid #d5d9e3;padding:0 0 6px}.fieldwork-about-layout article{padding:0 2px}.fieldwork-edition{font-size:11px}}
+
+/* v0.71.2: distinguish the playback controls from navigation links. */
+.fieldwork-review .fieldwork-extra button.fieldwork-fullscreen{background:var(--accent);color:#fff}
+.fieldwork-review .fieldwork-extra button.fieldwork-fullscreen[aria-pressed="true"]{background:#fff;color:var(--accent)}
+.fieldwork-review .fieldwork-extra button.fieldwork-fullscreen svg,.fieldwork-review .fieldwork-extra button.fieldwork-fullscreen span{color:inherit}
+.fieldwork-temporal .fieldwork-player{gap:6px 16px;align-items:center;padding:4px 0}
+.fieldwork-transport,.fieldwork-play-options{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-width:0}
+.fieldwork-review .fieldwork-transport-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:5px 8px;border:1px solid #b8c2df;border-radius:3px;background:#fff;color:#2545b8;font-size:12px;line-height:1.2;white-space:nowrap}
+.fieldwork-transport-button svg{flex:none}
+.fieldwork-review .fieldwork-transport-button:not(:disabled):hover{background:#e5e9f5;border-color:var(--accent)}
+.fieldwork-review .fieldwork-transport-button.fieldwork-play{color:#fff;background:var(--accent);border-color:var(--accent);font-weight:600;min-width:120px}
+.fieldwork-review .fieldwork-transport-button.fieldwork-play:not(:disabled):hover{background:#19358f}
+.fieldwork-review .fieldwork-play-options select{color:#111;background:#fff;border:1px solid #b8c2df;min-height:32px;padding:2px 4px}
+.fieldwork-review .fieldwork-play-options input{accent-color:var(--accent)}
+@media(max-width:650px){.fieldwork-transport{gap:4px}.fieldwork-review .fieldwork-transport-button{padding:5px 6px}.fieldwork-review .fieldwork-transport-button.fieldwork-play{min-width:0}.fieldwork-play-options{gap:4px 12px}}
+
+/* v0.71.4: common host toolbar, including map display controls. */
+.fieldwork-visual-tools{border-top:1px solid #d5d9e3;padding:4px 0;justify-content:flex-start;gap:5px 16px}
+.fieldwork-map-count{font-size:12px;color:#444;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fieldwork-map-actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;min-width:0}
+.fieldwork-review .fieldwork-map-actions button{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:34px;padding:4px 7px;background:#fff;color:var(--accent);border:1px solid #b8c2df;border-radius:3px;font-size:12px}
+.fieldwork-review .fieldwork-map-actions button[aria-pressed="true"],.fieldwork-review .fieldwork-map-actions button[aria-checked="true"]{background:#e5e9f5;border-color:var(--accent)}
+.fieldwork-map-actions input[type="range"]{width:94px;max-width:100%;accent-color:var(--accent)}
+.fieldwork-map-actions output{font-size:12px;min-width:4ch;font-variant-numeric:tabular-nums}
+@media(max-width:650px){.fieldwork-review .fieldwork-map-actions button{min-height:44px}.fieldwork-map-actions{gap:4px}.fieldwork-map-actions input[type="range"]{width:76px}}
+
+/* v0.83.0: optional non-drag panning, in the existing toolbar. */
+.fieldwork-pan{min-width:0;font-size:12px}
+.fieldwork-pan summary{cursor:pointer;color:var(--accent);min-height:34px;padding:7px;line-height:20px}
+.fieldwork-pan[open]{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.fieldwork-pan>div{display:inline-flex;gap:4px;flex-wrap:wrap}
+.fieldwork-review .fieldwork-pan button{min-width:34px;justify-content:center}
+.fieldwork-date-row input{min-height:24px}
+.fieldwork-map-actions input[type="range"]{min-height:24px}
+.fieldwork-review iframe:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

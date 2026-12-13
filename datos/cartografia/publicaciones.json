@@ -1,0 +1,107 @@
+{
+  "version": "0.3.0-c01b",
+  "fuente_version": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "propuesta",
+  "datos": {
+    "publicaciones": [
+      {
+        "id": "nuevas-formas",
+        "titulo": "Nuevas formas y espacios de vivir el pan. Una descripción etnográfica del ‘buen pan’ del siglo XXI",
+        "anio": 2023,
+        "revista": "Encrucijadas. Revista Crítica de Ciencias Sociales",
+        "doi": null,
+        "paginas_pdf": 24,
+        "paginacion_bibliografica": null,
+        "identificador_articulo": "a2307",
+        "volumen": "23",
+        "numero": "1",
+        "tokens_generales": 8640,
+        "tokens_contenido": 3956
+      },
+      {
+        "id": "ishi",
+        "titulo": "Releyendo ‘Ishi’. Una mirada a los Derechos indígenas y los Derechos universales desde la Antropología social y cultural",
+        "anio": 2023,
+        "revista": "Antropología Experimental",
+        "doi": "10.17561/rae.v23.7819",
+        "paginas_pdf": 15,
+        "paginacion_bibliografica": "263–277",
+        "identificador_articulo": "Texto 19",
+        "volumen": null,
+        "numero": "23",
+        "tokens_generales": 8206,
+        "tokens_contenido": 3652
+      },
+      {
+        "id": "reinvencion-pan",
+        "titulo": "La reinvención moral del pan a través de la experiencia y eficacia estéticas",
+        "anio": 2024,
+        "revista": "Perifèria, revista de recerca i formació en antropologia",
+        "doi": "10.5565/rev/periferia.945",
+        "paginas_pdf": 25,
+        "paginacion_bibliografica": "56–80",
+        "identificador_articulo": null,
+        "volumen": "29",
+        "numero": "1",
+        "tokens_generales": 6879,
+        "tokens_contenido": 3104
+      },
+      {
+        "id": "cuando-pan",
+        "titulo": "Cuando el pan, volvió a ser pan. Nostalgia y afectividad en el consumo del ‘pan de masa madre’",
+        "anio": 2025,
+        "revista": "Ensamblajes. Revista de Antropología Predoctoral",
+        "doi": "10.71405/ensamblajes/2025/v2.1.12",
+        "paginas_pdf": 20,
+        "paginacion_bibliografica": "91–110",
+        "identificador_articulo": null,
+        "volumen": "2",
+        "numero": "1",
+        "tokens_generales": 5550,
+        "tokens_contenido": 2517
+      },
+      {
+        "id": "pan-ateneo",
+        "titulo": "El pan en la cultura popular española. Análisis de la Encuesta del Ateneo de Madrid (1901-1902)",
+        "anio": 2026,
+        "revista": "EMPIRIA. Revista de Metodología de Ciencias Sociales",
+        "doi": "10.5944/empiria.44808",
+        "paginas_pdf": 28,
+        "paginacion_bibliografica": "93–120",
+        "identificador_articulo": null,
+        "volumen": null,
+        "numero": "68",
+        "tokens_generales": 7181,
+        "tokens_contenido": 3695
+      },
+      {
+        "id": "traducir-mundos",
+        "titulo": "Traducir mundos, no simplificar verdades. La comunicación científica desde una antropología relacional",
+        "anio": 2026,
+        "revista": "Revista Uruguaya de Antropología y Etnografía",
+        "doi": "10.29112/ruae.v1iXI.2638",
+        "paginas_pdf": 17,
+        "paginacion_bibliografica": "1–17",
+        "identificador_articulo": null,
+        "volumen": "XI",
+        "numero": "1",
+        "tokens_generales": 5114,
+        "tokens_contenido": 2549
+      },
+      {
+        "id": "dato-construido",
+        "titulo": "Del dato construido a la lectura: un flujo de trabajo reproducible para etnografía digital reflexiva en un corpus XML-TEI gallego (1860-1950)",
+        "anio": 2026,
+        "revista": "Revista de Humanidades Digitales",
+        "doi": "10.5944/rhd.vol.11.2026.48074",
+        "paginas_pdf": 26,
+        "paginacion_bibliografica": "138–163",
+        "identificador_articulo": null,
+        "volumen": "11",
+        "numero": null,
+        "tokens_generales": 9383,
+        "tokens_contenido": 5111
+      }
+    ]
+  }
+}

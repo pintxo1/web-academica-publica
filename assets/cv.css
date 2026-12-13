@@ -1,0 +1,32 @@
+/* v0.11: CV, scoped to this page. */
+.cv-page .cv-identifiers,.cv-page .cv-date{font-size:12px;line-height:1.65;margin:14px 0 0}
+.cv-page .cv-date{color:#555}
+.cv-page .cv-print{font:inherit;font-size:12px;color:var(--accent);background:none;border:0;padding:12px 0;min-height:44px;text-decoration:underline;text-underline-offset:.25em;cursor:pointer;text-align:left}
+.cv-page .cv-print:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.cv-page .cv-entry strong{font-weight:600}
+.cv-page .cv-entry a{color:var(--accent);font-size:12px;overflow-wrap:anywhere}
+.cv-page .cv-list{padding-left:1.2em;margin:0 0 10px;font-size:14px;line-height:1.75;max-width:64ch}
+.cv-page .cv-list li{margin-bottom:10px;overflow-wrap:anywhere}
+.cv-page .cv-list li::marker{color:var(--accent)}
+@media(max-width:700px){.cv-page .cv-list{font-size:13px}}
+@media print{
+ @page{size:A4;margin:17mm}
+ .sidebar,.research-index,.research-up,.cv-print{display:none!important}
+ .interior{display:block;max-width:none;min-height:0}
+ .cv-page{padding:0;border:0}
+ .cv-page .research-intro{display:block;padding-bottom:12mm}
+ .cv-page .research-body{max-width:none}
+ .cv-page h1{font-size:26pt}
+ .cv-page .research-lead{font-size:16pt}
+ .cv-page h2{font-size:15pt}
+ .cv-page h3{font-size:11pt}
+ .cv-page .research-section{padding:3mm 0 5mm}
+ .cv-page .section-heading{break-after:avoid;margin-bottom:3mm}
+ .cv-page .cv-entry{display:block;padding:2mm 0;break-inside:avoid}
+ .cv-page .cv-entry h3{margin:0 0 2mm}
+ .cv-page .cv-entry p,.cv-page .cv-list,.cv-page .cv-entry a{font-size:10pt;line-height:1.5}
+ .cv-page .cv-entry:has(.cv-list){break-inside:auto}
+ .cv-page .cv-entry h3{break-after:avoid}
+ .cv-page .cv-list li{break-inside:avoid}
+ .cv-page .cv-entry a{text-decoration:none}
+}

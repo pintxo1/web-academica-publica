@@ -1,0 +1,32 @@
+/* Cartografía conceptual: geometría local, sin dependencias. */
+.cartografia .map-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:24px 0 12px;font-size:12px}
+.map-tools select{font:inherit;color:var(--ink);background:white;border:1px solid #aaa;border-radius:0;padding:8px;max-width:100%;min-width:0;min-height:44px}
+.map-tools select:focus-visible{outline:2px solid var(--accent)}.map-tools button{text-decoration:underline;text-underline-offset:3px}
+.map-legend{display:flex;gap:9px 18px;flex-wrap:wrap;font-size:11px;color:#444}.map-legend span{display:inline-flex;align-items:center;gap:6px}.map-legend i{display:inline-block}.legend-circle{width:8px;height:8px;border-radius:50%;background:#111}.legend-square{width:8px;height:8px;border:1px solid #111}.legend-line,.legend-dash{width:23px;border-top:1px solid #666}.legend-dash{border-top-style:dashed}
+.map-help{font-size:11px;color:#555;max-width:86ch;margin:10px 0 0}
+#map-frame{width:100%;margin:10px 0 0}#concept-map{width:100%;display:block;overflow:hidden;user-select:none}
+.map-edge{fill:none;stroke:#777;stroke-width:.85;opacity:.42;pointer-events:none}.map-edge.source{stroke-dasharray:3 5;opacity:.5}.map-edge.dim{opacity:.08}.map-edge.hot{stroke:var(--accent);stroke-width:1.5;opacity:.85}.map-node{cursor:pointer;outline:none;touch-action:auto}.map-node .node-shape{fill:#111;stroke:#111;stroke-width:1.2}.map-node.publication .node-shape{fill:#fff;stroke-width:1.5}.map-node text{font-family:var(--font);font-size:12px;fill:#111;paint-order:stroke;stroke:#fff;stroke-width:3.5;stroke-linejoin:round;pointer-events:none}.map-node.publication text{font-size:11px}.map-node.dim text{fill:#707070}.map-node.dim .node-shape{opacity:1;stroke:#707070}.map-node.dim:not(.publication) .node-shape{fill:#707070}.map-node.active .node-shape{stroke:var(--accent);fill:var(--accent)}.map-node.active text{fill:var(--accent);font-weight:600}.map-node.neighbor .node-shape{stroke:var(--accent)}.map-node:focus-visible .node-hit{stroke:var(--accent);stroke-width:1.5;stroke-dasharray:3 3}.map-node:hover text{fill:var(--accent)}.map-node .node-hit{fill:transparent;stroke:transparent}
+#map-detail{margin:20px 0 0;padding:15px 0 0;max-width:72ch}#map-detail:focus-visible{outline:2px solid var(--accent)}#map-detail h2{font-size:clamp(20px,2.1vw,29px);font-weight:400;color:var(--accent);margin:0 0 12px;line-height:1.25}#map-detail h3{font-size:12px;font-weight:400;color:#555;margin:20px 0 8px}#map-detail p,#map-detail li{font-size:13px}#map-detail ul{list-style:none;margin:0;padding:0}#map-detail li{margin-bottom:8px}#map-detail a,#map-detail button{color:var(--accent);text-decoration:underline;text-underline-offset:3px}#map-detail .map-actions{display:flex;flex-wrap:wrap;gap:12px;font-size:13px}#map-detail .relation-reason{display:block;color:#555;font-size:12px;padding-left:12px}
+@media(max-width:650px){.map-tools select{width:100%}.map-help{font-size:12px}.map-legend{font-size:12px}#map-detail button,#map-detail a{min-height:44px;display:inline-flex;align-items:center}}
+
+.map-tools select{width:min(100%,330px)}.map-edge{stroke:#666;opacity:.62;stroke-width:1}.map-edge.source{opacity:.47}.map-current{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;min-height:40px;margin-top:12px}.map-current .corpus-status{margin:0;max-width:none}.map-current a{font-size:12px;color:var(--accent);min-height:32px;align-content:center}.map-current a[hidden]{display:none}.map-current a:focus-visible{outline:2px solid var(--accent)}
+@media(max-width:650px){.map-tools select{width:100%}.map-current a{min-height:44px}}
+
+.map-node:focus-visible .node-hit{stroke-width:2;stroke-dasharray:none}
+
+/* v0.52.1a: fixed editorial geometry, selection without dragging. */
+.cartografia .map-tools{margin:0 0 8px;gap:6px 12px;font-size:13px}
+.cartografia .map-help{margin:8px 0 0;font-size:13px;line-height:1.5}
+.map-node{touch-action:auto}
+.map-current{min-height:32px;margin-top:6px}
+#map-frame{margin:4px 0 0}
+#map-detail{margin:10px 0;padding:12px;background:#f5f6fa;max-width:none;min-width:0;overflow-wrap:anywhere;scroll-margin-top:12px}
+#map-detail h2{font-size:19px;margin:0 0 8px}
+#map-detail h3{font-size:13px;margin:14px 0 5px;color:var(--ink)}
+#map-detail p,#map-detail li{font-size:14px;line-height:1.5}
+#map-detail .map-actions{gap:4px 10px}
+#map-detail .relation-reason{font-size:13px;line-height:1.5}
+@media(max-width:850px){.map-current a{min-height:44px}#map-detail button,#map-detail a{min-height:44px}}
+
+/* v0.83.0: visible input boundary. */
+.map-tools select{border-color:#767676}

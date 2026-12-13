@@ -1,0 +1,664 @@
+{
+  "version": "0.3.0-c01b",
+  "fuente_version": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "propuesta",
+  "datos": {
+    "orden": [
+      "cuando-pan",
+      "dato-construido",
+      "ishi",
+      "nuevas-formas",
+      "pan-ateneo",
+      "reinvencion-pan",
+      "traducir-mundos"
+    ],
+    "similitudes": [
+      {
+        "idA": "cuando-pan",
+        "idB": "dato-construido",
+        "escenario": "completo",
+        "coseno": 0.8212796052828063
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "ishi",
+        "escenario": "completo",
+        "coseno": 0.9038274558743848
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "nuevas-formas",
+        "escenario": "completo",
+        "coseno": 0.9819246941666487
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "pan-ateneo",
+        "escenario": "completo",
+        "coseno": 0.9087910091059282
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "reinvencion-pan",
+        "escenario": "completo",
+        "coseno": 0.9662646284340654
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "traducir-mundos",
+        "escenario": "completo",
+        "coseno": 0.8542794401282683
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "ishi",
+        "escenario": "completo",
+        "coseno": 0.8573562228627448
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "nuevas-formas",
+        "escenario": "completo",
+        "coseno": 0.829986464476472
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "pan-ateneo",
+        "escenario": "completo",
+        "coseno": 0.8718223143970341
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "reinvencion-pan",
+        "escenario": "completo",
+        "coseno": 0.8601471294517722
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "traducir-mundos",
+        "escenario": "completo",
+        "coseno": 0.8611185901900036
+      },
+      {
+        "idA": "ishi",
+        "idB": "nuevas-formas",
+        "escenario": "completo",
+        "coseno": 0.9116613309023309
+      },
+      {
+        "idA": "ishi",
+        "idB": "pan-ateneo",
+        "escenario": "completo",
+        "coseno": 0.8884452852386572
+      },
+      {
+        "idA": "ishi",
+        "idB": "reinvencion-pan",
+        "escenario": "completo",
+        "coseno": 0.9370963131056019
+      },
+      {
+        "idA": "ishi",
+        "idB": "traducir-mundos",
+        "escenario": "completo",
+        "coseno": 0.8883938447359123
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "pan-ateneo",
+        "escenario": "completo",
+        "coseno": 0.9120945645254329
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "reinvencion-pan",
+        "escenario": "completo",
+        "coseno": 0.9762643631199338
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "traducir-mundos",
+        "escenario": "completo",
+        "coseno": 0.8652695898194126
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "reinvencion-pan",
+        "escenario": "completo",
+        "coseno": 0.9268193555859806
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "traducir-mundos",
+        "escenario": "completo",
+        "coseno": 0.8814052366071166
+      },
+      {
+        "idA": "reinvencion-pan",
+        "idB": "traducir-mundos",
+        "escenario": "completo",
+        "coseno": 0.8961001378077845
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "dato-construido",
+        "escenario": "sin_funcionales",
+        "coseno": 0.090855871033926
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "ishi",
+        "escenario": "sin_funcionales",
+        "coseno": 0.28241818162527704
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "nuevas-formas",
+        "escenario": "sin_funcionales",
+        "coseno": 0.920744425779891
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "pan-ateneo",
+        "escenario": "sin_funcionales",
+        "coseno": 0.5223368595393381
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "reinvencion-pan",
+        "escenario": "sin_funcionales",
+        "coseno": 0.8301990718483296
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "coseno": 0.1305769232398348
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "ishi",
+        "escenario": "sin_funcionales",
+        "coseno": 0.1340746385174343
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "nuevas-formas",
+        "escenario": "sin_funcionales",
+        "coseno": 0.09782056646545143
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "pan-ateneo",
+        "escenario": "sin_funcionales",
+        "coseno": 0.21291631150196683
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "reinvencion-pan",
+        "escenario": "sin_funcionales",
+        "coseno": 0.13216617149055412
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "coseno": 0.17112530608310028
+      },
+      {
+        "idA": "ishi",
+        "idB": "nuevas-formas",
+        "escenario": "sin_funcionales",
+        "coseno": 0.3045596480370682
+      },
+      {
+        "idA": "ishi",
+        "idB": "pan-ateneo",
+        "escenario": "sin_funcionales",
+        "coseno": 0.13691249969616107
+      },
+      {
+        "idA": "ishi",
+        "idB": "reinvencion-pan",
+        "escenario": "sin_funcionales",
+        "coseno": 0.33570194468409587
+      },
+      {
+        "idA": "ishi",
+        "idB": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "coseno": 0.1794947649675411
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "pan-ateneo",
+        "escenario": "sin_funcionales",
+        "coseno": 0.5142705751105667
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "reinvencion-pan",
+        "escenario": "sin_funcionales",
+        "coseno": 0.8507338174779299
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "coseno": 0.13851486724057277
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "reinvencion-pan",
+        "escenario": "sin_funcionales",
+        "coseno": 0.5079970525073831
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "coseno": 0.16535169126216812
+      },
+      {
+        "idA": "reinvencion-pan",
+        "idB": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "coseno": 0.1816521966058472
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "dato-construido",
+        "escenario": "contenido",
+        "coseno": 0.05666755287523136
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "ishi",
+        "escenario": "contenido",
+        "coseno": 0.1975579057264898
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "nuevas-formas",
+        "escenario": "contenido",
+        "coseno": 0.9125356572067681
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "pan-ateneo",
+        "escenario": "contenido",
+        "coseno": 0.53657070204588
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido",
+        "coseno": 0.8071314422230155
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "traducir-mundos",
+        "escenario": "contenido",
+        "coseno": 0.07020373801633306
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "ishi",
+        "escenario": "contenido",
+        "coseno": 0.12479276235714297
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "nuevas-formas",
+        "escenario": "contenido",
+        "coseno": 0.0643182132266365
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "pan-ateneo",
+        "escenario": "contenido",
+        "coseno": 0.21568598509826045
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido",
+        "coseno": 0.10362895909779485
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "traducir-mundos",
+        "escenario": "contenido",
+        "coseno": 0.16198469221514022
+      },
+      {
+        "idA": "ishi",
+        "idB": "nuevas-formas",
+        "escenario": "contenido",
+        "coseno": 0.2249079488081526
+      },
+      {
+        "idA": "ishi",
+        "idB": "pan-ateneo",
+        "escenario": "contenido",
+        "coseno": 0.1253869486549701
+      },
+      {
+        "idA": "ishi",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido",
+        "coseno": 0.27609595576668483
+      },
+      {
+        "idA": "ishi",
+        "idB": "traducir-mundos",
+        "escenario": "contenido",
+        "coseno": 0.144615567207565
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "pan-ateneo",
+        "escenario": "contenido",
+        "coseno": 0.5247179693765388
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido",
+        "coseno": 0.8309268075642497
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "traducir-mundos",
+        "escenario": "contenido",
+        "coseno": 0.07886234613305387
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido",
+        "coseno": 0.5196819894362292
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "traducir-mundos",
+        "escenario": "contenido",
+        "coseno": 0.15399776877332644
+      },
+      {
+        "idA": "reinvencion-pan",
+        "idB": "traducir-mundos",
+        "escenario": "contenido",
+        "coseno": 0.13019047486866442
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "dato-construido",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.09966701490352908
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "ishi",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.3474652730761962
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "nuevas-formas",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.7399511677981147
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "pan-ateneo",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.1728928619199257
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.5896978802354941
+      },
+      {
+        "idA": "cuando-pan",
+        "idB": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.12347448668840635
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "ishi",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.12479276235714297
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "nuevas-formas",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.10913333798665309
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "pan-ateneo",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.25880245762836734
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.14200986063708634
+      },
+      {
+        "idA": "dato-construido",
+        "idB": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.16198469221514022
+      },
+      {
+        "idA": "ishi",
+        "idB": "nuevas-formas",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.38161749155991836
+      },
+      {
+        "idA": "ishi",
+        "idB": "pan-ateneo",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.15045229040563146
+      },
+      {
+        "idA": "ishi",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.3783531991659694
+      },
+      {
+        "idA": "ishi",
+        "idB": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.144615567207565
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "pan-ateneo",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.15927291760765866
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.6476967378954136
+      },
+      {
+        "idA": "nuevas-formas",
+        "idB": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.13381141426663148
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "reinvencion-pan",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.23316691266581924
+      },
+      {
+        "idA": "pan-ateneo",
+        "idB": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.18478252543699178
+      },
+      {
+        "idA": "reinvencion-pan",
+        "idB": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "coseno": 0.17840892500838157
+      }
+    ],
+    "denominadores": [
+      {
+        "documento": "cuando-pan",
+        "escenario": "completo",
+        "tokens": 5550
+      },
+      {
+        "documento": "dato-construido",
+        "escenario": "completo",
+        "tokens": 9383
+      },
+      {
+        "documento": "ishi",
+        "escenario": "completo",
+        "tokens": 8206
+      },
+      {
+        "documento": "nuevas-formas",
+        "escenario": "completo",
+        "tokens": 8640
+      },
+      {
+        "documento": "pan-ateneo",
+        "escenario": "completo",
+        "tokens": 7181
+      },
+      {
+        "documento": "reinvencion-pan",
+        "escenario": "completo",
+        "tokens": 6879
+      },
+      {
+        "documento": "traducir-mundos",
+        "escenario": "completo",
+        "tokens": 5114
+      },
+      {
+        "documento": "cuando-pan",
+        "escenario": "sin_funcionales",
+        "tokens": 2830
+      },
+      {
+        "documento": "dato-construido",
+        "escenario": "sin_funcionales",
+        "tokens": 5421
+      },
+      {
+        "documento": "ishi",
+        "escenario": "sin_funcionales",
+        "tokens": 4179
+      },
+      {
+        "documento": "nuevas-formas",
+        "escenario": "sin_funcionales",
+        "tokens": 4437
+      },
+      {
+        "documento": "pan-ateneo",
+        "escenario": "sin_funcionales",
+        "tokens": 3938
+      },
+      {
+        "documento": "reinvencion-pan",
+        "escenario": "sin_funcionales",
+        "tokens": 3464
+      },
+      {
+        "documento": "traducir-mundos",
+        "escenario": "sin_funcionales",
+        "tokens": 2716
+      },
+      {
+        "documento": "cuando-pan",
+        "escenario": "contenido",
+        "tokens": 2517
+      },
+      {
+        "documento": "dato-construido",
+        "escenario": "contenido",
+        "tokens": 5111
+      },
+      {
+        "documento": "ishi",
+        "escenario": "contenido",
+        "tokens": 3652
+      },
+      {
+        "documento": "nuevas-formas",
+        "escenario": "contenido",
+        "tokens": 3956
+      },
+      {
+        "documento": "pan-ateneo",
+        "escenario": "contenido",
+        "tokens": 3695
+      },
+      {
+        "documento": "reinvencion-pan",
+        "escenario": "contenido",
+        "tokens": 3104
+      },
+      {
+        "documento": "traducir-mundos",
+        "escenario": "contenido",
+        "tokens": 2549
+      },
+      {
+        "documento": "cuando-pan",
+        "escenario": "contenido_sin_pan",
+        "tokens": 2350
+      },
+      {
+        "documento": "dato-construido",
+        "escenario": "contenido_sin_pan",
+        "tokens": 5111
+      },
+      {
+        "documento": "ishi",
+        "escenario": "contenido_sin_pan",
+        "tokens": 3652
+      },
+      {
+        "documento": "nuevas-formas",
+        "escenario": "contenido_sin_pan",
+        "tokens": 3713
+      },
+      {
+        "documento": "pan-ateneo",
+        "escenario": "contenido_sin_pan",
+        "tokens": 3564
+      },
+      {
+        "documento": "reinvencion-pan",
+        "escenario": "contenido_sin_pan",
+        "tokens": 2982
+      },
+      {
+        "documento": "traducir-mundos",
+        "escenario": "contenido_sin_pan",
+        "tokens": 2549
+      }
+    ]
+  }
+}

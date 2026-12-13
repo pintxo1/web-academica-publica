@@ -1,0 +1,4892 @@
+{
+  "version": "1.0.0-c03",
+  "referencia_cientifica": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "candidato",
+  "datos": {
+    "matrices": {
+      "orden": [
+        "cuando-pan",
+        "dato-construido",
+        "ishi",
+        "nuevas-formas",
+        "pan-ateneo",
+        "reinvencion-pan",
+        "traducir-mundos"
+      ],
+      "similitudes": [
+        {
+          "idA": "cuando-pan",
+          "idB": "dato-construido",
+          "escenario": "completo",
+          "coseno": 0.8212796052828063
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "ishi",
+          "escenario": "completo",
+          "coseno": 0.9038274558743848
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "nuevas-formas",
+          "escenario": "completo",
+          "coseno": 0.9819246941666487
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "pan-ateneo",
+          "escenario": "completo",
+          "coseno": 0.9087910091059282
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "reinvencion-pan",
+          "escenario": "completo",
+          "coseno": 0.9662646284340654
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "traducir-mundos",
+          "escenario": "completo",
+          "coseno": 0.8542794401282683
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "ishi",
+          "escenario": "completo",
+          "coseno": 0.8573562228627448
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "nuevas-formas",
+          "escenario": "completo",
+          "coseno": 0.829986464476472
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "pan-ateneo",
+          "escenario": "completo",
+          "coseno": 0.8718223143970341
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "reinvencion-pan",
+          "escenario": "completo",
+          "coseno": 0.8601471294517722
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "traducir-mundos",
+          "escenario": "completo",
+          "coseno": 0.8611185901900036
+        },
+        {
+          "idA": "ishi",
+          "idB": "nuevas-formas",
+          "escenario": "completo",
+          "coseno": 0.9116613309023309
+        },
+        {
+          "idA": "ishi",
+          "idB": "pan-ateneo",
+          "escenario": "completo",
+          "coseno": 0.8884452852386572
+        },
+        {
+          "idA": "ishi",
+          "idB": "reinvencion-pan",
+          "escenario": "completo",
+          "coseno": 0.9370963131056019
+        },
+        {
+          "idA": "ishi",
+          "idB": "traducir-mundos",
+          "escenario": "completo",
+          "coseno": 0.8883938447359123
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "pan-ateneo",
+          "escenario": "completo",
+          "coseno": 0.9120945645254329
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "reinvencion-pan",
+          "escenario": "completo",
+          "coseno": 0.9762643631199338
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "traducir-mundos",
+          "escenario": "completo",
+          "coseno": 0.8652695898194126
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "reinvencion-pan",
+          "escenario": "completo",
+          "coseno": 0.9268193555859806
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "traducir-mundos",
+          "escenario": "completo",
+          "coseno": 0.8814052366071166
+        },
+        {
+          "idA": "reinvencion-pan",
+          "idB": "traducir-mundos",
+          "escenario": "completo",
+          "coseno": 0.8961001378077845
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "dato-construido",
+          "escenario": "sin_funcionales",
+          "coseno": 0.090855871033926
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "ishi",
+          "escenario": "sin_funcionales",
+          "coseno": 0.28241818162527704
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "nuevas-formas",
+          "escenario": "sin_funcionales",
+          "coseno": 0.920744425779891
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "pan-ateneo",
+          "escenario": "sin_funcionales",
+          "coseno": 0.5223368595393381
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "reinvencion-pan",
+          "escenario": "sin_funcionales",
+          "coseno": 0.8301990718483296
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "coseno": 0.1305769232398348
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "ishi",
+          "escenario": "sin_funcionales",
+          "coseno": 0.1340746385174343
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "nuevas-formas",
+          "escenario": "sin_funcionales",
+          "coseno": 0.09782056646545143
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "pan-ateneo",
+          "escenario": "sin_funcionales",
+          "coseno": 0.21291631150196683
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "reinvencion-pan",
+          "escenario": "sin_funcionales",
+          "coseno": 0.13216617149055412
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "coseno": 0.17112530608310028
+        },
+        {
+          "idA": "ishi",
+          "idB": "nuevas-formas",
+          "escenario": "sin_funcionales",
+          "coseno": 0.3045596480370682
+        },
+        {
+          "idA": "ishi",
+          "idB": "pan-ateneo",
+          "escenario": "sin_funcionales",
+          "coseno": 0.13691249969616107
+        },
+        {
+          "idA": "ishi",
+          "idB": "reinvencion-pan",
+          "escenario": "sin_funcionales",
+          "coseno": 0.33570194468409587
+        },
+        {
+          "idA": "ishi",
+          "idB": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "coseno": 0.1794947649675411
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "pan-ateneo",
+          "escenario": "sin_funcionales",
+          "coseno": 0.5142705751105667
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "reinvencion-pan",
+          "escenario": "sin_funcionales",
+          "coseno": 0.8507338174779299
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "coseno": 0.13851486724057277
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "reinvencion-pan",
+          "escenario": "sin_funcionales",
+          "coseno": 0.5079970525073831
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "coseno": 0.16535169126216812
+        },
+        {
+          "idA": "reinvencion-pan",
+          "idB": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "coseno": 0.1816521966058472
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "dato-construido",
+          "escenario": "contenido",
+          "coseno": 0.05666755287523136
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "ishi",
+          "escenario": "contenido",
+          "coseno": 0.1975579057264898
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "nuevas-formas",
+          "escenario": "contenido",
+          "coseno": 0.9125356572067681
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "pan-ateneo",
+          "escenario": "contenido",
+          "coseno": 0.53657070204588
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido",
+          "coseno": 0.8071314422230155
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "traducir-mundos",
+          "escenario": "contenido",
+          "coseno": 0.07020373801633306
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "ishi",
+          "escenario": "contenido",
+          "coseno": 0.12479276235714297
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "nuevas-formas",
+          "escenario": "contenido",
+          "coseno": 0.0643182132266365
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "pan-ateneo",
+          "escenario": "contenido",
+          "coseno": 0.21568598509826045
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido",
+          "coseno": 0.10362895909779485
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "traducir-mundos",
+          "escenario": "contenido",
+          "coseno": 0.16198469221514022
+        },
+        {
+          "idA": "ishi",
+          "idB": "nuevas-formas",
+          "escenario": "contenido",
+          "coseno": 0.2249079488081526
+        },
+        {
+          "idA": "ishi",
+          "idB": "pan-ateneo",
+          "escenario": "contenido",
+          "coseno": 0.1253869486549701
+        },
+        {
+          "idA": "ishi",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido",
+          "coseno": 0.27609595576668483
+        },
+        {
+          "idA": "ishi",
+          "idB": "traducir-mundos",
+          "escenario": "contenido",
+          "coseno": 0.144615567207565
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "pan-ateneo",
+          "escenario": "contenido",
+          "coseno": 0.5247179693765388
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido",
+          "coseno": 0.8309268075642497
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "traducir-mundos",
+          "escenario": "contenido",
+          "coseno": 0.07886234613305387
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido",
+          "coseno": 0.5196819894362292
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "traducir-mundos",
+          "escenario": "contenido",
+          "coseno": 0.15399776877332644
+        },
+        {
+          "idA": "reinvencion-pan",
+          "idB": "traducir-mundos",
+          "escenario": "contenido",
+          "coseno": 0.13019047486866442
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "dato-construido",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.09966701490352908
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "ishi",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.3474652730761962
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "nuevas-formas",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.7399511677981147
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "pan-ateneo",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.1728928619199257
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.5896978802354941
+        },
+        {
+          "idA": "cuando-pan",
+          "idB": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.12347448668840635
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "ishi",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.12479276235714297
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "nuevas-formas",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.10913333798665309
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "pan-ateneo",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.25880245762836734
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.14200986063708634
+        },
+        {
+          "idA": "dato-construido",
+          "idB": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.16198469221514022
+        },
+        {
+          "idA": "ishi",
+          "idB": "nuevas-formas",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.38161749155991836
+        },
+        {
+          "idA": "ishi",
+          "idB": "pan-ateneo",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.15045229040563146
+        },
+        {
+          "idA": "ishi",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.3783531991659694
+        },
+        {
+          "idA": "ishi",
+          "idB": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.144615567207565
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "pan-ateneo",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.15927291760765866
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.6476967378954136
+        },
+        {
+          "idA": "nuevas-formas",
+          "idB": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.13381141426663148
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "reinvencion-pan",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.23316691266581924
+        },
+        {
+          "idA": "pan-ateneo",
+          "idB": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.18478252543699178
+        },
+        {
+          "idA": "reinvencion-pan",
+          "idB": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "coseno": 0.17840892500838157
+        }
+      ],
+      "denominadores": [
+        {
+          "documento": "cuando-pan",
+          "escenario": "completo",
+          "tokens": 5550
+        },
+        {
+          "documento": "dato-construido",
+          "escenario": "completo",
+          "tokens": 9383
+        },
+        {
+          "documento": "ishi",
+          "escenario": "completo",
+          "tokens": 8206
+        },
+        {
+          "documento": "nuevas-formas",
+          "escenario": "completo",
+          "tokens": 8640
+        },
+        {
+          "documento": "pan-ateneo",
+          "escenario": "completo",
+          "tokens": 7181
+        },
+        {
+          "documento": "reinvencion-pan",
+          "escenario": "completo",
+          "tokens": 6879
+        },
+        {
+          "documento": "traducir-mundos",
+          "escenario": "completo",
+          "tokens": 5114
+        },
+        {
+          "documento": "cuando-pan",
+          "escenario": "sin_funcionales",
+          "tokens": 2830
+        },
+        {
+          "documento": "dato-construido",
+          "escenario": "sin_funcionales",
+          "tokens": 5421
+        },
+        {
+          "documento": "ishi",
+          "escenario": "sin_funcionales",
+          "tokens": 4179
+        },
+        {
+          "documento": "nuevas-formas",
+          "escenario": "sin_funcionales",
+          "tokens": 4437
+        },
+        {
+          "documento": "pan-ateneo",
+          "escenario": "sin_funcionales",
+          "tokens": 3938
+        },
+        {
+          "documento": "reinvencion-pan",
+          "escenario": "sin_funcionales",
+          "tokens": 3464
+        },
+        {
+          "documento": "traducir-mundos",
+          "escenario": "sin_funcionales",
+          "tokens": 2716
+        },
+        {
+          "documento": "cuando-pan",
+          "escenario": "contenido",
+          "tokens": 2517
+        },
+        {
+          "documento": "dato-construido",
+          "escenario": "contenido",
+          "tokens": 5111
+        },
+        {
+          "documento": "ishi",
+          "escenario": "contenido",
+          "tokens": 3652
+        },
+        {
+          "documento": "nuevas-formas",
+          "escenario": "contenido",
+          "tokens": 3956
+        },
+        {
+          "documento": "pan-ateneo",
+          "escenario": "contenido",
+          "tokens": 3695
+        },
+        {
+          "documento": "reinvencion-pan",
+          "escenario": "contenido",
+          "tokens": 3104
+        },
+        {
+          "documento": "traducir-mundos",
+          "escenario": "contenido",
+          "tokens": 2549
+        },
+        {
+          "documento": "cuando-pan",
+          "escenario": "contenido_sin_pan",
+          "tokens": 2350
+        },
+        {
+          "documento": "dato-construido",
+          "escenario": "contenido_sin_pan",
+          "tokens": 5111
+        },
+        {
+          "documento": "ishi",
+          "escenario": "contenido_sin_pan",
+          "tokens": 3652
+        },
+        {
+          "documento": "nuevas-formas",
+          "escenario": "contenido_sin_pan",
+          "tokens": 3713
+        },
+        {
+          "documento": "pan-ateneo",
+          "escenario": "contenido_sin_pan",
+          "tokens": 3564
+        },
+        {
+          "documento": "reinvencion-pan",
+          "escenario": "contenido_sin_pan",
+          "tokens": 2982
+        },
+        {
+          "documento": "traducir-mundos",
+          "escenario": "contenido_sin_pan",
+          "tokens": 2549
+        }
+      ]
+    },
+    "pares_ordenados": [
+      {
+        "escenario": "completo",
+        "orden_proximidad": 1,
+        "documentos": [
+          "cuando-pan",
+          "nuevas-formas"
+        ],
+        "coseno": 0.9819246941666487,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.41495674221843215
+          },
+          {
+            "lema": "de",
+            "aporte": 0.19437845935669987
+          },
+          {
+            "lema": "pan",
+            "aporte": 0.08391222656453991
+          },
+          {
+            "lema": "que",
+            "aporte": 0.06354160333136263
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04130456623316076
+          },
+          {
+            "lema": "y",
+            "aporte": 0.03576243456136957
+          },
+          {
+            "lema": "un",
+            "aporte": 0.032857953714506984
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.01527061003906031
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 2,
+        "documentos": [
+          "nuevas-formas",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.9762643631199338,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.4103134506286457
+          },
+          {
+            "lema": "de",
+            "aporte": 0.2333159227033076
+          },
+          {
+            "lema": "que",
+            "aporte": 0.06419215114500694
+          },
+          {
+            "lema": "pan",
+            "aporte": 0.04969395136953759
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04804002907239147
+          },
+          {
+            "lema": "y",
+            "aporte": 0.03615756170448579
+          },
+          {
+            "lema": "un",
+            "aporte": 0.031348427881721666
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.010610733305644474
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 3,
+        "documentos": [
+          "cuando-pan",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.9662646284340654,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.43464282936115567
+          },
+          {
+            "lema": "de",
+            "aporte": 0.21442539142327058
+          },
+          {
+            "lema": "que",
+            "aporte": 0.05551338088033138
+          },
+          {
+            "lema": "pan",
+            "aporte": 0.05368473854914925
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04069704780477278
+          },
+          {
+            "lema": "y",
+            "aporte": 0.0327418166611267
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03008855332267283
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.011784683384713524
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 4,
+        "documentos": [
+          "ishi",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.9370963131056019,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.46306399973640316
+          },
+          {
+            "lema": "de",
+            "aporte": 0.2230909796783088
+          },
+          {
+            "lema": "que",
+            "aporte": 0.051587446496338375
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04155759743084169
+          },
+          {
+            "lema": "y",
+            "aporte": 0.0343102529118348
+          },
+          {
+            "lema": "un",
+            "aporte": 0.02768106885169376
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.00904705218405934
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 5,
+        "documentos": [
+          "pan-ateneo",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.9268193555859806,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.4274716343455849
+          },
+          {
+            "lema": "de",
+            "aporte": 0.21576323211728546
+          },
+          {
+            "lema": "en",
+            "aporte": 0.05018133052538676
+          },
+          {
+            "lema": "y",
+            "aporte": 0.047632071715790814
+          },
+          {
+            "lema": "que",
+            "aporte": 0.03434051172617763
+          },
+          {
+            "lema": "pan",
+            "aporte": 0.033671826678101
+          },
+          {
+            "lema": "un",
+            "aporte": 0.026217735585348248
+          },
+          {
+            "lema": "este",
+            "aporte": 0.003384021617148295
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 6,
+        "documentos": [
+          "nuevas-formas",
+          "pan-ateneo"
+        ],
+        "coseno": 0.9120945645254329,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.40811034899517773
+          },
+          {
+            "lema": "de",
+            "aporte": 0.19559122343860835
+          },
+          {
+            "lema": "pan",
+            "aporte": 0.052630934329091675
+          },
+          {
+            "lema": "y",
+            "aporte": 0.05202639992120136
+          },
+          {
+            "lema": "en",
+            "aporte": 0.05093042867131235
+          },
+          {
+            "lema": "que",
+            "aporte": 0.03930676063496424
+          },
+          {
+            "lema": "un",
+            "aporte": 0.02863085948746538
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.004222342246022666
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 7,
+        "documentos": [
+          "ishi",
+          "nuevas-formas"
+        ],
+        "coseno": 0.9116613309023309,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.44209064498241435
+          },
+          {
+            "lema": "de",
+            "aporte": 0.2022338895520394
+          },
+          {
+            "lema": "que",
+            "aporte": 0.059047908993588555
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04217796199389004
+          },
+          {
+            "lema": "y",
+            "aporte": 0.03747556793329463
+          },
+          {
+            "lema": "un",
+            "aporte": 0.030228880376633467
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.01172318350826508
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 8,
+        "documentos": [
+          "cuando-pan",
+          "pan-ateneo"
+        ],
+        "coseno": 0.9087910091059282,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.43230909566104525
+          },
+          {
+            "lema": "de",
+            "aporte": 0.1797550898320469
+          },
+          {
+            "lema": "pan",
+            "aporte": 0.05685758268735194
+          },
+          {
+            "lema": "y",
+            "aporte": 0.047111551981313476
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04314564604510527
+          },
+          {
+            "lema": "que",
+            "aporte": 0.033992491844861826
+          },
+          {
+            "lema": "un",
+            "aporte": 0.027480202376108553
+          },
+          {
+            "lema": "este",
+            "aporte": 0.005449952085492388
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 9,
+        "documentos": [
+          "cuando-pan",
+          "ishi"
+        ],
+        "coseno": 0.9038274558743848,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.4683042402701089
+          },
+          {
+            "lema": "de",
+            "aporte": 0.1858599294202039
+          },
+          {
+            "lema": "que",
+            "aporte": 0.05106463958099018
+          },
+          {
+            "lema": "en",
+            "aporte": 0.03573100534528429
+          },
+          {
+            "lema": "y",
+            "aporte": 0.033935313021710344
+          },
+          {
+            "lema": "un",
+            "aporte": 0.02901399976192624
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.013020212828486302
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 10,
+        "documentos": [
+          "reinvencion-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.8961001378077845,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.40330705149610213
+          },
+          {
+            "lema": "de",
+            "aporte": 0.23425492104057183
+          },
+          {
+            "lema": "y",
+            "aporte": 0.04771663038468673
+          },
+          {
+            "lema": "en",
+            "aporte": 0.044614485383318206
+          },
+          {
+            "lema": "que",
+            "aporte": 0.040964429057032646
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03308954668126424
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.005680551236272229
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 11,
+        "documentos": [
+          "ishi",
+          "pan-ateneo"
+        ],
+        "coseno": 0.8884452852386572,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.46057766385670823
+          },
+          {
+            "lema": "de",
+            "aporte": 0.1870195447778565
+          },
+          {
+            "lema": "y",
+            "aporte": 0.04936834386062114
+          },
+          {
+            "lema": "en",
+            "aporte": 0.044057971915736675
+          },
+          {
+            "lema": "que",
+            "aporte": 0.03158852562239334
+          },
+          {
+            "lema": "un",
+            "aporte": 0.025281420674298023
+          },
+          {
+            "lema": "este",
+            "aporte": 0.004285951913806649
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.0036001046806448983
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 12,
+        "documentos": [
+          "ishi",
+          "traducir-mundos"
+        ],
+        "coseno": 0.8883938447359123,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.43454162725763656
+          },
+          {
+            "lema": "de",
+            "aporte": 0.20304779579481785
+          },
+          {
+            "lema": "y",
+            "aporte": 0.049455984840575944
+          },
+          {
+            "lema": "en",
+            "aporte": 0.03917041902782685
+          },
+          {
+            "lema": "que",
+            "aporte": 0.037681614275082986
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03190781853938479
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.006276111429122062
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 13,
+        "documentos": [
+          "pan-ateneo",
+          "traducir-mundos"
+        ],
+        "coseno": 0.8814052366071166,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.4011415694175135
+          },
+          {
+            "lema": "de",
+            "aporte": 0.19637839574757193
+          },
+          {
+            "lema": "y",
+            "aporte": 0.06865851507287539
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04729878206564711
+          },
+          {
+            "lema": "un",
+            "aporte": 0.030221042187815517
+          },
+          {
+            "lema": "que",
+            "aporte": 0.025083736543669338
+          },
+          {
+            "lema": "este",
+            "aporte": 0.005721090376435516
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 14,
+        "documentos": [
+          "dato-construido",
+          "pan-ateneo"
+        ],
+        "coseno": 0.8718223143970341,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.39940173474036256
+          },
+          {
+            "lema": "de",
+            "aporte": 0.1818038381150983
+          },
+          {
+            "lema": "y",
+            "aporte": 0.07235096442453408
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04473274262992127
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03188623505503091
+          },
+          {
+            "lema": "que",
+            "aporte": 0.017459768268756722
+          },
+          {
+            "lema": "este",
+            "aporte": 0.006898657143981531
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 15,
+        "documentos": [
+          "nuevas-formas",
+          "traducir-mundos"
+        ],
+        "coseno": 0.8652695898194126,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.38504024200404907
+          },
+          {
+            "lema": "de",
+            "aporte": 0.2123540983012991
+          },
+          {
+            "lema": "y",
+            "aporte": 0.05211875960589096
+          },
+          {
+            "lema": "que",
+            "aporte": 0.04688861425047792
+          },
+          {
+            "lema": "en",
+            "aporte": 0.045280482636323706
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03613516348317458
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.007360866635461489
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 16,
+        "documentos": [
+          "dato-construido",
+          "traducir-mundos"
+        ],
+        "coseno": 0.8611185901900036,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.3768239177955356
+          },
+          {
+            "lema": "de",
+            "aporte": 0.19738508421756887
+          },
+          {
+            "lema": "y",
+            "aporte": 0.07247940522134798
+          },
+          {
+            "lema": "un",
+            "aporte": 0.04024379069307768
+          },
+          {
+            "lema": "en",
+            "aporte": 0.03977033433198265
+          },
+          {
+            "lema": "que",
+            "aporte": 0.020827570779980483
+          },
+          {
+            "lema": "este",
+            "aporte": 0.005634130697030875
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 17,
+        "documentos": [
+          "dato-construido",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.8601471294517722,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.4015578246713895
+          },
+          {
+            "lema": "de",
+            "aporte": 0.21686929247181114
+          },
+          {
+            "lema": "y",
+            "aporte": 0.05028282688253204
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04219407361162997
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03491279542201241
+          },
+          {
+            "lema": "que",
+            "aporte": 0.02851367208998313
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.00409494106732338
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 18,
+        "documentos": [
+          "dato-construido",
+          "ishi"
+        ],
+        "coseno": 0.8573562228627448,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.4326569295613437
+          },
+          {
+            "lema": "de",
+            "aporte": 0.1879782572608424
+          },
+          {
+            "lema": "y",
+            "aporte": 0.05211572367947154
+          },
+          {
+            "lema": "en",
+            "aporte": 0.03704535712243137
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03366595353386915
+          },
+          {
+            "lema": "que",
+            "aporte": 0.02622863830873988
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.004524262763462895
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 19,
+        "documentos": [
+          "cuando-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.8542794401282683,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.40787105552142544
+          },
+          {
+            "lema": "de",
+            "aporte": 0.19516075080094059
+          },
+          {
+            "lema": "y",
+            "aporte": 0.04719518659936936
+          },
+          {
+            "lema": "que",
+            "aporte": 0.040549279863791865
+          },
+          {
+            "lema": "en",
+            "aporte": 0.0383593016502293
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03468291288447496
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.00817525803705481
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 20,
+        "documentos": [
+          "dato-construido",
+          "nuevas-formas"
+        ],
+        "coseno": 0.829986464476472,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.38337024214312715
+          },
+          {
+            "lema": "de",
+            "aporte": 0.1965938766516499
+          },
+          {
+            "lema": "y",
+            "aporte": 0.05492170225490922
+          },
+          {
+            "lema": "en",
+            "aporte": 0.04282393938004617
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03812622706443335
+          },
+          {
+            "lema": "que",
+            "aporte": 0.03263725632866622
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.005306230649619515
+          }
+        ]
+      },
+      {
+        "escenario": "completo",
+        "orden_proximidad": 21,
+        "documentos": [
+          "cuando-pan",
+          "dato-construido"
+        ],
+        "coseno": 0.8212796052828063,
+        "contribuciones": [
+          {
+            "lema": "el",
+            "aporte": 0.40610203365906206
+          },
+          {
+            "lema": "de",
+            "aporte": 0.18067656276530067
+          },
+          {
+            "lema": "y",
+            "aporte": 0.04973333989288702
+          },
+          {
+            "lema": "un",
+            "aporte": 0.03659395681176763
+          },
+          {
+            "lema": "en",
+            "aporte": 0.036278244243195513
+          },
+          {
+            "lema": "que",
+            "aporte": 0.028224703630346896
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.005893301280012773
+          },
+          {
+            "lema": "este",
+            "aporte": 0.005367113665725919
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 1,
+        "documentos": [
+          "cuando-pan",
+          "nuevas-formas"
+        ],
+        "coseno": 0.920744425779891,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.5754036619113155
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.10280987559048031
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.024738162705212972
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.02153059633760568
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.01829953003751611
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.016990817790263794
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.010180848069836525
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.009160908827867471
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.006379435951883166
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.005971280652982442
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.005173873609261184
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 2,
+        "documentos": [
+          "nuevas-formas",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.8507338174779299,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.47898838226225815
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.10227437828182916
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.024586545759931296
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.01731704605412331
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.01618307149862924
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.01568661061401771
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.011205247579095126
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.010937081718393667
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.00812486425974741
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.00771508849708189
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.007544343253076754
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.006005334452856782
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 3,
+        "documentos": [
+          "cuando-pan",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.8301990718483296,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.48760799455475623
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.10509183235881749
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.019047377023268728
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.015223837650263512
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.01292857694906796
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.011014352800411919
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.010737307890002892
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.00726698840779057
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.007106160219061431
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.006604470946111657
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.006418137910014464
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.0055613427801350325
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 4,
+        "documentos": [
+          "cuando-pan",
+          "pan-ateneo"
+        ],
+        "coseno": 0.5223368595393381,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.4094569182613924
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.03315712333364103
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.007633772138876312
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.002439488053075691
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.0022288645579846976
+          },
+          {
+            "lema": "simbólico",
+            "aporte": 0.002146314018800079
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0020080139756609434
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0017922769369535692
+          },
+          {
+            "lema": "alimentación",
+            "aporte": 0.0016137293152708584
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.0015267544277752624
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 5,
+        "documentos": [
+          "nuevas-formas",
+          "pan-ateneo"
+        ],
+        "coseno": 0.5142705751105667,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.40221880911366004
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.032268199140192674
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.009853749825190463
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.0036470200502429066
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0033978447673070557
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0020726853080573044
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0018235100251214533
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0014723993991663908
+          },
+          {
+            "lema": "simbólico",
+            "aporte": 0.0012394913875431175
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 6,
+        "documentos": [
+          "pan-ateneo",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.5079970525073831,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.3408478601485542
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.03298442056354427
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.007738725468617633
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.007586985753546697
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.005633336922008422
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.003948129563363345
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.00331930626717668
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.003053761765802546
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0030537617658025454
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0030253105692267454
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 7,
+        "documentos": [
+          "ishi",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.33570194468409587,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.1108206318538894
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.02798791255953616
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.015295946546011472
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.011981126951856233
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.009661580773976868
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.009503993697350707
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.009124826286533707
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.007476223217958289
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.006517733061809791
+          },
+          {
+            "lema": "concepto",
+            "aporte": 0.005219453245877822
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.004294035899545274
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 8,
+        "documentos": [
+          "ishi",
+          "nuevas-formas"
+        ],
+        "coseno": 0.3045596480370682,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.10841428033013881
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.03634986244201835
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.021650382279014613
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.01316401883430046
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.010473980202943408
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.008035774975372976
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.006908906844535515
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.005254160560820792
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004006440514787096
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.002529781010765566
+          },
+          {
+            "lema": "persona",
+            "aporte": 0.002401034933609183
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 9,
+        "documentos": [
+          "cuando-pan",
+          "ishi"
+        ],
+        "coseno": 0.28241818162527704,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.11140087639898212
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.028160504588059465
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.01784379303843041
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.011472176973336912
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.008838943369807827
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.008805398992692805
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.006792736365791593
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.006507630595389085
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.003924692122457364
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0021132957582462733
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 10,
+        "documentos": [
+          "dato-construido",
+          "pan-ateneo"
+        ],
+        "coseno": 0.21291631150196683,
+        "contribuciones": [
+          {
+            "lema": "lectura",
+            "aporte": 0.020551544902666263
+          },
+          {
+            "lema": "corpus",
+            "aporte": 0.02004505054753963
+          },
+          {
+            "lema": "archivo",
+            "aporte": 0.013770460830052282
+          },
+          {
+            "lema": "ser",
+            "aporte": 0.011095693458949146
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.009606985552777395
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.006688027778201821
+          },
+          {
+            "lema": "escena",
+            "aporte": 0.004728297987491456
+          },
+          {
+            "lema": "marcador",
+            "aporte": 0.004664571511062681
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.002998836069986256
+          },
+          {
+            "lema": "textual",
+            "aporte": 0.00277352900657781
+          },
+          {
+            "lema": "aparecer",
+            "aporte": 0.0024507052415056823
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0024419093712745223
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 11,
+        "documentos": [
+          "reinvencion-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.1816521966058472,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.058891523036898194
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.00852047567342357
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.008353407522964283
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.006961172935803569
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.006766260093601068
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.005429714889926785
+          },
+          {
+            "lema": "experiencia",
+            "aporte": 0.0025338669486325
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.001921283730281785
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.0018377496550521422
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.001614992121106428
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 12,
+        "documentos": [
+          "ishi",
+          "traducir-mundos"
+        ],
+        "coseno": 0.1794947649675411,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.06242699486275402
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.01235005589425757
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.01127858985776947
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.005684409288315814
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.005075365435996263
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.003958785040077083
+          },
+          {
+            "lema": "antropología",
+            "aporte": 0.0023572252802738195
+          },
+          {
+            "lema": "término",
+            "aporte": 0.001944936568444051
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0018948030961052713
+          },
+          {
+            "lema": "tratar",
+            "aporte": 0.0017594600178120375
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.001725624248238729
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 13,
+        "documentos": [
+          "dato-construido",
+          "traducir-mundos"
+        ],
+        "coseno": 0.17112530608310028,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.019810634104946972
+          },
+          {
+            "lema": "mediación",
+            "aporte": 0.012395097549606453
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.0068708310348109735
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.006289090192046658
+          },
+          {
+            "lema": "interpretativo",
+            "aporte": 0.00439462549486047
+          },
+          {
+            "lema": "lectura",
+            "aporte": 0.003771269982904988
+          },
+          {
+            "lema": "autoridad",
+            "aporte": 0.003701460883756615
+          },
+          {
+            "lema": "formato",
+            "aporte": 0.0036089243616626997
+          },
+          {
+            "lema": "figura",
+            "aporte": 0.0034412724811006424
+          },
+          {
+            "lema": "término",
+            "aporte": 0.003389131988962754
+          },
+          {
+            "lema": "escena",
+            "aporte": 0.0029748234119055484
+          },
+          {
+            "lema": "condición",
+            "aporte": 0.00293290268275623
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 14,
+        "documentos": [
+          "pan-ateneo",
+          "traducir-mundos"
+        ],
+        "coseno": 0.16535169126216812,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.018580639891912224
+          },
+          {
+            "lema": "práctica",
+            "aporte": 0.009117347022037408
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.008269221717661835
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004820922782766414
+          },
+          {
+            "lema": "situado",
+            "aporte": 0.004811019035276234
+          },
+          {
+            "lema": "mediación",
+            "aporte": 0.003998948996746804
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.0033478630435877874
+          },
+          {
+            "lema": "información",
+            "aporte": 0.003135176013449494
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.003124672174015268
+          },
+          {
+            "lema": "dimensión",
+            "aporte": 0.002810409497002784
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.002711769065306108
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 15,
+        "documentos": [
+          "nuevas-formas",
+          "traducir-mundos"
+        ],
+        "coseno": 0.13851486724057277,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.05761275658497367
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.01084915546080673
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.007648446761641526
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.007606879116197822
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0037410880899333547
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0018289763995229737
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0013672958472982224
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.001296910537843563
+          },
+          {
+            "lema": "científico",
+            "aporte": 0.0012957779130581054
+          },
+          {
+            "lema": "posición",
+            "aporte": 0.0011638940724237104
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 16,
+        "documentos": [
+          "ishi",
+          "pan-ateneo"
+        ],
+        "coseno": 0.13691249969616107,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.03496459501957804
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.011216943249524046
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.005377986489497831
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.005162867029917918
+          },
+          {
+            "lema": "siglo",
+            "aporte": 0.002496864857680851
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.002473873785169002
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0019360751362192188
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.0017768929995770947
+          },
+          {
+            "lema": "histórico",
+            "aporte": 0.0017432022582372342
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0015672989197965108
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.0014981533792172528
+          },
+          {
+            "lema": "momento",
+            "aporte": 0.001411642771886248
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 17,
+        "documentos": [
+          "dato-construido",
+          "ishi"
+        ],
+        "coseno": 0.1340746385174343,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.037279168133602186
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.010824380991173691
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.004345988967956235
+          },
+          {
+            "lema": "década",
+            "aporte": 0.004245379448956414
+          },
+          {
+            "lema": "obra",
+            "aporte": 0.004023169505347125
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0031988804547437256
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0030849485824845017
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.002879285343652202
+          },
+          {
+            "lema": "lectura",
+            "aporte": 0.002596347762171691
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.002532905151934643
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 18,
+        "documentos": [
+          "dato-construido",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.13216617149055412,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.03516791083349581
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.00668083412490422
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004315818844688127
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.003841479621819926
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0033003320577026846
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.0029395670149578567
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.00286607783958391
+          },
+          {
+            "lema": "obra",
+            "aporte": 0.0024831099481359537
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.002431823621465136
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.002317723144454361
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.002085950830008924
+          },
+          {
+            "lema": "función",
+            "aporte": 0.0020788827472766123
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 19,
+        "documentos": [
+          "cuando-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.1305769232398348,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.0591998725240173
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.008404920173162949
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.005116038366273099
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.004933322710334776
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.0023022172648228946
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0019733290841339097
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.0018515186468416932
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0011268966897246518
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.00109629393562995
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0010719318481715067
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0010719318481715065
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 20,
+        "documentos": [
+          "dato-construido",
+          "nuevas-formas"
+        ],
+        "coseno": 0.09782056646545143,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.03440427725366852
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.007340430211821669
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0046236731605985406
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.0038178215829963785
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0032805810312825263
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0022938844411942716
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.0020226076724965143
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0018949480166387462
+          },
+          {
+            "lema": "realizar",
+            "aporte": 0.0008611525207116629
+          },
+          {
+            "lema": "valor",
+            "aporte": 0.0007842639027909788
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0006223408223066198
+          }
+        ]
+      },
+      {
+        "escenario": "sin_funcionales",
+        "orden_proximidad": 21,
+        "documentos": [
+          "cuando-pan",
+          "dato-construido"
+        ],
+        "coseno": 0.090855871033926,
+        "contribuciones": [
+          {
+            "lema": "ser",
+            "aporte": 0.03535204611662925
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.0049100064050873965
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.002998611054535517
+          },
+          {
+            "lema": "haber",
+            "aporte": 0.0029576943344931214
+          },
+          {
+            "lema": "estar",
+            "aporte": 0.002887551385849016
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0027037863910950896
+          },
+          {
+            "lema": "figura",
+            "aporte": 0.0021322727271556427
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.001607442573094088
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0009995370181785058
+          },
+          {
+            "lema": "década",
+            "aporte": 0.0008336495538250203
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 1,
+        "documentos": [
+          "cuando-pan",
+          "nuevas-formas"
+        ],
+        "coseno": 0.9125356572067681,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.664586520996899
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.024289758515732385
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.022435799449825967
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.02083127706828455
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.012482039978935114
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.007821389146389674
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.00732097791114227
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.006343331792573583
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.006333442108870032
+          },
+          {
+            "lema": "comer",
+            "aporte": 0.003910694573194837
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 2,
+        "documentos": [
+          "nuevas-formas",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.8309268075642497,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.5523718599583156
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.01975019130931035
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.019144299068798543
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.01594328339038952
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.013675140925754467
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.013347865164047039
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.009915770532545796
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.009207289392745479
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.007329047784925154
+          },
+          {
+            "lema": "persona",
+            "aporte": 0.0052613082244259875
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.004656100945717158
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 3,
+        "documentos": [
+          "cuando-pan",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.8071314422230155,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.5624645481761427
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.015955683313846
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.01428354703044359
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.013251348931213727
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.008968486333560113
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.008770001716311761
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.008150846553862324
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.007920885365822321
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.006863479604070074
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.006707201317833417
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.005493671934785995
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 4,
+        "documentos": [
+          "cuando-pan",
+          "pan-ateneo"
+        ],
+        "coseno": 0.53657070204588,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.45464623949477717
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.002827459239949389
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.0025833386152983987
+          },
+          {
+            "lema": "simbólico",
+            "aporte": 0.002487659407324385
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.002327364408393715
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.002077316992615877
+          },
+          {
+            "lema": "alimentación",
+            "aporte": 0.0018703735226278714
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.001769566327043155
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0015579877444619082
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.0014906672863678751
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 5,
+        "documentos": [
+          "nuevas-formas",
+          "pan-ateneo"
+        ],
+        "coseno": 0.5247179693765388,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.44648820934068595
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.004180050021596923
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.003894456541860487
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0023756184905348973
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0020900250107984616
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0016875978348062115
+          },
+          {
+            "lema": "simbólico",
+            "aporte": 0.0014206491683323007
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.001200950778618684
+          },
+          {
+            "lema": "situar",
+            "aporte": 0.0010709755490116342
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 6,
+        "documentos": [
+          "pan-ateneo",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.5196819894362292,
+        "contribuciones": [
+          {
+            "lema": "pan",
+            "aporte": 0.37787975079012437
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.00892844522789305
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.0064993829232456776
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.004555098730671442
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.0038296027325521657
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.0035232345139479928
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0035232345139479928
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.003490409347668974
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.0029523788069166753
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.0029391245693650907
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 7,
+        "documentos": [
+          "ishi",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.27609595576668483,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.023057689654755867
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.018060804941958174
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.01432668037215459
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.013755109043795347
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.011269942283781904
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.009825077888425248
+          },
+          {
+            "lema": "concepto",
+            "aporte": 0.007868001679329922
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.00647299249119781
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.004883641656305492
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.004609117421187727
+          },
+          {
+            "lema": "dar",
+            "aporte": 0.004421285049791362
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 8,
+        "documentos": [
+          "ishi",
+          "nuevas-formas"
+        ],
+        "coseno": 0.2249079488081526,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.032422158969620085
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.019713550819768152
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.015685129565293793
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.010346315050378956
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.007868278109803116
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.005999776336451177
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.003788430201016315
+          },
+          {
+            "lema": "persona",
+            "aporte": 0.003595628719431149
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.003119883694954612
+          },
+          {
+            "lema": "diferente",
+            "aporte": 0.002995525556975768
+          },
+          {
+            "lema": "dar",
+            "aporte": 0.002777039332871688
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 9,
+        "documentos": [
+          "dato-construido",
+          "pan-ateneo"
+        ],
+        "coseno": 0.21568598509826045,
+        "contribuciones": [
+          {
+            "lema": "lectura",
+            "aporte": 0.02228009599686855
+          },
+          {
+            "lema": "corpus",
+            "aporte": 0.02173100137125578
+          },
+          {
+            "lema": "archivo",
+            "aporte": 0.014928667925829713
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.01041501071428652
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.007250544989867315
+          },
+          {
+            "lema": "escena",
+            "aporte": 0.00512598607851825
+          },
+          {
+            "lema": "marcador",
+            "aporte": 0.005056899690166439
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.003251062430323551
+          },
+          {
+            "lema": "textual",
+            "aporte": 0.0030068052211800447
+          },
+          {
+            "lema": "aparecer",
+            "aporte": 0.0026568293672993757
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0026472936932634625
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 10,
+        "documentos": [
+          "cuando-pan",
+          "ishi"
+        ],
+        "coseno": 0.1975579057264898,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.02702202358056326
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.013385390407286403
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.013334591961717955
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.010286685227610995
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.009854930900816308
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.005943418131508575
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.003200302070812309
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.003073305956891186
+          },
+          {
+            "lema": "dar",
+            "aporte": 0.0029717090657542878
+          },
+          {
+            "lema": "historia",
+            "aporte": 0.0028006534397619002
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 11,
+        "documentos": [
+          "dato-construido",
+          "traducir-mundos"
+        ],
+        "coseno": 0.16198469221514022,
+        "contribuciones": [
+          {
+            "lema": "mediación",
+            "aporte": 0.013569790379954752
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.007521984922291537
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.006885112057017423
+          },
+          {
+            "lema": "interpretativo",
+            "aporte": 0.004811107498347595
+          },
+          {
+            "lema": "lectura",
+            "aporte": 0.0041286761100045605
+          },
+          {
+            "lema": "formato",
+            "aporte": 0.003950944870654101
+          },
+          {
+            "lema": "autoridad",
+            "aporte": 0.003849638591919381
+          },
+          {
+            "lema": "figura",
+            "aporte": 0.003767404493748835
+          },
+          {
+            "lema": "término",
+            "aporte": 0.0037103226074799117
+          },
+          {
+            "lema": "escena",
+            "aporte": 0.00325674969118914
+          },
+          {
+            "lema": "condición",
+            "aporte": 0.0032108561026268473
+          },
+          {
+            "lema": "evidencia",
+            "aporte": 0.0030391883620416163
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 12,
+        "documentos": [
+          "pan-ateneo",
+          "traducir-mundos"
+        ],
+        "coseno": 0.15399776877332644,
+        "contribuciones": [
+          {
+            "lema": "práctica",
+            "aporte": 0.009976046483697331
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.009048042159632463
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.005274971947316091
+          },
+          {
+            "lema": "situado",
+            "aporte": 0.005264135434777298
+          },
+          {
+            "lema": "mediación",
+            "aporte": 0.00437558217111342
+          },
+          {
+            "lema": "información",
+            "aporte": 0.0034304564221529213
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.0034189632991863555
+          },
+          {
+            "lema": "dimensión",
+            "aporte": 0.003075102407811934
+          },
+          {
+            "lema": "registro",
+            "aporte": 0.002638597954834026
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.002637485973658046
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.0022592589118618296
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 13,
+        "documentos": [
+          "ishi",
+          "traducir-mundos"
+        ],
+        "coseno": 0.144615567207565,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.01612418664877204
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.00812659007098111
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0072558839919474195
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.005659589513718988
+          },
+          {
+            "lema": "antropología",
+            "aporte": 0.0031925889564568648
+          },
+          {
+            "lema": "término",
+            "aporte": 0.0027805355673972657
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0027088633569937034
+          },
+          {
+            "lema": "tratar",
+            "aporte": 0.0025153731172084396
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0024670005572621223
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.0020961442643403654
+          },
+          {
+            "lema": "principio",
+            "aporte": 0.002071786129666342
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 14,
+        "documentos": [
+          "reinvencion-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.13019047486866442,
+        "contribuciones": [
+          {
+            "lema": "forma",
+            "aporte": 0.009927064546867469
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.008110346852015905
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.007883257140159463
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.006326070544572408
+          },
+          {
+            "lema": "experiencia",
+            "aporte": 0.0029521662541337904
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0022384557311563905
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.0021411315689321996
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0018816004696676904
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0015571865955870544
+          },
+          {
+            "lema": "práctica",
+            "aporte": 0.0015409659018830223
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 15,
+        "documentos": [
+          "ishi",
+          "pan-ateneo"
+        ],
+        "coseno": 0.1253869486549701,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.007613636059840053
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.007309090617446451
+          },
+          {
+            "lema": "siglo",
+            "aporte": 0.0035348211368901017
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.0035022725875264245
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0027409089815424196
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.0025155542213570648
+          },
+          {
+            "lema": "histórico",
+            "aporte": 0.002467858109875784
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0022188310802962437
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.0021209414738125863
+          },
+          {
+            "lema": "momento",
+            "aporte": 0.0019984680758558904
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0019577921296731566
+          },
+          {
+            "lema": "mismo",
+            "aporte": 0.0018599025231894992
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 16,
+        "documentos": [
+          "dato-construido",
+          "ishi"
+        ],
+        "coseno": 0.12479276235714297,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.01533234868178388
+          },
+          {
+            "lema": "década",
+            "aporte": 0.006013428209054692
+          },
+          {
+            "lema": "obra",
+            "aporte": 0.0056986757683603695
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.004531099798082409
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0043697193743084065
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004078404749354512
+          },
+          {
+            "lema": "lectura",
+            "aporte": 0.0036776337807441916
+          },
+          {
+            "lema": "mismo",
+            "aporte": 0.002039202374677256
+          },
+          {
+            "lema": "término",
+            "aporte": 0.002033836199478023
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.001891241654851788
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 17,
+        "documentos": [
+          "dato-construido",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.10362895909779485,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.0077120582001440775
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004981989597293074
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.004434433465082844
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0038097567508711748
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.00330847296786181
+          },
+          {
+            "lema": "obra",
+            "aporte": 0.002866391842598811
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0026754766616974234
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.0024079289955276813
+          },
+          {
+            "lema": "función",
+            "aporte": 0.002399769914733888
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.0022196547119267517
+          },
+          {
+            "lema": "mismo",
+            "aporte": 0.0015115634072282395
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 18,
+        "documentos": [
+          "nuevas-formas",
+          "traducir-mundos"
+        ],
+        "coseno": 0.07886234613305387,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.008852525418827063
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.008804413867637787
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004330039607034977
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0021169082523282107
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0015825463156739566
+          },
+          {
+            "lema": "científico",
+            "aporte": 0.001499769465616265
+          },
+          {
+            "lema": "posición",
+            "aporte": 0.0013471234332997706
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0013278788128240598
+          },
+          {
+            "lema": "conocimiento",
+            "aporte": 0.001299011882110493
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.001299011882110493
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 19,
+        "documentos": [
+          "cuando-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.07020373801633306,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.005988003651398179
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.005774146378133957
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.0026946016431291806
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.002309658551253583
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0013189622535484183
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.0012831436395853238
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0012546293364834279
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0012546293364834277
+          },
+          {
+            "lema": "situado",
+            "aporte": 0.0012292873383539984
+          },
+          {
+            "lema": "científico",
+            "aporte": 0.001111086632743037
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0009409720023625711
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 20,
+        "documentos": [
+          "dato-construido",
+          "nuevas-formas"
+        ],
+        "coseno": 0.0643182132266365,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.008417789336750707
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.005302292305051124
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0037620737785917084
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0026305591677345955
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.002173070616824231
+          },
+          {
+            "lema": "realizar",
+            "aporte": 0.0009875443668803236
+          },
+          {
+            "lema": "valor",
+            "aporte": 0.0008993707626945803
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0007136821394201685
+          },
+          {
+            "lema": "tipo",
+            "aporte": 0.0006725081698382359
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.0006348499501373507
+          },
+          {
+            "lema": "cercano",
+            "aporte": 0.000606858606596721
+          }
+        ]
+      },
+      {
+        "escenario": "contenido",
+        "orden_proximidad": 21,
+        "documentos": [
+          "cuando-pan",
+          "dato-construido"
+        ],
+        "coseno": 0.05666755287523136,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.0056939405311351825
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.003477370824371844
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.003135474304847475
+          },
+          {
+            "lema": "figura",
+            "aporte": 0.0024727124779320045
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.001864087673883542
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0011591236081239479
+          },
+          {
+            "lema": "década",
+            "aporte": 0.0009667504666325493
+          },
+          {
+            "lema": "nostalgia",
+            "aporte": 0.0009521027322896317
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.000935433087257923
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 1,
+        "documentos": [
+          "cuando-pan",
+          "nuevas-formas"
+        ],
+        "coseno": 0.7399511677981147,
+        "contribuciones": [
+          {
+            "lema": "obrador",
+            "aporte": 0.07248758940639123
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.06695484508294983
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.062166491196631576
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.03724997876620214
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.023341263136226156
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.02184789282826428
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.018930317077906007
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.018900803432012916
+          },
+          {
+            "lema": "comer",
+            "aporte": 0.011670631568113078
+          },
+          {
+            "lema": "consumidor",
+            "aporte": 0.010373894727211626
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 2,
+        "documentos": [
+          "nuevas-formas",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.6476967378954136,
+        "contribuciones": [
+          {
+            "lema": "masa",
+            "aporte": 0.045923199691098024
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.04451437737051656
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.037071366823848276
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.03179747566502224
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.03103649315484972
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.02305617718459998
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.02140881487043904
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.017041522266878245
+          },
+          {
+            "lema": "persona",
+            "aporte": 0.012233608497393736
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.010826378851899122
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.01060584150491599
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 3,
+        "documentos": [
+          "cuando-pan",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.5896978802354941,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.03845650088679864
+          },
+          {
+            "lema": "obrador",
+            "aporte": 0.034426306178076196
+          },
+          {
+            "lema": "masa",
+            "aporte": 0.031938495011509686
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.021615909256640992
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.021137520226908662
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.019645228070850358
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.019090973987346743
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.01654240713410243
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.016165744102188774
+          },
+          {
+            "lema": "panadero",
+            "aporte": 0.013240886991567767
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 4,
+        "documentos": [
+          "ishi",
+          "nuevas-formas"
+        ],
+        "coseno": 0.38161749155991836,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.055013008844331364
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.03344939942516694
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.026614087368719785
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.017555336827077616
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.013350673335784024
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.01018025199896385
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.006428101976488604
+          },
+          {
+            "lema": "persona",
+            "aporte": 0.006100961836882742
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.005293731039461203
+          },
+          {
+            "lema": "diferente",
+            "aporte": 0.005082723643226267
+          },
+          {
+            "lema": "dar",
+            "aporte": 0.004712002353806126
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 5,
+        "documentos": [
+          "ishi",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.3783531991659694,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.031597531452525654
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.02474995807282656
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.019632831408851296
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.018849568068264707
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.015443973837443772
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.013463977191617647
+          },
+          {
+            "lema": "concepto",
+            "aporte": 0.010782061613873522
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.008870384973301039
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.0066923886628923014
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.006316189300185338
+          },
+          {
+            "lema": "dar",
+            "aporte": 0.006058789736227942
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 6,
+        "documentos": [
+          "cuando-pan",
+          "ishi"
+        ],
+        "coseno": 0.3474652730761962,
+        "contribuciones": [
+          {
+            "lema": "tener",
+            "aporte": 0.04752639368171264
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.023542253679983395
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.02345290926374058
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.018092244289171302
+          },
+          {
+            "lema": "ver",
+            "aporte": 0.017332873842770435
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.010453296700410087
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0056286982232977385
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.005405337182690686
+          },
+          {
+            "lema": "dar",
+            "aporte": 0.005226648350205043
+          },
+          {
+            "lema": "historia",
+            "aporte": 0.00492579534420613
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 7,
+        "documentos": [
+          "dato-construido",
+          "pan-ateneo"
+        ],
+        "coseno": 0.25880245762836734,
+        "contribuciones": [
+          {
+            "lema": "lectura",
+            "aporte": 0.026733974382056568
+          },
+          {
+            "lema": "corpus",
+            "aporte": 0.026075113591846336
+          },
+          {
+            "lema": "archivo",
+            "aporte": 0.01791296706905817
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.012497012116272492
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.008699957309084527
+          },
+          {
+            "lema": "escena",
+            "aporte": 0.006150690756680136
+          },
+          {
+            "lema": "marcador",
+            "aporte": 0.006067793728920216
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.0039009625335075784
+          },
+          {
+            "lema": "textual",
+            "aporte": 0.003607877352330939
+          },
+          {
+            "lema": "aparecer",
+            "aporte": 0.0031879399555935464
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.0031764980629990277
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 8,
+        "documentos": [
+          "pan-ateneo",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.23316691266581924,
+        "contribuciones": [
+          {
+            "lema": "forma",
+            "aporte": 0.014681136409202065
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.010687003709639742
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.007489996759284783
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.006297056057868535
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.005793291573239052
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.005793291573239052
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.005739316807028749
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.004854627529166062
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.004832833446934715
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 9,
+        "documentos": [
+          "pan-ateneo",
+          "traducir-mundos"
+        ],
+        "coseno": 0.18478252543699178,
+        "contribuciones": [
+          {
+            "lema": "práctica",
+            "aporte": 0.011970297218057518
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.010856781197773096
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.006329459483721966
+          },
+          {
+            "lema": "situado",
+            "aporte": 0.0063164567099168786
+          },
+          {
+            "lema": "mediación",
+            "aporte": 0.0052502781714033305
+          },
+          {
+            "lema": "información",
+            "aporte": 0.00411621808638021
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.004102427443153127
+          },
+          {
+            "lema": "dimensión",
+            "aporte": 0.003689827413858506
+          },
+          {
+            "lema": "registro",
+            "aporte": 0.0031660640124258938
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.0031647297418609835
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.0027108936101817604
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 10,
+        "documentos": [
+          "reinvencion-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.17840892500838157,
+        "contribuciones": [
+          {
+            "lema": "forma",
+            "aporte": 0.013603736495178287
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.011114163803250234
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.010802967216759227
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.008669047766535183
+          },
+          {
+            "lema": "experiencia",
+            "aporte": 0.004045555624383085
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.0030675092096970648
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.002934139244058062
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0025784860023540545
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0021339194502240453
+          },
+          {
+            "lema": "práctica",
+            "aporte": 0.0021116911226175448
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 11,
+        "documentos": [
+          "cuando-pan",
+          "pan-ateneo"
+        ],
+        "coseno": 0.1728928619199257,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.0059670519004241885
+          },
+          {
+            "lema": "consumo",
+            "aporte": 0.0054518612951362745
+          },
+          {
+            "lema": "simbólico",
+            "aporte": 0.005249940506427524
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.004911654965655283
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004383956498270831
+          },
+          {
+            "lema": "alimentación",
+            "aporte": 0.003947224322462557
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.0037344814614899673
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0032879673737031233
+          },
+          {
+            "lema": "ir",
+            "aporte": 0.0031458947094073087
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.003125598614507908
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 12,
+        "documentos": [
+          "dato-construido",
+          "traducir-mundos"
+        ],
+        "coseno": 0.16198469221514022,
+        "contribuciones": [
+          {
+            "lema": "mediación",
+            "aporte": 0.013569790379954752
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.007521984922291537
+          },
+          {
+            "lema": "poder",
+            "aporte": 0.006885112057017423
+          },
+          {
+            "lema": "interpretativo",
+            "aporte": 0.004811107498347595
+          },
+          {
+            "lema": "lectura",
+            "aporte": 0.0041286761100045605
+          },
+          {
+            "lema": "formato",
+            "aporte": 0.003950944870654101
+          },
+          {
+            "lema": "autoridad",
+            "aporte": 0.003849638591919381
+          },
+          {
+            "lema": "figura",
+            "aporte": 0.003767404493748835
+          },
+          {
+            "lema": "término",
+            "aporte": 0.0037103226074799117
+          },
+          {
+            "lema": "escena",
+            "aporte": 0.00325674969118914
+          },
+          {
+            "lema": "condición",
+            "aporte": 0.0032108561026268473
+          },
+          {
+            "lema": "evidencia",
+            "aporte": 0.0030391883620416163
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 13,
+        "documentos": [
+          "nuevas-formas",
+          "pan-ateneo"
+        ],
+        "coseno": 0.15927291760765866,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.00851042828688948
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.007928970453623738
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.00483667197671048
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.00425521414344474
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0034358871965702864
+          },
+          {
+            "lema": "simbólico",
+            "aporte": 0.0028923895181766986
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.0024450916674948705
+          },
+          {
+            "lema": "situar",
+            "aporte": 0.002180466874746528
+          },
+          {
+            "lema": "material",
+            "aporte": 0.00214082202247841
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 14,
+        "documentos": [
+          "ishi",
+          "pan-ateneo"
+        ],
+        "coseno": 0.15045229040563146,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.009135631704938522
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.008770206436740981
+          },
+          {
+            "lema": "siglo",
+            "aporte": 0.004241445716035243
+          },
+          {
+            "lema": "cultural",
+            "aporte": 0.00420239058427172
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0032888274137778677
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.003018423355082764
+          },
+          {
+            "lema": "histórico",
+            "aporte": 0.0029611926042528098
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0026623840968677975
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.00254492597494716
+          },
+          {
+            "lema": "momento",
+            "aporte": 0.002397969665426863
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0023491624384127624
+          },
+          {
+            "lema": "mismo",
+            "aporte": 0.0022317043164921248
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 15,
+        "documentos": [
+          "ishi",
+          "traducir-mundos"
+        ],
+        "coseno": 0.144615567207565,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.01612418664877204
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.00812659007098111
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0072558839919474195
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.005659589513718988
+          },
+          {
+            "lema": "antropología",
+            "aporte": 0.0031925889564568648
+          },
+          {
+            "lema": "término",
+            "aporte": 0.0027805355673972657
+          },
+          {
+            "lema": "propio",
+            "aporte": 0.0027088633569937034
+          },
+          {
+            "lema": "tratar",
+            "aporte": 0.0025153731172084396
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0024670005572621223
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.0020961442643403654
+          },
+          {
+            "lema": "principio",
+            "aporte": 0.002071786129666342
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 16,
+        "documentos": [
+          "dato-construido",
+          "reinvencion-pan"
+        ],
+        "coseno": 0.14200986063708634,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.010568361583117209
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.006827161582693716
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.006076807910292394
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.005220770622059901
+          },
+          {
+            "lema": "objeto",
+            "aporte": 0.004533827119157282
+          },
+          {
+            "lema": "obra",
+            "aporte": 0.003928013073204748
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0036663889242279685
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.003299750031805171
+          },
+          {
+            "lema": "función",
+            "aporte": 0.00328856908454351
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.0030417448852854256
+          },
+          {
+            "lema": "mismo",
+            "aporte": 0.002071398870290973
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 17,
+        "documentos": [
+          "nuevas-formas",
+          "traducir-mundos"
+        ],
+        "coseno": 0.13381141426663148,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.015020716529609564
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.014939082200644296
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.007347089606874245
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.0035919104744718527
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.0026852201465766717
+          },
+          {
+            "lema": "científico",
+            "aporte": 0.0025447667119797763
+          },
+          {
+            "lema": "posición",
+            "aporte": 0.002285761211027543
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.002253107479441435
+          },
+          {
+            "lema": "conocimiento",
+            "aporte": 0.0022041268820622733
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.0022041268820622733
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 18,
+        "documentos": [
+          "dato-construido",
+          "ishi"
+        ],
+        "coseno": 0.12479276235714297,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.01533234868178388
+          },
+          {
+            "lema": "década",
+            "aporte": 0.006013428209054692
+          },
+          {
+            "lema": "obra",
+            "aporte": 0.0056986757683603695
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.004531099798082409
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0043697193743084065
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004078404749354512
+          },
+          {
+            "lema": "lectura",
+            "aporte": 0.0036776337807441916
+          },
+          {
+            "lema": "mismo",
+            "aporte": 0.002039202374677256
+          },
+          {
+            "lema": "término",
+            "aporte": 0.002033836199478023
+          },
+          {
+            "lema": "contexto",
+            "aporte": 0.001891241654851788
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 19,
+        "documentos": [
+          "cuando-pan",
+          "traducir-mundos"
+        ],
+        "coseno": 0.12347448668840635,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.010531713809493703
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.010155581173440358
+          },
+          {
+            "lema": "relación",
+            "aporte": 0.0047392712142721675
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.004062232469376143
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.002319793672245561
+          },
+          {
+            "lema": "vida",
+            "aporte": 0.002256795816320079
+          },
+          {
+            "lema": "significado",
+            "aporte": 0.0022066447981796333
+          },
+          {
+            "lema": "proceso",
+            "aporte": 0.002206644798179633
+          },
+          {
+            "lema": "situado",
+            "aporte": 0.002162073236905191
+          },
+          {
+            "lema": "científico",
+            "aporte": 0.0019541815795104615
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.001654983598634725
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 20,
+        "documentos": [
+          "dato-construido",
+          "nuevas-formas"
+        ],
+        "coseno": 0.10913333798665309,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.014283068554018976
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.00899678068158043
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.006383381139072797
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.004463458923130929
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.003687205197369029
+          },
+          {
+            "lema": "realizar",
+            "aporte": 0.0016756375490066097
+          },
+          {
+            "lema": "valor",
+            "aporte": 0.0015260270535595907
+          },
+          {
+            "lema": "lugar",
+            "aporte": 0.0012109558121885652
+          },
+          {
+            "lema": "tipo",
+            "aporte": 0.0011410929768699944
+          },
+          {
+            "lema": "análisis",
+            "aporte": 0.0010771955672185345
+          },
+          {
+            "lema": "cercano",
+            "aporte": 0.0010297006415657343
+          }
+        ]
+      },
+      {
+        "escenario": "contenido_sin_pan",
+        "orden_proximidad": 21,
+        "documentos": [
+          "cuando-pan",
+          "dato-construido"
+        ],
+        "coseno": 0.09966701490352908,
+        "contribuciones": [
+          {
+            "lema": "poder",
+            "aporte": 0.010014514955780004
+          },
+          {
+            "lema": "hacer",
+            "aporte": 0.0061160073479942165
+          },
+          {
+            "lema": "tener",
+            "aporte": 0.005514679007913483
+          },
+          {
+            "lema": "figura",
+            "aporte": 0.004349012069266724
+          },
+          {
+            "lema": "trabajo",
+            "aporte": 0.003278561443856549
+          },
+          {
+            "lema": "forma",
+            "aporte": 0.002038669115998072
+          },
+          {
+            "lema": "década",
+            "aporte": 0.0017003228175038183
+          },
+          {
+            "lema": "nostalgia",
+            "aporte": 0.0016745603505719422
+          },
+          {
+            "lema": "permitir",
+            "aporte": 0.0016452417427352862
+          }
+        ]
+      }
+    ]
+  }
+}

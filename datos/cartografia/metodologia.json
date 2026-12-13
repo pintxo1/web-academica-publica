@@ -1,0 +1,390 @@
+{
+  "version": "0.3.0-c01b",
+  "fuente_version": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "propuesta",
+  "datos": {
+    "escenarios": [
+      {
+        "id": "completo",
+        "regla": "Vista A consolidada, ámbito hispano, con todas las claves del tokenizado léxico."
+      },
+      {
+        "id": "sin_funcionales",
+        "regla": "Vista A; se excluyen tokens marcados como funcionales y adverbios incluidos en la lista de fase 2b."
+      },
+      {
+        "id": "contenido",
+        "regla": "Vista A; entre los tokens no funcionales se conservan nombres comunes, verbos, adjetivos y adverbios elegibles. Se excluyen los nombres propios reconocidos y las claves ser, estar y haber. Rige el etiquetado consolidado 2c."
+      },
+      {
+        "id": "contenido_sin_pan",
+        "regla": "Contenido sin la clave pan. En 2c se volvieron a calcular los vectores TF-IDF y sus normas antes de obtener los cosenos."
+      }
+    ],
+    "notas": [
+      {
+        "clave": "corpus",
+        "fase": "2c",
+        "descripcion": "Siete artículos de 2023–2026. La vista A toma el cuerpo científico depurado; conserva voces incorporadas. El recorte lingüístico del análisis conserva bloques clasificados en español o mixtos según la regla del motor."
+      },
+      {
+        "clave": "consolidacion",
+        "fase": "2c",
+        "descripcion": "El procesamiento consolidado combina segmentación y revisión tipográfica previas con tokenización, lematización y correcciones derivadas. El cotejo dirigido Apple–spaCy de 164 observaciones no estima la exactitud general del corpus."
+      },
+      {
+        "clave": "medidas-lexicas",
+        "fase": "2c",
+        "descripcion": "Frecuencia absoluta en tokens; tasa por mil con denominador del escenario original; DF en siete documentos; DP compara proporciones del término entre documentos con el peso de sus tamaños. Especificidad: log2 de la razón de proporciones de artículo y resto, con 0,5 para evento y complemento en cada lado."
+      },
+      {
+        "clave": "redes",
+        "fase": "2c",
+        "descripcion": "Coocurrencia no dirigida entre claves distintas de contenido en una secuencia válida, a distancia de hasta 5 o 10 posiciones léxicas, contando posiciones funcionales. Se conservan las barreras de bloque, oración, página e idioma. Umbral n≥4; soporte mínimo 2 documentos en la transversal y 1 en la documental. PMI en bits con marginales de extremos y universo de pares científicos del ámbito correspondiente; grado cuenta vecinos y fuerza suma frecuencias."
+      },
+      {
+        "clave": "subgrafos",
+        "fase": "3",
+        "descripcion": "Proyección editorial C-02a/C-02 con exclusiones de pares documentadas en la revisión editorial. Dimensiones, grado y fuerza describen el subgrafo; pesos y denominadores científicos se conservan. Grado y fuerza originales se mantienen nulos."
+      },
+      {
+        "clave": "seleccion",
+        "fase": "3",
+        "descripcion": "Se retienen funcionales, artefactos, identificadores, hápax exclusivos y casos pendientes. Frecuencia de corpus, tasa y DF: presencia en ≥2 documentos, sin celdas positivas inferiores a 3. DP y desgloses: siete celdas de al menos 3. Especificidad: siete componentes de contenido de al menos 3; la diferencia con el recuento general debe ser cero o al menos 3 en cada documento."
+      },
+      {
+        "clave": "divulgacion",
+        "fase": "3",
+        "descripcion": "La resta entre redes agregadas y documentales deja complementos para etiquetas seleccionadas; las ventanas anidadas también permiten deducir recuentos en posiciones 6–10. Los niveles de agregado y el riesgo residual requieren decisión editorial. Se omiten desgloses de soporte por documento en la red transversal."
+      },
+      {
+        "clave": "afinidades",
+        "fase": "2c",
+        "descripcion": "Coseno entre vectores TF-IDF documentales. Identifica proximidad léxica bajo un escenario; la comparación de los cuatro escenarios informa sobre sensibilidad al vocabulario. La precisión se conserva tal como consta en las matrices de origen."
+      },
+      {
+        "clave": "bibliografia",
+        "fase": "3",
+        "descripcion": "Piloto parcial: autoridades editoriales, presencias cotejadas y una citación textual adjudicada. La autoridad externa de Kopytoff carece de enlace con la referencia citada. El estado del esquema indica cotejo del piloto dentro de un paquete en propuesta."
+      },
+      {
+        "clave": "historia-guiones",
+        "fase": "2",
+        "descripcion": "Serie histórica del ensayo tipográfico: se ensayaron 180 de 251 casos; el Jaccard de aristas a ventana 5 fue 0,974. El ensayo corresponde a fase 2 y su universo difiere de la capa consolidada 2c."
+      },
+      {
+        "clave": "revision-editorial",
+        "fase": "3",
+        "descripcion": "Se usa la referencia preferida de 2c. Los DOI de Del dato construido, El pan en la cultura popular española y Traducir mundos proceden del investigador; en el tercer caso también el título preferido. El cotejo final de la edición anticipada sigue pendiente. Los campos ausentes permanecen nulos."
+      },
+      {
+        "clave": "limites",
+        "fase": "3",
+        "descripcion": "Selección para revisión privada. La evidencia léxica depende del etiquetado, la cobertura de lenguas y la selección. Se conservan vacías las expresiones y trayectorias; la cobertura de voces sigue siendo selectiva."
+      }
+    ],
+    "medidas": [
+      {
+        "clave": "documentos",
+        "fase": "2c",
+        "unidad": "documentos",
+        "valor": 7,
+        "denominador": null
+      },
+      {
+        "clave": "paginas-fisicas",
+        "fase": "2c",
+        "unidad": "paginas_pdf",
+        "valor": 155,
+        "denominador": null
+      },
+      {
+        "clave": "guiones-ensayados",
+        "fase": "2",
+        "unidad": "proporcion",
+        "valor": 0.7171314741035857,
+        "denominador": 251
+      },
+      {
+        "clave": "jaccard-historico-v5",
+        "fase": "2",
+        "unidad": "proporcion",
+        "valor": 0.974,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-con-complemento",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 1172,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-con-diferencia-corta",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 311,
+        "denominador": null
+      },
+      {
+        "clave": "cotejo-muestra-motores",
+        "fase": "2c",
+        "unidad": "adimensional",
+        "valor": 164,
+        "denominador": null
+      },
+      {
+        "clave": "tokens-completo",
+        "fase": "2c",
+        "unidad": "tokens",
+        "valor": 50953,
+        "denominador": null
+      },
+      {
+        "clave": "tokens-sin-funcionales",
+        "fase": "2c",
+        "unidad": "tokens",
+        "valor": 26985,
+        "denominador": null
+      },
+      {
+        "clave": "tokens-contenido",
+        "fase": "2c",
+        "unidad": "tokens",
+        "valor": 24584,
+        "denominador": null
+      },
+      {
+        "clave": "tokens-contenido-sin-pan",
+        "fase": "2c",
+        "unidad": "tokens",
+        "valor": 23921,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-transversal-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 482,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-transversal-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 363,
+        "denominador": 482
+      },
+      {
+        "clave": "aristas-v5-cuando-pan-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 39,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-cuando-pan-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 29,
+        "denominador": 39
+      },
+      {
+        "clave": "aristas-v5-dato-construido-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 169,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-dato-construido-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 141,
+        "denominador": 169
+      },
+      {
+        "clave": "aristas-v5-ishi-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 35,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-ishi-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 25,
+        "denominador": 35
+      },
+      {
+        "clave": "aristas-v5-nuevas-formas-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 77,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-nuevas-formas-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 63,
+        "denominador": 77
+      },
+      {
+        "clave": "aristas-v5-pan-ateneo-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 91,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-pan-ateneo-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 77,
+        "denominador": 91
+      },
+      {
+        "clave": "aristas-v5-reinvencion-pan-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 38,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-reinvencion-pan-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 31,
+        "denominador": 38
+      },
+      {
+        "clave": "aristas-v5-traducir-mundos-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 65,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v5-traducir-mundos-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 40,
+        "denominador": 65
+      },
+      {
+        "clave": "aristas-v10-transversal-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 1100,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-transversal-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 829,
+        "denominador": 1100
+      },
+      {
+        "clave": "aristas-v10-cuando-pan-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 92,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-cuando-pan-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 61,
+        "denominador": 92
+      },
+      {
+        "clave": "aristas-v10-dato-construido-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 387,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-dato-construido-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 327,
+        "denominador": 387
+      },
+      {
+        "clave": "aristas-v10-ishi-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 77,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-ishi-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 54,
+        "denominador": 77
+      },
+      {
+        "clave": "aristas-v10-nuevas-formas-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 181,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-nuevas-formas-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 140,
+        "denominador": 181
+      },
+      {
+        "clave": "aristas-v10-pan-ateneo-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 191,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-pan-ateneo-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 159,
+        "denominador": 191
+      },
+      {
+        "clave": "aristas-v10-reinvencion-pan-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 97,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-reinvencion-pan-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 74,
+        "denominador": 97
+      },
+      {
+        "clave": "aristas-v10-traducir-mundos-originales",
+        "fase": "2c",
+        "unidad": "aristas",
+        "valor": 124,
+        "denominador": null
+      },
+      {
+        "clave": "aristas-v10-traducir-mundos-seleccion",
+        "fase": "3",
+        "unidad": "aristas",
+        "valor": 78,
+        "denominador": 124
+      }
+    ]
+  }
+}

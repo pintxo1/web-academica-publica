@@ -1,0 +1,54 @@
+/* Lectura relacional: reglas locales; no altera las páginas aprobadas. */
+.corpus{max-width:1100px}.corpus h1{color:var(--accent);font-size:clamp(32px,3.7vw,53px);font-weight:400;letter-spacing:-.045em;margin:0 0 22px}.corpus-header p{font-size:clamp(13px,1.25vw,17px);margin:0 0 16px;max-width:68ch}.corpus-header .corpus-kicker{font-size:11px;letter-spacing:.04em;color:#555;margin:0 0 14px}.corpus-header>a{font-size:13px}.corpus-intro{font-size:12px;color:#555;margin:30px 0 12px}.corpus-trail{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12px;min-height:44px;margin:0 0 12px}.corpus button{font:inherit;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;padding:5px 0;min-height:32px}.corpus button:hover,.corpus button:focus-visible{color:var(--accent);text-decoration:underline}.corpus button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.corpus-trail button[aria-current=location]{color:var(--accent);font-weight:600}.corpus-panels{display:flex;gap:0;overflow-x:auto;overscroll-behavior-inline:contain;align-items:stretch;scroll-behavior:smooth;padding-bottom:16px;scrollbar-width:thin}.corpus-panel{flex:0 0 min(390px,88%);min-width:0;padding:14px 25px 20px 5px;overflow-wrap:anywhere}.corpus-panel+.corpus-panel{border-left:1px solid #ddd;padding-left:24px}.corpus-panel h2{font-size:clamp(20px,2.1vw,29px);font-weight:400;color:var(--accent);line-height:1.25;letter-spacing:-.04em;margin:0 0 20px}.corpus-panel h3{font-size:12px;font-weight:400;color:#555;margin:24px 0 8px}.corpus-panel p{font-size:14px;margin:0 0 14px}.corpus-panel ul{list-style:none;margin:0;padding:0}.corpus-panel li{margin:0 0 10px;font-size:13px}.corpus-note-link{color:var(--accent)!important;text-decoration:underline;text-underline-offset:3px}.corpus-note-link::before{content:'· ';text-decoration:none}.corpus-panel .reason{font-size:12px;color:#555;margin:0 0 9px;padding-left:12px}.corpus-source a{display:inline-block;margin:3px 10px 3px 0;min-height:30px;color:var(--accent)}.corpus-source .source-title{font-size:12px;color:#444}.corpus-status{color:#555;font-size:12px;margin:8px 0 0}.corpus-panel:focus{outline:none}.corpus-panel:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}.corpus-trail .trail-reset{margin-left:auto;text-decoration:underline}@media(max-width:650px){.corpus-panels{display:block;overflow:visible;padding:0}.corpus-panel,.corpus-panel+.corpus-panel{padding:8px 0 0;border:0}.corpus-panel:not(:last-child){display:none}.corpus-trail .trail-reset{margin-left:0}}@media(prefers-reduced-motion:reduce){.corpus-panels{scroll-behavior:auto}}
+.corpus-page{padding-top:clamp(32px,4.8vw,70px)}.corpus-header p{font-size:14px;line-height:1.75;max-width:64ch}.corpus-header .corpus-kicker{font-size:11px;line-height:1.5;letter-spacing:.06em;margin:0 0 15px;max-width:none}@media(max-width:700px){.corpus h1{margin-bottom:17px}.corpus-header p{font-size:13px}}@media(max-width:650px){.corpus button,.corpus-source a{min-height:44px}}
+
+/* v0.7.0.1: stacked note sheets, no horizontal gesture required. */
+.corpus-panels{position:relative;display:flex;align-items:stretch;gap:0;overflow:hidden;min-height:330px;padding:0;scroll-behavior:auto;container-type:inline-size;}
+.corpus-panels .corpus-panel{position:relative;z-index:2;flex:1 1 0;min-width:0;display:block;padding:18px 22px 24px 24px;border-left:1px solid #bbb;background:#fff;}
+.corpus-panels .corpus-panel:first-child{border-left:0;padding-left:5px;}
+.corpus-panels .corpus-tab{position:relative;z-index:3;flex:0 0 44px;min-width:44px;display:flex;align-items:center;gap:12px;flex-direction:column;padding:13px 5px;border-left:1px solid #ccc;border-top:1px solid #ccc;background:#fff;line-height:1.25;min-height:300px;}
+.corpus-panels .corpus-tab[hidden]{display:none;}
+.corpus-tab .tab-number{font-size:10px;color:#666;}
+.corpus-tab .tab-title{writing-mode:vertical-rl;font-size:13px;}
+.corpus-panels .corpus-tab:hover,.corpus-panels .corpus-tab:focus-visible{color:var(--accent);border-top-color:var(--accent);text-decoration:none;}
+.corpus-panels .corpus-tab:focus-visible{outline-offset:-3px;}
+.corpus-panels .corpus-ghost{position:absolute;top:0;bottom:0;z-index:1;pointer-events:none;overflow:hidden;display:block!important;}
+@container (max-width:539px){
+ .corpus-panels .corpus-tab{flex:1 1 0;min-width:0;min-height:44px;flex-direction:row;align-items:center;gap:5px;padding:8px 7px;border-bottom:1px solid #ddd;}
+ .corpus-tab .tab-title{writing-mode:horizontal-tb;font-size:11px;overflow-wrap:anywhere;}
+ .corpus-panels .corpus-panel{flex:1 0 100%;border-left:0;padding:15px 0 20px;}
+}
+/* Match the container breakpoint for layouts, including narrow content in desktop. */
+.corpus-panels:has(.corpus-tab){flex-wrap:nowrap;}
+@container (max-width:539px){.corpus-panels .corpus-panel{width:100%;}}
+.corpus-panels.compact{flex-wrap:wrap;min-height:0;}.corpus-panels.compact:has(.corpus-tab){flex-wrap:wrap;}
+.corpus-panels.compact .corpus-panel{flex-basis:100%;padding-left:0;border-left:0;}
+
+.corpus-modes{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:13px}.corpus-modes a{min-height:32px;align-content:center}
+
+/* v0.52.1a: the shared laboratory rhythm, without changing the note stack. */
+.corpus-page{padding-top:clamp(16px,2.2vw,30px)}
+.corpus{max-width:1300px;min-width:0}
+.corpus .corpus-header h1{font-size:clamp(29px,3vw,40px);margin:0 0 5px}
+.corpus .corpus-header p{font-size:15px;line-height:1.55;max-width:90ch;margin:0 0 8px}
+.corpus .corpus-header .corpus-kicker{font-size:11px;line-height:1.5;letter-spacing:.04em;margin:0 0 7px;max-width:none;overflow-wrap:anywhere}
+.lab-reading-workspace{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:12px clamp(22px,3vw,42px);align-items:start;margin-top:12px}
+.lab-reading-primary,.lab-reading-guide{min-width:0}
+.corpus .lab-workspace-title{font-size:clamp(19px,1.75vw,23px);line-height:1.3;font-weight:400;margin:0 0 8px;color:var(--ink)}
+.lab-reading-guide h2{color:var(--accent);font-size:18px;line-height:1.35;font-weight:400;letter-spacing:-.025em;margin:0 0 7px}
+.lab-reading-guide p{font-size:14px;line-height:1.55;margin:0 0 8px}
+.lab-reading-guide details{margin:2px 0 8px}
+.lab-reading-guide summary{cursor:pointer;min-height:36px;padding:7px 0;color:var(--accent);font-size:14px}
+.lab-reading-guide summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lab-reading-guide>a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:13px}
+.corpus-trail{min-height:36px;margin:0 0 6px;gap:4px 10px;font-size:13px}
+.corpus-panels .corpus-panel{padding-top:10px}
+.corpus-panels .corpus-panel h2{font-size:clamp(18px,1.55vw,23px);margin:0 0 10px;line-height:1.35}
+.corpus-panel h3{margin:16px 0 5px;font-size:13px}
+.corpus-panels .corpus-index-panel{background:#f5f6fa;padding:12px}
+.corpus-index-panel .corpus-concept-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}
+.corpus-index-panel .corpus-concept-index li{margin:0;min-width:0}
+.corpus-index-panel .corpus-note-link{font-size:14px;line-height:1.4;min-height:36px;width:100%;overflow-wrap:anywhere;text-decoration:none}
+.corpus-index-panel .corpus-note-link:hover,.corpus-index-panel .corpus-note-link:focus-visible{text-decoration:underline}
+@container (max-width:420px){.corpus-index-panel .corpus-concept-index{grid-template-columns:1fr}}
+@media(max-width:850px){.lab-reading-workspace{grid-template-columns:minmax(0,1fr)}.lab-reading-guide{margin-top:6px}.lab-reading-guide summary,.corpus-index-panel .corpus-note-link{min-height:44px}}

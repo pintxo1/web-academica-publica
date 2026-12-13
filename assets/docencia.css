@@ -1,0 +1,5 @@
+/* v0.12.1: ejes de trabajo, solo Docencia. */
+.research .teaching-axes{list-style:disc;padding-left:1.2em;margin:12px 0 0;font-size:14px;line-height:1.75;max-width:64ch}
+.research .teaching-axes li{padding-left:.15em;margin:0 0 10px}
+.research .teaching-axes li::marker{color:var(--accent);font-size:.7em}
+@media(max-width:700px){.research .teaching-axes{font-size:13px}}

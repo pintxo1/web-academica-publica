@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0-c03",
+  "referencia_cientifica": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "candidato",
+  "datos": {
+    "titulo": "Cómo se investigó el corpus",
+    "secciones": [
+      {
+        "titulo": "Qué se ha leído",
+        "texto": "Siete artículos publicados entre 2023 y 2026. El análisis léxico toma el cuerpo científico depurado en español y bloques asimilados por contexto. Títulos, resúmenes, notas, bibliografías, pies y otros materiales editoriales se tratan aparte. La bibliografía constituye una fuente diferente. Se usan las referencias definitivas proporcionadas por el investigador. En Traducir mundos, los resultados textuales corresponden a la publicación anticipada."
+      },
+      {
+        "titulo": "Palabras y recuentos",
+        "texto": "Un token es una unidad del texto reconocida durante la segmentación. Un lema es la clave bajo la cual se agrupan formas, como elaborar y elaboraba. Las palabras funcionales organizan la frase. El filtro de contenido busca nombres comunes, verbos, adjetivos y adverbios informativos, con exclusiones para funcionales, auxiliares y nombres reconocidos. El etiquetado puede equivocarse y su cobertura por idioma es desigual."
+      },
+      {
+        "titulo": "Frecuencia y especificidad",
+        "texto": "La frecuencia absoluta cuenta apariciones. La tasa por mil divide ese recuento por las unidades analizadas y lo escala para hacer comparables longitudes. La frecuencia documental indica en cuántas publicaciones aparece una clave. La especificidad compara la tasa de la clave en un artículo frente al resto, con un ajuste pequeño para ceros y recuentos bajos. El diccionario usa 24.584 unidades de contenido, con el denominador original por artículo. Un cero observado, una clave no suministrada y un cálculo ausente tienen estados distintos."
+      },
+      {
+        "titulo": "Asociaciones y PMI",
+        "texto": "Se cuentan dos claves de contenido distintas si aparecen a cinco o diez posiciones o menos y dentro de un tramo compatible con las barreras del análisis. Las palabras funcionales ocupan su posición. El PMI mide cuánto se aparta la asociación observada de lo esperable dadas las frecuencias marginales de los extremos. Se expresa en bits y puede destacar asociaciones de poco soporte. La selección combina frecuencia conjunta, alcance documental, PMI y lectura de la publicación."
+      },
+      {
+        "titulo": "Afinidad léxica",
+        "texto": "Cada documento se representa mediante un vector. El peso de una clave combina su presencia en el texto y su distribución entre los siete artículos. El coseno compara la orientación de dos vectores. Se cotejan cuatro escenarios: vocabulario completo, exclusión de funcionales, contenido y contenido sin pan. En este último se vuelven a estimar vectores y normas. La comparación ayuda a distinguir efectos de una palabra dominante, el léxico gramatical y el vocabulario de contenido."
+      },
+      {
+        "titulo": "Alcance de las inferencias",
+        "texto": "Las frecuencias y asociaciones sirven para localizar regularidades y preguntas de lectura. La importancia conceptual depende de cómo se elabora una categoría y de quién habla. La similitud léxica se interpreta con los argumentos, géneros y materiales de cada artículo. Una entrada bibliográfica indica presencia. Una cita comprobada permite describir un uso argumentativo concreto. La influencia teórica exige evidencia adicional. La coincidencia entre estudios con materiales relacionados debe entenderse atendiendo a esa procedencia."
+      },
+      {
+        "titulo": "Reproducibilidad y procedencia",
+        "texto": "El diccionario consulta la vista y las correcciones lingüísticas custodiadas. Conserva los denominadores y reutiliza las especificidades, asociaciones y cosenos de referencia. El manifiesto identifica los archivos mediante SHA-256. Los pasajes publicados se localizan por página física del PDF. El expediente de trabajo conserva los insumos editoriales y el ZIP se limita a los recursos candidatos a integración."
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+/* Only the verified, local embedded edition. Original palette and SVG intact. */
+html.dmp-embedded body {display:flex;flex-direction:column;min-height:0;height:100dvh}
+.dmp-embedded body:not(.temporal-ready) header{display:none}
+.dmp-embedded body.temporal-ready header{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 8px;padding:4px 9px;max-height: none;overflow:visible}
+.dmp-embedded .cartografia-heading,.dmp-embedded .presentation-modes,.dmp-embedded .exploration-modes,.dmp-embedded .temporal-control-row {display:none!important}
+.dmp-embedded header .presentation-primary{order:2;margin-left:auto;flex:0 0 auto;width:auto}
+.dmp-embedded header .presentation-tools{order:1;flex:1 1 auto;width:auto}
+.dmp-embedded header #mode-control{order:3;flex:1 0 100%;width:100%;display:block}
+.dmp-embedded #mode-control[data-dmp-empty="true"]{display:none}
+.dmp-embedded .map-tools-controls{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.dmp-embedded #theme-light{min-width:0;font-size:12px;padding:4px 8px}
+.dmp-embedded .presentation-tools button{min-height:32px;padding:4px 7px}
+.dmp-embedded body.temporal-ready main{flex:1 1 0;min-height:0;height:auto}
+/* The title and edition already appear in the host; keep counts and graph legend. */
+.dmp-embedded main svg > text[x="57"][y="50"],.dmp-embedded main svg > text[x="59"][y="77"],.dmp-embedded main svg > text[x="1740"][y="75"],.dmp-embedded main svg > path[d="M58 96 H1742"]{display:none}
+.dmp-embedded body.temporal-ready #temporal-controls{padding:4px 9px}
+.dmp-embedded #ritmos-grafica{height:clamp(34px,8vh,64px)}
+.dmp-embedded #info.open{top:48px;right:9px;max-height:calc(100dvh - 60px)}
+@media(max-width:600px){.dmp-embedded header .presentation-primary{margin-left:0}.dmp-embedded #info.open{top:80px;max-height:calc(100dvh - 92px)}.dmp-embedded .presentation-zoom input{width:55px}.dmp-embedded header .presentation-tools{flex-basis:100%}.dmp-embedded .presentation-settings-content{top:100px}}
+@media(prefers-reduced-motion:reduce){.dmp-embedded *, .dmp-embedded *::before,.dmp-embedded *::after{transition:none!important;animation:none!important}}
+.dmp-embedded #temporal-slider{display:none!important}
+
+.dmp-embedded #temporal-date{display:none!important}
+.dmp-embedded .ritmos-controls{grid-template-columns:minmax(0,max-content) minmax(0,1fr)}
+
+/* The legend and SVG occupy distinct grid areas; no overlay at any width. */
+.dmp-embedded main > #map-legend,
+.dmp-embedded main > svg > #map-legend,
+.dmp-embedded main > svg > path[d="M58 1026 H1742"],
+.dmp-embedded main > svg > text[x="1740"][y="49"]{display:none!important}
+.dmp-embedded body.temporal-ready header[data-dmp-empty="true"]{display:none}
+.dmp-embedded header .presentation-primary,.dmp-embedded header .presentation-tools{display:none!important}
+.dmp-embedded main{position:relative;display:grid;isolation:isolate;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);grid-template-areas:"map";min-width:0;min-height:0}
+.dmp-embedded main > svg{grid-area:map;min-width:0;min-height:0;width:100%;height:100%;max-width:100%;max-height:100%}
+.dmp-map-key{grid-area:key;box-sizing:border-box;justify-self:end;align-self:start;width:min(248px,100%);max-height:100%;overflow:auto;background:#142230;color:#dce6f2;border:1px solid #405365;font:14px/1.45 system-ui,sans-serif;overscroll-behavior:contain;margin:0}
+.dmp-embedded main[data-dmp-key-layout="side"]{grid-template-columns:minmax(0,1fr) min(248px,30%);grid-template-rows:minmax(0,1fr);grid-template-areas:"map key";gap:8px}
+.dmp-embedded main[data-dmp-key-layout="side"] > .dmp-map-key{width:100%;align-self:stretch}
+.dmp-embedded main[data-dmp-key-layout="closed"] > .dmp-map-key{display:none}
+.dmp-embedded main[data-dmp-key-layout="stack"]{grid-template-areas:"key" "map";grid-template-rows:minmax(0,min(40%,250px)) minmax(0,1fr)}
+.dmp-embedded main[data-dmp-key-layout="stack"] > .dmp-map-key{width:100%;align-self:stretch}
+.dmp-map-key summary{cursor:pointer;font-weight:650;padding:9px 10px;min-height:24px}
+.dmp-map-key summary:focus-visible{outline:2px solid #7fb9e9;outline-offset:-3px}
+.dmp-map-key-content{padding:0 10px 10px}
+.dmp-map-key h3{margin:12px 0 6px;font-size:13px;font-weight:650;color:inherit}
+.dmp-map-key p{margin:6px 0;font-size:12px;line-height:1.45}
+.dmp-map-key-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.dmp-map-key-list li{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:baseline;gap:6px;font-size:13px}
+.dmp-key-dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid #8393a8;justify-self:center;align-self:start;margin-top:3px;box-sizing:border-box}
+.dmp-key-g1{background:#65d4b4}.dmp-key-comparative{background:#efb86b}.dmp-key-expert{background:#c8a3ef}.dmp-key-bridge{background:#7fb9e9}.dmp-key-reference{background:#8393a8}
+.dmp-key-line{display:inline-block;width:24px;border-top:2px solid currentColor;align-self:start;margin-top:8px}.dmp-key-dashed{border-top-style:dashed}
+.dmp-embedded body.theme-light .dmp-map-key{background:#fff;color:#243340;border-color:#aab8c5}
+.dmp-embedded #info.open{z-index:5}
+/* Shapes verified against the pinned model and the rendered original SVG. */
+.dmp-key-shape{width:10px;height:10px;background:currentColor;justify-self:center;align-self:start;margin-top:3px}
+.dmp-key-diamond{transform:rotate(45deg);width:8px;height:8px;margin-top:4px}
+.dmp-key-triangle{clip-path:polygon(50% 0,100% 100%,0 100%);width:12px;height:11px}
+
+/* v0.83.0: focus marker follows the node, including in SVG. */
+.dmp-embedded .node:focus-visible .core{stroke:#f5fcff;stroke-width:3;vector-effect:non-scaling-stroke}
+.dmp-embedded body.theme-light .node:focus-visible .core{stroke:#2545b8}
+.dmp-embedded [id^="pan-"][hidden]{display:none!important}

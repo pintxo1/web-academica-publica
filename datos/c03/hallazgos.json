@@ -1,0 +1,3361 @@
+{
+  "version": "1.0.0-c03",
+  "referencia_cientifica": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "candidato",
+  "datos": [
+    {
+      "id": "general-oficio-y-valor",
+      "modulo": "anatomia",
+      "titular": "El pan acredita valor en el hacer y en el consumo",
+      "resultado": "Tres estudios vinculan prácticas de obrador, percepción y juicio sobre el buen pan.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 5, 9, 16 · reinvencion-pan pp. 7, 14, 22 · cuando-pan pp. 9, 13, 16.",
+      "interpretacion": "La destreza material entra en la valoración junto con el espacio y el trato.",
+      "alcance_y_limites": "Los trabajos comparten terreno y algunos materiales. Su convergencia no constituye replicación independiente.",
+      "publicaciones": [
+        "nuevas-formas",
+        "reinvencion-pan",
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            5,
+            9,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            14,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            13,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tres paneles enlazados de prácticas, espacios y criterios.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-nostalgia-presente",
+      "modulo": "anatomia",
+      "titular": "La nostalgia orienta elecciones en el presente",
+      "resultado": "Los textos de pan sitúan el recuerdo en decisiones de compra y maneras de valorar una elaboración recuperada.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 14, 15 · reinvencion-pan pp. 19, 20 · cuando-pan pp. 6, 7, 9.",
+      "interpretacion": "La memoria actúa como recurso de comparación. Boym permite distinguir la distancia reflexiva del regreso idealizado.",
+      "alcance_y_limites": "La recurrencia de relatos entre trabajos limita cualquier estimación de prevalencia.",
+      "publicaciones": [
+        "nuevas-formas",
+        "reinvencion-pan",
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            19,
+            20
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            7,
+            9
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Comparación de contextos por artículo.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-archivo-ritual",
+      "modulo": "anatomia",
+      "titular": "El archivo del Ateneo desplaza la pregunta hacia los ritos",
+      "resultado": "En el estudio histórico, el pan articula prácticas del ciclo vital y la evidencia depende de fichas digitalizadas.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 7, 10, 12, 26 · cuando-pan pp. 13, 16.",
+      "interpretacion": "La continuidad del objeto permite ver el cambio de problema, de valoración de consumo a mediación ritual.",
+      "alcance_y_limites": "Las fichas permiten afirmaciones situadas. Su distribución es irregular.",
+      "publicaciones": [
+        "pan-ateneo",
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            7,
+            10,
+            12,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            13,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Dos tarjetas de objeto, evidencia y pregunta.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-mediaciones-materiales",
+      "modulo": "anatomia",
+      "titular": "Los objetos intervienen en relaciones diferentes",
+      "resultado": "El pan circula como alimento, trabajo y mediador ritual. En el corpus gallego, objetos e impresos pueden representar vínculos con América.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en reinvencion-pan pp. 6, 14, 22 · pan-ateneo pp. 10, 17, 26 · dato-construido pp. 19, 21.",
+      "interpretacion": "La atención a lo material permite seguir relaciones a través de objetos sin asumir que todos tienen la misma función.",
+      "alcance_y_limites": "La comparación transversal es una hipótesis de lectura. Los escenarios documentales son distintos.",
+      "publicaciones": [
+        "reinvencion-pan",
+        "pan-ateneo",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            6,
+            14,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            10,
+            17,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            19,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Mapa de objetos y relaciones por artículo.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-archivo-y-lectura",
+      "modulo": "anatomia",
+      "titular": "Dos estudios hacen visible cómo se construye la evidencia digital",
+      "resultado": "El Ateneo coteja transcripciones y facsímiles. El estudio gallego audita datos y usa marcadores para seleccionar casos de lectura.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 5, 7, 12 · dato-construido pp. 9, 12, 13, 23.",
+      "interpretacion": "Los procedimientos tratan el archivo como una mediación con efectos sobre lo observable.",
+      "alcance_y_limites": "El primer estudio trabaja con fichas históricas y el segundo con literatura codificada.",
+      "publicaciones": [
+        "pan-ateneo",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            5,
+            7,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            9,
+            12,
+            13,
+            23
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Dos diagramas paralelos del paso de archivo a lectura.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-traduccion-situada",
+      "modulo": "anatomia",
+      "titular": "La traducción conecta derechos y comunicación en problemas distintos",
+      "resultado": "En Ishi se discute la inteligibilidad cultural de los derechos. Traducir mundos sitúa la comunicación en relaciones de confianza y autoridad.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en ishi pp. 6, 11, 12, 13 · traducir-mundos pp. 8, 10, 14, 15.",
+      "interpretacion": "Ambos ensayos permiten interrogar los límites de trasladar categorías entre situaciones.",
+      "alcance_y_limites": "La comparación no establece una evolución del pensamiento ni equivalencia entre ambos problemas.",
+      "publicaciones": [
+        "ishi",
+        "traducir-mundos"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            6,
+            11,
+            12,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            8,
+            10,
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz de problemas, mediaciones y escala.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-visibilidad",
+      "modulo": "anatomia",
+      "titular": "Hacer visible un proceso modifica la pregunta",
+      "resultado": "El obrador expone cómo se hace el pan. El flujo digital hace inspeccionables las operaciones que conducen a la lectura.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 7, 9, 10 · dato-construido pp. 9, 12, 13.",
+      "interpretacion": "La visibilidad sirve como punto de comparación entre confianza en una práctica y trazabilidad de una evidencia.",
+      "alcance_y_limites": "La analogía cruza objetos y métodos diferentes. No implica una categoría común en los artículos.",
+      "publicaciones": [
+        "nuevas-formas",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            10
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            9,
+            12,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Diagrama comparado de operaciones observables.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-relaciones-de-autoridad",
+      "modulo": "anatomia",
+      "titular": "La autoridad se examina en contextos de producción y circulación",
+      "resultado": "Ishi confronta versiones sobre un episodio. Traducir mundos estudia la disputa por el conocimiento experto.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en ishi pp. 9, 10, 12 · traducir-mundos pp. 3, 8, 14.",
+      "interpretacion": "Poner en relación ambas lecturas permite comparar quién puede narrar y bajo qué criterios su relato gana autoridad.",
+      "alcance_y_limites": "Las escalas y géneros de los artículos limitan la equivalencia del vocabulario.",
+      "publicaciones": [
+        "ishi",
+        "traducir-mundos"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            9,
+            10,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            3,
+            8,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tabla de contrastes entre actores, evidencia y autoridad.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-tres-trabajos-cercanos",
+      "modulo": "anatomia",
+      "titular": "Tres estudios de pan artesano conservan su proximidad sin «pan»",
+      "resultado": "Los tres pares entre Cuando el pan, Nuevas formas y Reinvención del pan ocupan las primeras posiciones en contenido sin la clave dominante.",
+      "evidencia_cuantitativa": [
+        {
+          "escenario": "contenido",
+          "orden_proximidad": 1,
+          "documentos": [
+            "cuando-pan",
+            "nuevas-formas"
+          ],
+          "coseno": 0.9125356572067681,
+          "contribuciones": [
+            {
+              "lema": "pan",
+              "aporte": 0.664586520996899
+            },
+            {
+              "lema": "obrador",
+              "aporte": 0.024289758515732385
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.022435799449825967
+            },
+            {
+              "lema": "masa",
+              "aporte": 0.02083127706828455
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.012482039978935114
+            },
+            {
+              "lema": "panadero",
+              "aporte": 0.007821389146389674
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.00732097791114227
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.006343331792573583
+            },
+            {
+              "lema": "ver",
+              "aporte": 0.006333442108870032
+            },
+            {
+              "lema": "comer",
+              "aporte": 0.003910694573194837
+            }
+          ]
+        },
+        {
+          "escenario": "contenido",
+          "orden_proximidad": 2,
+          "documentos": [
+            "nuevas-formas",
+            "reinvencion-pan"
+          ],
+          "coseno": 0.8309268075642497,
+          "contribuciones": [
+            {
+              "lema": "pan",
+              "aporte": 0.5523718599583156
+            },
+            {
+              "lema": "masa",
+              "aporte": 0.01975019130931035
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.019144299068798543
+            },
+            {
+              "lema": "obrador",
+              "aporte": 0.01594328339038952
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.013675140925754467
+            },
+            {
+              "lema": "panadero",
+              "aporte": 0.013347865164047039
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.009915770532545796
+            },
+            {
+              "lema": "ver",
+              "aporte": 0.009207289392745479
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.007329047784925154
+            },
+            {
+              "lema": "persona",
+              "aporte": 0.0052613082244259875
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.004656100945717158
+            }
+          ]
+        },
+        {
+          "escenario": "contenido",
+          "orden_proximidad": 3,
+          "documentos": [
+            "cuando-pan",
+            "reinvencion-pan"
+          ],
+          "coseno": 0.8071314422230155,
+          "contribuciones": [
+            {
+              "lema": "pan",
+              "aporte": 0.5624645481761427
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.015955683313846
+            },
+            {
+              "lema": "obrador",
+              "aporte": 0.01428354703044359
+            },
+            {
+              "lema": "masa",
+              "aporte": 0.013251348931213727
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.008968486333560113
+            },
+            {
+              "lema": "ver",
+              "aporte": 0.008770001716311761
+            },
+            {
+              "lema": "significado",
+              "aporte": 0.008150846553862324
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.007920885365822321
+            },
+            {
+              "lema": "consumo",
+              "aporte": 0.006863479604070074
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.006707201317833417
+            },
+            {
+              "lema": "panadero",
+              "aporte": 0.005493671934785995
+            }
+          ]
+        },
+        {
+          "escenario": "contenido_sin_pan",
+          "orden_proximidad": 1,
+          "documentos": [
+            "cuando-pan",
+            "nuevas-formas"
+          ],
+          "coseno": 0.7399511677981147,
+          "contribuciones": [
+            {
+              "lema": "obrador",
+              "aporte": 0.07248758940639123
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.06695484508294983
+            },
+            {
+              "lema": "masa",
+              "aporte": 0.062166491196631576
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.03724997876620214
+            },
+            {
+              "lema": "panadero",
+              "aporte": 0.023341263136226156
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.02184789282826428
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.018930317077906007
+            },
+            {
+              "lema": "ver",
+              "aporte": 0.018900803432012916
+            },
+            {
+              "lema": "comer",
+              "aporte": 0.011670631568113078
+            },
+            {
+              "lema": "consumidor",
+              "aporte": 0.010373894727211626
+            }
+          ]
+        },
+        {
+          "escenario": "contenido_sin_pan",
+          "orden_proximidad": 2,
+          "documentos": [
+            "nuevas-formas",
+            "reinvencion-pan"
+          ],
+          "coseno": 0.6476967378954136,
+          "contribuciones": [
+            {
+              "lema": "masa",
+              "aporte": 0.045923199691098024
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.04451437737051656
+            },
+            {
+              "lema": "obrador",
+              "aporte": 0.037071366823848276
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.03179747566502224
+            },
+            {
+              "lema": "panadero",
+              "aporte": 0.03103649315484972
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.02305617718459998
+            },
+            {
+              "lema": "ver",
+              "aporte": 0.02140881487043904
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.017041522266878245
+            },
+            {
+              "lema": "persona",
+              "aporte": 0.012233608497393736
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.010826378851899122
+            },
+            {
+              "lema": "trabajo",
+              "aporte": 0.01060584150491599
+            }
+          ]
+        },
+        {
+          "escenario": "contenido_sin_pan",
+          "orden_proximidad": 3,
+          "documentos": [
+            "cuando-pan",
+            "reinvencion-pan"
+          ],
+          "coseno": 0.5896978802354941,
+          "contribuciones": [
+            {
+              "lema": "tener",
+              "aporte": 0.03845650088679864
+            },
+            {
+              "lema": "obrador",
+              "aporte": 0.034426306178076196
+            },
+            {
+              "lema": "masa",
+              "aporte": 0.031938495011509686
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.021615909256640992
+            },
+            {
+              "lema": "ver",
+              "aporte": 0.021137520226908662
+            },
+            {
+              "lema": "significado",
+              "aporte": 0.019645228070850358
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.019090973987346743
+            },
+            {
+              "lema": "consumo",
+              "aporte": 0.01654240713410243
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.016165744102188774
+            },
+            {
+              "lema": "panadero",
+              "aporte": 0.013240886991567767
+            }
+          ]
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 7, 9, 14 · reinvencion-pan pp. 7, 14, 20 · cuando-pan pp. 6, 7, 9.",
+      "interpretacion": "Oficio, obrador y masa sostienen parte de la proximidad, junto con materiales relacionados.",
+      "alcance_y_limites": "El coseno compara distribución de vocabulario. La convergencia puede incluir reutilización de materiales.",
+      "publicaciones": [
+        "nuevas-formas",
+        "reinvencion-pan",
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            14,
+            20
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            7,
+            9
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Gráfico de pendientes por escenario.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "general-bibliografia-comun",
+      "modulo": "anatomia",
+      "titular": "La bibliografía sobre alimentación enlaza los cuatro estudios del pan",
+      "resultado": "El capítulo de Contreras sobre el pan y la cultura alimentaria está presente en los cuatro trabajos. Bourdieu y Lefebvre coinciden en los tres estudios de pan artesano.",
+      "evidencia_cuantitativa": {
+        "alcance": 4,
+        "unidad": "publicaciones con presencia",
+        "denominador": 7,
+        "obra": "obra-45baaf2f27ef35338c31f9ea"
+      },
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 19, 20, 21 · pan-ateneo pp. 27 · reinvencion-pan pp. 23, 24 · cuando-pan pp. 18, 19.",
+      "interpretacion": "Las referencias compartidas permiten seguir tradiciones de lectura sobre alimento, gusto y espacio.",
+      "alcance_y_limites": "La presencia de una obra no acredita la función de la cita en cada artículo ni influencia teórica.",
+      "publicaciones": [
+        "nuevas-formas",
+        "pan-ateneo",
+        "reinvencion-pan",
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            19,
+            20,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            27
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            23,
+            24
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            18,
+            19
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz publicación–obra con símbolos separados para citas cotejadas.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "nuevas-formas-oficio-visible",
+      "modulo": "retrato",
+      "titular": "El obrador vuelve visible el trabajo",
+      "resultado": "La descripción de los locales sitúa elaboración, venta y mirada de los consumidores en relación.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 7, 9, 10.",
+      "interpretacion": "La organización del espacio ayuda a revalorizar el oficio.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "nuevas-formas"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            10
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "nuevas-formas-fotoelicitacion",
+      "modulo": "retrato",
+      "titular": "Las imágenes abren preguntas sobre la práctica",
+      "resultado": "Las fotografías suscitan descripciones del trabajo y de su dimensión corporal.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 5, 6, 13.",
+      "interpretacion": "La imagen interviene en la producción de evidencia etnográfica.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "nuevas-formas"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            5,
+            6,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "nuevas-formas-criterios-del-pan",
+      "modulo": "retrato",
+      "titular": "El buen pan reúne criterios heterogéneos",
+      "resultado": "El artículo compara cualidades sensoriales, nutricionales, saludables y sostenibles.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 5, 16, 17.",
+      "interpretacion": "La valoración enlaza cualidades materiales con juicios situados.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "nuevas-formas"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            5,
+            16,
+            17
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "ishi-paisaje",
+      "modulo": "retrato",
+      "titular": "El paisaje incluye relaciones y cosmología",
+      "resultado": "Sueños y relatos vinculan lugares, costumbre, comunidad y tierra.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en ishi pp. 5, 6.",
+      "interpretacion": "El paisaje funciona como una forma situada de comprender el mundo.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "ishi"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            5,
+            6
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "ishi-versiones",
+      "modulo": "retrato",
+      "titular": "El caso de Wowunupo tiene versiones divergentes",
+      "resultado": "El ensayo contrasta la narración asociada a Ishi con otras reconstrucciones del episodio.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en ishi pp. 9, 10.",
+      "interpretacion": "Quién cuenta los hechos condiciona qué daños y responsabilidades resultan visibles.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "ishi"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            9,
+            10
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "ishi-derechos",
+      "modulo": "retrato",
+      "titular": "La universalidad se confronta con derechos situados",
+      "resultado": "El texto recurre a debates antropológicos para discutir la inteligibilidad local de los derechos.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en ishi pp. 11, 12, 13.",
+      "interpretacion": "El diálogo entre marcos culturales aparece como un problema práctico.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "ishi"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            11,
+            12,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "reinvencion-pan-habilidad",
+      "modulo": "retrato",
+      "titular": "La destreza se reconoce en movimientos y ritmos",
+      "resultado": "La descripción examina repetición, coordinación, aprendizaje y tacto.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en reinvencion-pan pp. 7, 13, 14.",
+      "interpretacion": "La eficacia artesanal se aprende y se encarna.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "reinvencion-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            13,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "reinvencion-pan-prototipo",
+      "modulo": "retrato",
+      "titular": "La comparación con la tortilla delimita el pan prototípico",
+      "resultado": "El cierre compara trabajo y cualidades del pan artesano con una preparación prototípica en otro contexto.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en reinvencion-pan pp. 21, 22.",
+      "interpretacion": "La analogía permite formular una eficacia estética a partir de prácticas y exigencias de elaboración.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "reinvencion-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            21,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "reinvencion-pan-bricolaje",
+      "modulo": "retrato",
+      "titular": "Los panaderos combinan recursos y saberes situados",
+      "resultado": "La lectura de Lévi-Strauss sitúa al panadero en relación con su material y con las formas de percibirlo.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en reinvencion-pan pp. 4, 6, 22.",
+      "interpretacion": "El bricolaje sirve para pensar la reinvención como práctica situada.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "reinvencion-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            4,
+            6,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "cuando-pan-nostalgia",
+      "modulo": "retrato",
+      "titular": "La memoria interviene en el juicio cotidiano",
+      "resultado": "El artículo vincula el recuerdo del pan y su pérdida con un redescubrimiento contemporáneo.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en cuando-pan pp. 6, 7, 9.",
+      "interpretacion": "La nostalgia reflexiva permite analizar la distancia respecto del pasado.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            7,
+            9
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "cuando-pan-espacio",
+      "modulo": "retrato",
+      "titular": "Comprar pan puede ser una relación con el lugar",
+      "resultado": "La lectura del obrador reúne trato, percepción y producción del espacio.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en cuando-pan pp. 9, 10, 13.",
+      "interpretacion": "El valor del alimento se construye también en la interacción.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            10,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "cuando-pan-gourmet",
+      "modulo": "retrato",
+      "titular": "La gourmetización reúne precio, gusto y discurso ecológico",
+      "resultado": "El cierre considera restaurantes y compras que valoran cualidades organolépticas y origen.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en cuando-pan pp. 13, 16, 17.",
+      "interpretacion": "Los criterios de calidad articulan economía y sensibilidad.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            13,
+            16,
+            17
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "pan-ateneo-mediador",
+      "modulo": "retrato",
+      "titular": "El pan media en ritos del ciclo vital",
+      "resultado": "La lectura de fichas reúne usos profilácticos, circulación y elaboración ritual.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 10, 14, 17, 26.",
+      "interpretacion": "El alimento participa en la organización de vínculos rituales.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            10,
+            14,
+            17,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "pan-ateneo-silencios",
+      "modulo": "retrato",
+      "titular": "Los silencios de las fichas limitan la comparación",
+      "resultado": "El artículo contrasta imágenes y transcripciones y discute ausencias del registro.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 7, 12, 13.",
+      "interpretacion": "La falta de mención documenta un límite de observación.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            7,
+            12,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "pan-ateneo-mapas",
+      "modulo": "retrato",
+      "titular": "El mapa describe prácticas registradas",
+      "resultado": "La distribución espacial se usa como recurso exploratorio.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 22, 25, 26.",
+      "interpretacion": "La densidad de fichas y la variabilidad descriptiva limitan la generalización.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            22,
+            25,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "traducir-mundos-deficit",
+      "modulo": "retrato",
+      "titular": "La falta de información explica solo parte del conflicto",
+      "resultado": "La crítica al modelo del déficit sitúa la confianza y la autoridad en el problema.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en traducir-mundos pp. 3, 5, 6, 8.",
+      "interpretacion": "Los públicos intervienen en cómo se reconoce el conocimiento.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "traducir-mundos"
+      ],
+      "fuentes": [
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            3,
+            5,
+            6,
+            8
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "traducir-mundos-traduccion",
+      "modulo": "retrato",
+      "titular": "Traducir ciencia transforma relaciones de validez",
+      "resultado": "La lectura de Bohannan y la discusión de mediaciones muestran fricción y diferencias de criterio.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en traducir-mundos pp. 9, 10, 11, 15.",
+      "interpretacion": "La traducción permite examinar la producción de equivalencias situadas.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "traducir-mundos"
+      ],
+      "fuentes": [
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            9,
+            10,
+            11,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "traducir-mundos-principios",
+      "modulo": "retrato",
+      "titular": "La responsabilidad narrativa forma parte de la práctica científica",
+      "resultado": "Los principios heurísticos abordan la agencia pública, el desacuerdo y el encuadre narrativo.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en traducir-mundos pp. 12, 13, 14.",
+      "interpretacion": "La propuesta ofrece orientaciones para diseñar situaciones de comunicación.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "traducir-mundos"
+      ],
+      "fuentes": [
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            12,
+            13,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "dato-construido-archivo",
+      "modulo": "retrato",
+      "titular": "El tamaño del archivo y la densidad de marcadores son medidas distintas",
+      "resultado": "El artículo compara la concentración por autoría con tasas normalizadas.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en dato-construido pp. 13, 14, 15.",
+      "interpretacion": "La composición del archivo condiciona cualquier lectura agregada.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            13,
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "dato-construido-marcadores",
+      "modulo": "retrato",
+      "titular": "Los marcadores conducen a escenas de interpretación",
+      "resultado": "Las concordancias permiten discriminar usos y la lectura cercana distingue representación, objetos y mediaciones.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en dato-construido pp. 10, 11, 17, 19, 21.",
+      "interpretacion": "La figura del emigrante se construye de maneras diferentes según la escena.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            10,
+            11,
+            17,
+            19,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "dato-construido-control",
+      "modulo": "retrato",
+      "titular": "Un control negativo calibra la lectura del lexicón",
+      "resultado": "La flor seca aporta un caso sin activaciones confirmadas en el procedimiento descrito.",
+      "evidencia_cuantitativa": null,
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en dato-construido pp. 21, 23, 24.",
+      "interpretacion": "El cero se refiere al instrumento y su corpus, y deja abierta la interpretación textual.",
+      "alcance_y_limites": "Lectura del argumento del artículo y de sus materiales editados.",
+      "publicaciones": [
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            21,
+            23,
+            24
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Tarjeta con referencia a página y contexto del argumento.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "eje-oficio-materialidad",
+      "modulo": "trayectorias",
+      "titular": "Materialidad, prácticas y oficio",
+      "resultado": "Sigue cómo objetos, espacios y destrezas organizan la práctica. Las claves alternan conceptos amplios y marcadores del trabajo observado.",
+      "evidencia_cuantitativa": [
+        {
+          "lema": "materialidad",
+          "termino": "t-cdc3b4861117f12afb752f17",
+          "n": 4,
+          "documentos": 2
+        },
+        {
+          "lema": "material",
+          "termino": "t-40b30b4e8f0d137056ac497e",
+          "n": 61,
+          "documentos": 7
+        },
+        {
+          "lema": "práctica",
+          "termino": "t-742c77a37f1777650c4b72c2",
+          "n": 77,
+          "documentos": 7
+        },
+        {
+          "lema": "oficio",
+          "termino": "t-0d8c2c134948e920892b9e64",
+          "n": 4,
+          "documentos": 1
+        },
+        {
+          "lema": "obrador",
+          "termino": "t-0ae6295d2ccd63997607d86f",
+          "n": 84,
+          "documentos": 3
+        },
+        {
+          "lema": "habilidad",
+          "termino": "t-610c01cacbeb479338ae9321",
+          "n": 5,
+          "documentos": 1
+        },
+        {
+          "lema": "masa",
+          "termino": "t-e7b69c7f6d8d805ee89ceadb",
+          "n": 98,
+          "documentos": 4
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 7, 9, 10 · reinvencion-pan pp. 7, 14 · cuando-pan pp. 9, 13 · pan-ateneo pp. 7, 10, 26.",
+      "interpretacion": "Continuidad en los trabajos artesanales, con formación del valor en el lugar y la práctica. En el Ateneo, la materialidad se desplaza a la mediación ritual y documental.",
+      "alcance_y_limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz.",
+      "publicaciones": [
+        "nuevas-formas",
+        "reinvencion-pan",
+        "cuando-pan",
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            10
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            7,
+            10,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz por publicación con filas por clave y fichas de contexto.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": [
+        "t-cdc3b4861117f12afb752f17",
+        "t-40b30b4e8f0d137056ac497e",
+        "t-742c77a37f1777650c4b72c2",
+        "t-0d8c2c134948e920892b9e64",
+        "t-0ae6295d2ccd63997607d86f",
+        "t-610c01cacbeb479338ae9321",
+        "t-e7b69c7f6d8d805ee89ceadb"
+      ]
+    },
+    {
+      "id": "eje-memoria-temporalidad",
+      "modulo": "trayectorias",
+      "titular": "Memoria, nostalgia y temporalidad",
+      "resultado": "Distingue experiencia del pasado, prácticas de recuerdo y temporalidad. La consulta reúne pistas léxicas que requieren distinguir quién recuerda y qué se compara.",
+      "evidencia_cuantitativa": [
+        {
+          "lema": "memoria",
+          "termino": "t-0c9a4577a1c63a51c8d3f37e",
+          "n": 15,
+          "documentos": 6
+        },
+        {
+          "lema": "nostalgia",
+          "termino": "t-f0cc9b7bf0cb92e5bca6d191",
+          "n": 37,
+          "documentos": 4
+        },
+        {
+          "lema": "recuerdo",
+          "termino": "t-b539dc0c7061b2a33b1bdb87",
+          "n": 12,
+          "documentos": 4
+        },
+        {
+          "lema": "recordar",
+          "termino": "t-1ca1f2f19eb206e0e714d05e",
+          "n": 12,
+          "documentos": 6
+        },
+        {
+          "lema": "temporalidad",
+          "termino": "t-7ce7f00bbff61ad0e43029b9",
+          "n": 2,
+          "documentos": 1
+        },
+        {
+          "lema": "pasado",
+          "termino": "t-e520f182d4ee1dd6f3fd2aa9",
+          "n": 32,
+          "documentos": 6
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en nuevas-formas pp. 14, 15 · cuando-pan pp. 6, 7, 9 · reinvencion-pan pp. 19, 20 · dato-construido pp. 15, 24.",
+      "interpretacion": "Continuidad de nostalgia y recuerdo en el pan artesano. La historia de archivo o la comparación por décadas son problemas temporales diferentes.",
+      "alcance_y_limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz.",
+      "publicaciones": [
+        "nuevas-formas",
+        "cuando-pan",
+        "reinvencion-pan",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            7,
+            9
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            19,
+            20
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            15,
+            24
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz por publicación con filas por clave y fichas de contexto.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": [
+        "t-0c9a4577a1c63a51c8d3f37e",
+        "t-f0cc9b7bf0cb92e5bca6d191",
+        "t-b539dc0c7061b2a33b1bdb87",
+        "t-1ca1f2f19eb206e0e714d05e",
+        "t-7ce7f00bbff61ad0e43029b9",
+        "t-e520f182d4ee1dd6f3fd2aa9"
+      ]
+    },
+    {
+      "id": "eje-juicios-y-afectos",
+      "modulo": "trayectorias",
+      "titular": "Afectos, moralidad y valoración",
+      "resultado": "Explora sensibilidad, juicio y criterios de valor. Las voces y los casos aportan el contexto para diferenciar gusto, emoción y moralidad.",
+      "evidencia_cuantitativa": [
+        {
+          "lema": "afecto",
+          "termino": "t-33ebcffcac93ea573dfaa1e4",
+          "n": 5,
+          "documentos": 3
+        },
+        {
+          "lema": "afectivo",
+          "termino": "t-00c25d99191f9b7cced33415",
+          "n": 11,
+          "documentos": 5
+        },
+        {
+          "lema": "emoción",
+          "termino": "t-693cdcbd54ca278001aa6c80",
+          "n": 14,
+          "documentos": 3
+        },
+        {
+          "lema": "emocional",
+          "termino": "t-510f639e799bd6f60caf8a2c",
+          "n": 10,
+          "documentos": 2
+        },
+        {
+          "lema": "moral",
+          "termino": "t-6d11e92bbc4db371a2cf15bb",
+          "n": 33,
+          "documentos": 4
+        },
+        {
+          "lema": "moralidad",
+          "termino": "t-92cdbe043a59829dc1868226",
+          "n": 3,
+          "documentos": 1
+        },
+        {
+          "lema": "gusto",
+          "termino": "t-95f3aff4188f8ccf6f443b55",
+          "n": 19,
+          "documentos": 4
+        },
+        {
+          "lema": "estético",
+          "termino": "t-d9714598a1f9654944eced1a",
+          "n": 30,
+          "documentos": 5
+        },
+        {
+          "lema": "estética",
+          "termino": "t-c0b7dc2d1ba8e86ead3416f5",
+          "n": 13,
+          "documentos": 3
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en reinvencion-pan pp. 4, 14, 22 · cuando-pan pp. 9, 13, 16 · nuevas-formas pp. 5, 16 · pan-ateneo pp. 14, 17, 26.",
+      "interpretacion": "La eficacia estética y la recuperación del valor del pan ofrecen formulaciones emparentadas. El material del Ateneo desplaza la lectura a situaciones rituales.",
+      "alcance_y_limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz.",
+      "publicaciones": [
+        "reinvencion-pan",
+        "cuando-pan",
+        "nuevas-formas",
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            4,
+            14,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            13,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            5,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            14,
+            17,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz por publicación con filas por clave y fichas de contexto.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": [
+        "t-33ebcffcac93ea573dfaa1e4",
+        "t-00c25d99191f9b7cced33415",
+        "t-693cdcbd54ca278001aa6c80",
+        "t-510f639e799bd6f60caf8a2c",
+        "t-6d11e92bbc4db371a2cf15bb",
+        "t-92cdbe043a59829dc1868226",
+        "t-95f3aff4188f8ccf6f443b55",
+        "t-d9714598a1f9654944eced1a",
+        "t-c0b7dc2d1ba8e86ead3416f5"
+      ]
+    },
+    {
+      "id": "eje-relacion-mediacion",
+      "modulo": "trayectorias",
+      "titular": "Relación, mediación y traducción",
+      "resultado": "Sigue operaciones que ponen en relación prácticas y marcos de inteligibilidad. Una mención a relación o derecho tiene por sí sola poco poder diagnóstico.",
+      "evidencia_cuantitativa": [
+        {
+          "lema": "relación",
+          "termino": "t-c1ce6993ecfe5e6e2e1644a2",
+          "n": 86,
+          "documentos": 7
+        },
+        {
+          "lema": "relacional",
+          "termino": "t-d16181d36c6b22f472eae633",
+          "n": 25,
+          "documentos": 3
+        },
+        {
+          "lema": "mediación",
+          "termino": "t-b32ee7781cb6a689121d5807",
+          "n": 52,
+          "documentos": 3
+        },
+        {
+          "lema": "mediador",
+          "termino": "t-11318b138c1d82fe8a465324",
+          "n": 15,
+          "documentos": 1
+        },
+        {
+          "lema": "traducción",
+          "termino": "t-cfedc14a33938988d228d60d",
+          "n": 30,
+          "documentos": 4
+        },
+        {
+          "lema": "fricción",
+          "termino": "t-f8f671a8c519c2ed1250f53a",
+          "n": 11,
+          "documentos": 1
+        },
+        {
+          "lema": "derecho",
+          "termino": "t-bf11f5652fbf62ba920488ea",
+          "n": 41,
+          "documentos": 5
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en ishi pp. 6, 11, 12 · traducir-mundos pp. 8, 10, 14, 15 · pan-ateneo pp. 10, 26 · dato-construido pp. 11, 21.",
+      "interpretacion": "Analogías entre paisaje y derechos, traducción en ciencia y mediación ritual. El corpus ofrece desplazamientos de problema y escala, sin una secuencia evolutiva acreditada.",
+      "alcance_y_limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz.",
+      "publicaciones": [
+        "ishi",
+        "traducir-mundos",
+        "pan-ateneo",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            6,
+            11,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            8,
+            10,
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            10,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            11,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz por publicación con filas por clave y fichas de contexto.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": [
+        "t-c1ce6993ecfe5e6e2e1644a2",
+        "t-d16181d36c6b22f472eae633",
+        "t-b32ee7781cb6a689121d5807",
+        "t-11318b138c1d82fe8a465324",
+        "t-cfedc14a33938988d228d60d",
+        "t-f8f671a8c519c2ed1250f53a",
+        "t-bf11f5652fbf62ba920488ea"
+      ]
+    },
+    {
+      "id": "eje-emigracion-y-archivo",
+      "modulo": "trayectorias",
+      "titular": "Migración, escenas y evidencia de archivo",
+      "resultado": "La familia de migración se coteja con las escenas y el procedimiento que las vuelve legibles. Las claves de método tienen un alcance más amplio.",
+      "evidencia_cuantitativa": [
+        {
+          "lema": "migración",
+          "termino": "t-77ef46fef6505eecba207e46",
+          "n": 2,
+          "documentos": 2
+        },
+        {
+          "lema": "emigración",
+          "termino": "t-602f68b367a8caec96232596",
+          "n": 19,
+          "documentos": 1
+        },
+        {
+          "lema": "migrante",
+          "termino": "t-43d689e6233ddef69b3d2617",
+          "n": 4,
+          "documentos": 1
+        },
+        {
+          "lema": "emigrante",
+          "termino": "t-1f67949b97324582213d34bc",
+          "n": 60,
+          "documentos": 1
+        },
+        {
+          "lema": "escena",
+          "termino": "t-e5f5935c4caa5b8ac7310295",
+          "n": 54,
+          "documentos": 3
+        },
+        {
+          "lema": "marcador",
+          "termino": "t-08ff464087023c194e0520b9",
+          "n": 77,
+          "documentos": 2
+        },
+        {
+          "lema": "archivo",
+          "termino": "t-247a8174ec0c61e4f6c2f029",
+          "n": 71,
+          "documentos": 4
+        },
+        {
+          "lema": "lectura",
+          "termino": "t-9c7c5f63075bc49e83263b93",
+          "n": 104,
+          "documentos": 4
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en dato-construido pp. 6, 10, 11, 17, 19, 21, 24 · pan-ateneo pp. 5, 7, 12.",
+      "interpretacion": "La figura del emigrante se concentra en el estudio literario, donde cambia entre escenas. La relación con el Ateneo se da en el método de archivo.",
+      "alcance_y_limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz.",
+      "publicaciones": [
+        "dato-construido",
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            6,
+            10,
+            11,
+            17,
+            19,
+            21,
+            24
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            5,
+            7,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Matriz por publicación con filas por clave y fichas de contexto.",
+      "estado_validacion": "hipotesis",
+      "datos_relacionados": [
+        "t-77ef46fef6505eecba207e46",
+        "t-602f68b367a8caec96232596",
+        "t-43d689e6233ddef69b3d2617",
+        "t-1f67949b97324582213d34bc",
+        "t-e5f5935c4caa5b8ac7310295",
+        "t-08ff464087023c194e0520b9",
+        "t-247a8174ec0c61e4f6c2f029",
+        "t-9c7c5f63075bc49e83263b93"
+      ]
+    },
+    {
+      "id": "afinidad-sensibilidad-ateneo",
+      "modulo": "afinidades",
+      "titular": "La cercanía del Ateneo cambia al excluir «pan»",
+      "resultado": "Los cuatro cosenos permiten comparar la posición del par.",
+      "evidencia_cuantitativa": [
+        {
+          "escenario": "completo",
+          "orden_proximidad": 8,
+          "documentos": [
+            "cuando-pan",
+            "pan-ateneo"
+          ],
+          "coseno": 0.9087910091059282,
+          "contribuciones": [
+            {
+              "lema": "el",
+              "aporte": 0.43230909566104525
+            },
+            {
+              "lema": "de",
+              "aporte": 0.1797550898320469
+            },
+            {
+              "lema": "pan",
+              "aporte": 0.05685758268735194
+            },
+            {
+              "lema": "y",
+              "aporte": 0.047111551981313476
+            },
+            {
+              "lema": "en",
+              "aporte": 0.04314564604510527
+            },
+            {
+              "lema": "que",
+              "aporte": 0.033992491844861826
+            },
+            {
+              "lema": "un",
+              "aporte": 0.027480202376108553
+            },
+            {
+              "lema": "este",
+              "aporte": 0.005449952085492388
+            }
+          ]
+        },
+        {
+          "escenario": "sin_funcionales",
+          "orden_proximidad": 4,
+          "documentos": [
+            "cuando-pan",
+            "pan-ateneo"
+          ],
+          "coseno": 0.5223368595393381,
+          "contribuciones": [
+            {
+              "lema": "pan",
+              "aporte": 0.4094569182613924
+            },
+            {
+              "lema": "ser",
+              "aporte": 0.03315712333364103
+            },
+            {
+              "lema": "haber",
+              "aporte": 0.007633772138876312
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.002439488053075691
+            },
+            {
+              "lema": "consumo",
+              "aporte": 0.0022288645579846976
+            },
+            {
+              "lema": "simbólico",
+              "aporte": 0.002146314018800079
+            },
+            {
+              "lema": "significado",
+              "aporte": 0.0020080139756609434
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.0017922769369535692
+            },
+            {
+              "lema": "alimentación",
+              "aporte": 0.0016137293152708584
+            },
+            {
+              "lema": "cultural",
+              "aporte": 0.0015267544277752624
+            }
+          ]
+        },
+        {
+          "escenario": "contenido",
+          "orden_proximidad": 4,
+          "documentos": [
+            "cuando-pan",
+            "pan-ateneo"
+          ],
+          "coseno": 0.53657070204588,
+          "contribuciones": [
+            {
+              "lema": "pan",
+              "aporte": 0.45464623949477717
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.002827459239949389
+            },
+            {
+              "lema": "consumo",
+              "aporte": 0.0025833386152983987
+            },
+            {
+              "lema": "simbólico",
+              "aporte": 0.002487659407324385
+            },
+            {
+              "lema": "significado",
+              "aporte": 0.002327364408393715
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.002077316992615877
+            },
+            {
+              "lema": "alimentación",
+              "aporte": 0.0018703735226278714
+            },
+            {
+              "lema": "cultural",
+              "aporte": 0.001769566327043155
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.0015579877444619082
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.0014906672863678751
+            }
+          ]
+        },
+        {
+          "escenario": "contenido_sin_pan",
+          "orden_proximidad": 11,
+          "documentos": [
+            "cuando-pan",
+            "pan-ateneo"
+          ],
+          "coseno": 0.1728928619199257,
+          "contribuciones": [
+            {
+              "lema": "poder",
+              "aporte": 0.0059670519004241885
+            },
+            {
+              "lema": "consumo",
+              "aporte": 0.0054518612951362745
+            },
+            {
+              "lema": "simbólico",
+              "aporte": 0.005249940506427524
+            },
+            {
+              "lema": "significado",
+              "aporte": 0.004911654965655283
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.004383956498270831
+            },
+            {
+              "lema": "alimentación",
+              "aporte": 0.003947224322462557
+            },
+            {
+              "lema": "cultural",
+              "aporte": 0.0037344814614899673
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.0032879673737031233
+            },
+            {
+              "lema": "ir",
+              "aporte": 0.0031458947094073087
+            },
+            {
+              "lema": "trabajo",
+              "aporte": 0.003125598614507908
+            }
+          ]
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 10, 26 · cuando-pan pp. 13, 16.",
+      "interpretacion": "El vocabulario compartido del alimento explica parte de la proximidad. La lectura distingue rito histórico y consumo contemporáneo.",
+      "alcance_y_limites": "Coseno TF-IDF bajo filtros alternativos. Las contribuciones publicadas son parciales.",
+      "publicaciones": [
+        "pan-ateneo",
+        "cuando-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            10,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            13,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Cuatro puntos por escenario con el rango de cada par.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "afinidad-extremo",
+      "modulo": "afinidades",
+      "titular": "Cuando el pan y Del dato construido son el par menos próximo",
+      "resultado": "Los cuatro cosenos permiten comparar la posición del par.",
+      "evidencia_cuantitativa": [
+        {
+          "escenario": "completo",
+          "orden_proximidad": 21,
+          "documentos": [
+            "cuando-pan",
+            "dato-construido"
+          ],
+          "coseno": 0.8212796052828063,
+          "contribuciones": [
+            {
+              "lema": "el",
+              "aporte": 0.40610203365906206
+            },
+            {
+              "lema": "de",
+              "aporte": 0.18067656276530067
+            },
+            {
+              "lema": "y",
+              "aporte": 0.04973333989288702
+            },
+            {
+              "lema": "un",
+              "aporte": 0.03659395681176763
+            },
+            {
+              "lema": "en",
+              "aporte": 0.036278244243195513
+            },
+            {
+              "lema": "que",
+              "aporte": 0.028224703630346896
+            },
+            {
+              "lema": "ser",
+              "aporte": 0.005893301280012773
+            },
+            {
+              "lema": "este",
+              "aporte": 0.005367113665725919
+            }
+          ]
+        },
+        {
+          "escenario": "sin_funcionales",
+          "orden_proximidad": 21,
+          "documentos": [
+            "cuando-pan",
+            "dato-construido"
+          ],
+          "coseno": 0.090855871033926,
+          "contribuciones": [
+            {
+              "lema": "ser",
+              "aporte": 0.03535204611662925
+            },
+            {
+              "lema": "poder",
+              "aporte": 0.0049100064050873965
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.002998611054535517
+            },
+            {
+              "lema": "haber",
+              "aporte": 0.0029576943344931214
+            },
+            {
+              "lema": "estar",
+              "aporte": 0.002887551385849016
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.0027037863910950896
+            },
+            {
+              "lema": "figura",
+              "aporte": 0.0021322727271556427
+            },
+            {
+              "lema": "trabajo",
+              "aporte": 0.001607442573094088
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.0009995370181785058
+            },
+            {
+              "lema": "década",
+              "aporte": 0.0008336495538250203
+            }
+          ]
+        },
+        {
+          "escenario": "contenido",
+          "orden_proximidad": 21,
+          "documentos": [
+            "cuando-pan",
+            "dato-construido"
+          ],
+          "coseno": 0.05666755287523136,
+          "contribuciones": [
+            {
+              "lema": "poder",
+              "aporte": 0.0056939405311351825
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.003477370824371844
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.003135474304847475
+            },
+            {
+              "lema": "figura",
+              "aporte": 0.0024727124779320045
+            },
+            {
+              "lema": "trabajo",
+              "aporte": 0.001864087673883542
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.0011591236081239479
+            },
+            {
+              "lema": "década",
+              "aporte": 0.0009667504666325493
+            },
+            {
+              "lema": "nostalgia",
+              "aporte": 0.0009521027322896317
+            },
+            {
+              "lema": "permitir",
+              "aporte": 0.000935433087257923
+            }
+          ]
+        },
+        {
+          "escenario": "contenido_sin_pan",
+          "orden_proximidad": 21,
+          "documentos": [
+            "cuando-pan",
+            "dato-construido"
+          ],
+          "coseno": 0.09966701490352908,
+          "contribuciones": [
+            {
+              "lema": "poder",
+              "aporte": 0.010014514955780004
+            },
+            {
+              "lema": "hacer",
+              "aporte": 0.0061160073479942165
+            },
+            {
+              "lema": "tener",
+              "aporte": 0.005514679007913483
+            },
+            {
+              "lema": "figura",
+              "aporte": 0.004349012069266724
+            },
+            {
+              "lema": "trabajo",
+              "aporte": 0.003278561443856549
+            },
+            {
+              "lema": "forma",
+              "aporte": 0.002038669115998072
+            },
+            {
+              "lema": "década",
+              "aporte": 0.0017003228175038183
+            },
+            {
+              "lema": "nostalgia",
+              "aporte": 0.0016745603505719422
+            },
+            {
+              "lema": "permitir",
+              "aporte": 0.0016452417427352862
+            }
+          ]
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en cuando-pan pp. 6, 9, 16 · dato-construido pp. 3, 10, 21.",
+      "interpretacion": "El primero se centra en consumo y memoria. El segundo en evidencia digital y representación literaria; la distancia no mide desacuerdo teórico.",
+      "alcance_y_limites": "Coseno TF-IDF bajo filtros alternativos. Las contribuciones publicadas son parciales.",
+      "publicaciones": [
+        "cuando-pan",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            9,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            3,
+            10,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Cuatro puntos por escenario con el rango de cada par.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": []
+    },
+    {
+      "id": "lexico-del-archivo",
+      "modulo": "universo-lexico",
+      "titular": "Dos archivos dejan huellas léxicas distintas",
+      "resultado": "Los términos indicados tienen distribuciones contrastables en los siete textos.",
+      "evidencia_cuantitativa": [
+        {
+          "id": "t-a71701aa189a94cd7e35e1fb",
+          "lema": "ficha",
+          "n": 45,
+          "df": 1,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 45,
+              "por_mil": 12.178619756427604,
+              "denominador": 3695,
+              "estado": "observado",
+              "especificidad": 9.00657047073711,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-11318b138c1d82fe8a465324",
+          "lema": "mediador",
+          "n": 15,
+          "df": 1,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 15,
+              "por_mil": 4.059539918809202,
+              "denominador": 3695,
+              "estado": "observado",
+              "especificidad": 7.452972140925288,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-1f67949b97324582213d34bc",
+          "lema": "emigrante",
+          "n": 60,
+          "df": 1,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 60,
+              "por_mil": 11.739385638818236,
+              "denominador": 5111,
+              "estado": "observado",
+              "especificidad": 8.848452742927444,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-08ff464087023c194e0520b9",
+          "lema": "marcador",
+          "n": 77,
+          "df": 2,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 74,
+              "por_mil": 14.478575621209156,
+              "denominador": 5111,
+              "estado": "observado",
+              "especificidad": 6.341403104057406,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 3,
+              "por_mil": 0.8119079837618404,
+              "denominador": 3695,
+              "estado": "observado",
+              "especificidad": -1.9130377678661443,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 7, 10, 26 · dato-construido pp. 10, 11, 21.",
+      "interpretacion": "La diferencia de vocabulario acompaña un cambio de unidades de observación y pregunta.",
+      "alcance_y_limites": "La frecuencia depende de la cobertura lingüística y no mide importancia conceptual.",
+      "publicaciones": [
+        "pan-ateneo",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            7,
+            10,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            10,
+            11,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Barras por mil con denominador y nota de contexto.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": [
+        "t-a71701aa189a94cd7e35e1fb",
+        "t-11318b138c1d82fe8a465324",
+        "t-1f67949b97324582213d34bc",
+        "t-08ff464087023c194e0520b9"
+      ]
+    },
+    {
+      "id": "lexico-epistemico",
+      "modulo": "universo-lexico",
+      "titular": "Déficit y fricción sitúan el problema de comunicar ciencia",
+      "resultado": "Los términos indicados tienen distribuciones contrastables en los siete textos.",
+      "evidencia_cuantitativa": [
+        {
+          "id": "t-28f569645a0526df5f96929d",
+          "lema": "déficit",
+          "n": 17,
+          "df": 1,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 17,
+              "por_mil": 6.669282071400549,
+              "denominador": 2549,
+              "estado": "observado",
+              "especificidad": 8.240576232763837,
+              "estado_especificidad": "calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-f8f671a8c519c2ed1250f53a",
+          "lema": "fricción",
+          "n": 11,
+          "df": 1,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 11,
+              "por_mil": 4.315417810906237,
+              "denominador": 2549,
+              "estado": "observado",
+              "especificidad": 7.634855171875883,
+              "estado_especificidad": "calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-f549cea2d40aad56de885dd0",
+          "lema": "credibilidad",
+          "n": 9,
+          "df": 1,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2517,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3956,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3104,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 9,
+              "por_mil": 3.5307963907414672,
+              "denominador": 2549,
+              "estado": "observado",
+              "especificidad": 7.359220729262455,
+              "estado_especificidad": "calculado"
+            }
+          ]
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en traducir-mundos pp. 3, 8, 10, 15.",
+      "interpretacion": "El vocabulario distingue el diagnóstico del déficit y la propuesta de traducción situada.",
+      "alcance_y_limites": "La frecuencia depende de la cobertura lingüística y no mide importancia conceptual.",
+      "publicaciones": [
+        "traducir-mundos"
+      ],
+      "fuentes": [
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            3,
+            8,
+            10,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Barras por mil con denominador y nota de contexto.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": [
+        "t-28f569645a0526df5f96929d",
+        "t-f8f671a8c519c2ed1250f53a",
+        "t-f549cea2d40aad56de885dd0"
+      ]
+    },
+    {
+      "id": "lexico-del-oficio",
+      "modulo": "universo-lexico",
+      "titular": "El vocabulario del obrador reúne espacio y elaboración",
+      "resultado": "Los términos indicados tienen distribuciones contrastables en los siete textos.",
+      "evidencia_cuantitativa": [
+        {
+          "id": "t-0ae6295d2ccd63997607d86f",
+          "lema": "obrador",
+          "n": 84,
+          "df": 3,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 26,
+              "por_mil": 10.329757647993643,
+              "denominador": 2517,
+              "estado": "observado",
+              "especificidad": 1.989161432393872,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 43,
+              "por_mil": 10.869565217391305,
+              "denominador": 3956,
+              "estado": "observado",
+              "especificidad": 2.450098981710707,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 15,
+              "por_mil": 4.832474226804123,
+              "denominador": 3104,
+              "estado": "observado",
+              "especificidad": 0.6256512204385244,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-e7b69c7f6d8d805ee89ceadb",
+          "lema": "masa",
+          "n": 98,
+          "df": 4,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 24,
+              "por_mil": 9.535160905840286,
+              "denominador": 2517,
+              "estado": "observado",
+              "especificidad": 1.5271470210671239,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 1,
+              "por_mil": 0.19565642731363725,
+              "denominador": 5111,
+              "estado": "observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 53,
+              "por_mil": 13.39737108190091,
+              "denominador": 3956,
+              "estado": "observado",
+              "especificidad": 2.6158672634113542,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 20,
+              "por_mil": 6.443298969072165,
+              "denominador": 3104,
+              "estado": "observado",
+              "especificidad": 0.8533272385016135,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        },
+        {
+          "id": "t-097cc227ae4f970ead8bfd72",
+          "lema": "panadero",
+          "n": 61,
+          "df": 3,
+          "distribucion": [
+            {
+              "documento": "cuando-pan",
+              "n": 10,
+              "por_mil": 3.972983710766786,
+              "denominador": 2517,
+              "estado": "observado",
+              "especificidad": 0.8374225930096192,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "dato-construido",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 5111,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "ishi",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3652,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "nuevas-formas",
+              "n": 36,
+              "por_mil": 9.100101112234581,
+              "denominador": 3956,
+              "estado": "observado",
+              "especificidad": 2.8995941341174247,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "pan-ateneo",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 3695,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            },
+            {
+              "documento": "reinvencion-pan",
+              "n": 15,
+              "por_mil": 4.832474226804123,
+              "denominador": 3104,
+              "estado": "observado",
+              "especificidad": 1.2054334820540005,
+              "estado_especificidad": "calculado"
+            },
+            {
+              "documento": "traducir-mundos",
+              "n": 0,
+              "por_mil": 0.0,
+              "denominador": 2549,
+              "estado": "cero_observado",
+              "especificidad": null,
+              "estado_especificidad": "no_calculado"
+            }
+          ]
+        }
+      ],
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en cuando-pan pp. 9, 13 · nuevas-formas pp. 7, 9, 10 · reinvencion-pan pp. 7, 14.",
+      "interpretacion": "Los recuentos se interpretan con las descripciones del trabajo artesanal y el lugar de compra.",
+      "alcance_y_limites": "La frecuencia depende de la cobertura lingüística y no mide importancia conceptual.",
+      "publicaciones": [
+        "cuando-pan",
+        "nuevas-formas",
+        "reinvencion-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            10
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Barras por mil con denominador y nota de contexto.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": [
+        "t-0ae6295d2ccd63997607d86f",
+        "t-e7b69c7f6d8d805ee89ceadb",
+        "t-097cc227ae4f970ead8bfd72"
+      ]
+    },
+    {
+      "id": "asociacion-masa-pan",
+      "modulo": "universo-lexico",
+      "titular": "Masa y pan se asocian en los tres estudios artesanales",
+      "resultado": "En una ventana de diez posiciones se observan 91 coocurrencias en 3 publicaciones, con PMI de 2.51 bits.",
+      "evidencia_cuantitativa": {
+        "arista": {
+          "red": "red-10-transversal",
+          "ventana": 10,
+          "documento": null,
+          "origen": "t-e7b69c7f6d8d805ee89ceadb",
+          "destino": "t-00e37ffae0562ab6818d8f4f",
+          "n": 91,
+          "pmi_bits": 2.5107237557574944,
+          "documentos": 3
+        },
+        "aristas_documentales": [
+          {
+            "red": "red-10-cuando-pan",
+            "ventana": 10,
+            "documento": "cuando-pan",
+            "origen": "t-e7b69c7f6d8d805ee89ceadb",
+            "destino": "t-00e37ffae0562ab6818d8f4f",
+            "n": 25,
+            "pmi_bits": 1.1548627475842907,
+            "documentos": 1
+          },
+          {
+            "red": "red-10-nuevas-formas",
+            "ventana": 10,
+            "documento": "nuevas-formas",
+            "origen": "t-e7b69c7f6d8d805ee89ceadb",
+            "destino": "t-00e37ffae0562ab6818d8f4f",
+            "n": 47,
+            "pmi_bits": 1.1697650198283074,
+            "documentos": 1
+          },
+          {
+            "red": "red-10-reinvencion-pan",
+            "ventana": 10,
+            "documento": "reinvencion-pan",
+            "origen": "t-e7b69c7f6d8d805ee89ceadb",
+            "destino": "t-00e37ffae0562ab6818d8f4f",
+            "n": 19,
+            "pmi_bits": 2.248615264346103,
+            "documentos": 1
+          }
+        ]
+      },
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en cuando-pan pp. 6, 9 · nuevas-formas pp. 7, 9, 15 · reinvencion-pan pp. 7, 14, 22.",
+      "interpretacion": "La asociación acompaña descripciones de elaboración y consumo, y aporta una pista de vocabulario compartido.",
+      "alcance_y_limites": "La frecuencia conjunta, el soporte documental y el contexto guían la elección. Los denominadores de PMI cambian por ámbito.",
+      "publicaciones": [
+        "cuando-pan",
+        "nuevas-formas",
+        "reinvencion-pan"
+      ],
+      "fuentes": [
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            9
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            14,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Barras de recuentos con PMI y soporte documental como anotaciones.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": [
+        "t-00e37ffae0562ab6818d8f4f",
+        "t-e7b69c7f6d8d805ee89ceadb"
+      ]
+    },
+    {
+      "id": "asociacion-ritual-pan",
+      "modulo": "universo-lexico",
+      "titular": "Ritual y pan se asocian en el estudio del Ateneo",
+      "resultado": "En una ventana de diez posiciones se observan 33 coocurrencias en una publicación, con PMI de 1.06 bits.",
+      "evidencia_cuantitativa": {
+        "arista": {
+          "red": "red-10-pan-ateneo",
+          "ventana": 10,
+          "documento": "pan-ateneo",
+          "origen": "t-00e37ffae0562ab6818d8f4f",
+          "destino": "t-7920fdeff9c52c2497a0cb07",
+          "n": 33,
+          "pmi_bits": 1.0594930847112785,
+          "documentos": 1
+        },
+        "aristas_documentales": [
+          {
+            "red": "red-10-pan-ateneo",
+            "ventana": 10,
+            "documento": "pan-ateneo",
+            "origen": "t-00e37ffae0562ab6818d8f4f",
+            "destino": "t-7920fdeff9c52c2497a0cb07",
+            "n": 33,
+            "pmi_bits": 1.0594930847112785,
+            "documentos": 1
+          }
+        ]
+      },
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en pan-ateneo pp. 10, 14, 17, 26.",
+      "interpretacion": "Las situaciones rituales organizan el argumento y el uso de las fichas.",
+      "alcance_y_limites": "La frecuencia conjunta, el soporte documental y el contexto guían la elección. Los denominadores de PMI cambian por ámbito.",
+      "publicaciones": [
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            10,
+            14,
+            17,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Barras de recuentos con PMI y soporte documental como anotaciones.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": [
+        "t-00e37ffae0562ab6818d8f4f",
+        "t-7920fdeff9c52c2497a0cb07"
+      ]
+    },
+    {
+      "id": "asociacion-traduccion-relacional",
+      "modulo": "universo-lexico",
+      "titular": "La asociación traducción–relacional se concentra en Traducir mundos",
+      "resultado": "En una ventana de diez posiciones se observan 13 coocurrencias en 2 publicaciones, con PMI de 5.49 bits.",
+      "evidencia_cuantitativa": {
+        "arista": {
+          "red": "red-10-transversal",
+          "ventana": 10,
+          "documento": null,
+          "origen": "t-d16181d36c6b22f472eae633",
+          "destino": "t-cfedc14a33938988d228d60d",
+          "n": 13,
+          "pmi_bits": 5.488386949329753,
+          "documentos": 2
+        },
+        "aristas_documentales": [
+          {
+            "red": "red-10-traducir-mundos",
+            "ventana": 10,
+            "documento": "traducir-mundos",
+            "origen": "t-d16181d36c6b22f472eae633",
+            "destino": "t-cfedc14a33938988d228d60d",
+            "n": 12,
+            "pmi_bits": 2.4940217278053307,
+            "documentos": 1
+          }
+        ]
+      },
+      "evidencia_textual_o_bibliografica": "Pasajes o referencias cotejados en traducir-mundos pp. 8, 10, 14, 15 · ishi pp. 6, 11, 12.",
+      "interpretacion": "La formulación ocupa un papel explícito en el ensayo de comunicación científica. La dispersión léxica se interpreta con cautela al comparar otros problemas de traducción.",
+      "alcance_y_limites": "La frecuencia conjunta, el soporte documental y el contexto guían la elección. Los denominadores de PMI cambian por ámbito.",
+      "publicaciones": [
+        "traducir-mundos",
+        "ishi"
+      ],
+      "fuentes": [
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            8,
+            10,
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "ishi",
+          "paginas": [
+            6,
+            11,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "representacion_visual": "Barras de recuentos con PMI y soporte documental como anotaciones.",
+      "estado_validacion": "acreditado",
+      "datos_relacionados": [
+        "t-cfedc14a33938988d228d60d",
+        "t-d16181d36c6b22f472eae633"
+      ]
+    }
+  ]
+}

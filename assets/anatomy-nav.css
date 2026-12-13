@@ -1,0 +1,12 @@
+/* One shared navigation across the three tools of Anatomy. In normal flow, above the exploration controls. */
+.anatomy-tools{margin:8px 0 7px;padding:4px 10px 5px;background:#f5f6fa;min-width:0;font-size:13px;line-height:1.4}
+.anatomy-tools-home{display:inline-flex;align-items:center;gap:7px;min-height:28px;color:var(--accent);font-weight:600;text-decoration:none;font-size:13px}
+.anatomy-tools-links{display:flex;align-items:stretch;flex-wrap:wrap;gap:0 14px}
+.anatomy-tools-links a{display:inline-flex;align-items:center;gap:6px;min-height:34px;font-size:13px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+.anatomy-tools-links a:hover,.anatomy-tools-links a:focus-visible,.anatomy-tools-home:hover,.anatomy-tools-home:focus-visible{text-decoration:underline;color:var(--accent)}
+.anatomy-tools-links a[aria-current]{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.anatomy-tools-dot{width:6px;height:6px;flex:none;border:1px solid var(--accent);border-radius:50%}
+.anatomy-tools-links a[aria-current] .anatomy-tools-dot{background:var(--accent)}
+@media(max-width:850px){.anatomy-tools-home,.anatomy-tools-links a{min-height:44px}}
+@media(max-width:700px){.anatomy-tools-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}.anatomy-tools-links a{font-size:13px}}
+@media(max-width:360px){.anatomy-tools-links{grid-template-columns:1fr}}

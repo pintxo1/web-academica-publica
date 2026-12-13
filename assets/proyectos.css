@@ -1,0 +1,83 @@
+/* v0.8.2: portfolio editorial, scoped to Proyectos digitales. */
+.portfolio{padding-top:clamp(32px,4.8vw,70px)}
+.portfolio .portfolio-body{max-width:1120px}
+.portfolio .portfolio-kicker{font-size:11px;line-height:1.5;letter-spacing:.06em;color:#555;margin:0 0 15px;max-width:none}
+.portfolio h1{color:var(--accent);font-size:clamp(32px,3.7vw,53px);font-weight:400;margin:0 0 22px;letter-spacing:-.045em}
+.portfolio p{font-size:14px;line-height:1.75;margin:0 0 12px;max-width:64ch}
+.portfolio-header{display:grid;grid-template-columns:minmax(0,1fr) minmax(155px,26%);gap:clamp(22px,4vw,58px);align-items:start}
+.portfolio .portfolio-lead{font-size:clamp(19px,1.85vw,26px);line-height:1.42;letter-spacing:-.045em;margin:0 0 20px;max-width:36ch}
+.portfolio .portfolio-description{font-size:14px;line-height:1.75;margin:0;max-width:64ch}
+.portfolio-index{padding-top:13px;position:relative;margin-top:3px;min-width:0}
+.project-link,.lab-links a,.dataset-list a{display:inline-flex;align-items:center;min-height:36px;overflow-wrap:anywhere;max-width:100%}
+.portfolio-index a{display:grid;grid-template-columns:42px minmax(0,1fr);gap:5px;font-size:12px;line-height:1.45;text-decoration:none;padding:9px 0;min-height:38px}
+.portfolio-index a span{color:var(--accent);font-size:12px;white-space:nowrap}
+.portfolio-index a:hover,.portfolio-index a:focus-visible{color:var(--accent);text-decoration:underline}
+.portfolio-section{margin-top:clamp(46px,6vw,86px);scroll-margin-top:20px;min-width:0}
+.portfolio-feature{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(20px,4vw,55px);align-items:center;margin-bottom:clamp(45px,6vw,84px)}
+.portfolio h2{font-size:clamp(22px,2.35vw,34px);font-weight:400;letter-spacing:-.045em;line-height:1.24;margin:8px 0 12px;overflow-wrap:anywhere}
+.portfolio-feature h2{font-size:clamp(26px,3vw,41px)}
+.portfolio-feature:last-child{margin-bottom:0}
+.portfolio-feature .project-visual{margin-bottom:0}
+.portfolio .project-meta{font-size:11px;color:#555;letter-spacing:.035em;line-height:1.5;margin:0 0 8px}
+.project-number{color:var(--accent);font-size:16px;margin-right:8px;white-space:nowrap}
+.portfolio .project-state{font-size:12px;color:#555;margin:0 0 12px}
+.portfolio .project-state.is-open{color:var(--accent)}
+.project-link{color:var(--accent);font-size:14px}
+.project-visual{display:block;color:var(--ink);min-width:0;text-decoration:none;margin:0 0 17px}
+.project-visual svg{display:block;width:100%;height:auto;overflow:visible}
+.project-visual .motif-accent,.lab-motif span:nth-child(3){color:var(--accent);stroke:var(--accent)}
+.feature-visual .motif{transition:transform .42s ease;transform-origin:55% 45%}
+.feature-visual:hover .motif,.feature-visual:focus-visible .motif{transform:scale(1.035)}
+.motif-caption{display:block;font-size:10px;color:#666;line-height:1.4;margin-top:6px}
+.portfolio-section-head{display:flex;align-items:baseline;gap:8px;margin-bottom:12px}
+.portfolio-section-head h2{flex:1;margin:0}
+.portfolio-up{display:grid;place-items:center;flex:0 0 44px;height:44px;text-decoration:none;font-size:24px}
+.dataset-list{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:28px}
+.dataset-list article,.lab-project>div{min-width:0}
+.portfolio h3{font-weight:400;font-size:clamp(17px,1.65vw,23px);line-height:1.4;letter-spacing:-.025em;margin:8px 0 10px;overflow-wrap:anywhere}
+.dataset-list a,.lab-links a{font-size:12px;color:var(--accent);display:flex;width:fit-content;overflow-wrap:anywhere;word-break:break-word}
+.lab-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,.45fr);gap:20px 36px;align-items:center;margin-top:28px}
+.lab-motif{font-size:clamp(12px,1.4vw,20px);line-height:1.9;white-space:pre;justify-self:center;color:#555}
+.lab-motif span{display:block}
+.lab-links{display:flex;gap:4px 20px;flex-wrap:wrap;margin:8px 0}
+@media(max-width:900px){.portfolio{padding-top:22px}.portfolio h1{margin-bottom:17px}.portfolio p{font-size:13px}}
+@media(max-width:640px){.portfolio-feature,.dataset-list,.lab-project{grid-template-columns:1fr}.portfolio-feature{gap:20px}.project-visual{margin-bottom:12px}.feature-visual{max-width:440px}.portfolio-section{margin-top:44px}.portfolio-index a,.project-link,.dataset-list a,.lab-links a{min-height:44px}.lab-motif{justify-self:start}.portfolio-section-head{gap:4px}.portfolio-section-head .project-number{margin-right:4px}}
+
+@media(max-width:1120px){.portfolio-header{grid-template-columns:minmax(0,1fr) minmax(145px,26%);gap:24px}}
+@media(max-width:700px){.portfolio-header{grid-template-columns:1fr;gap:24px}.portfolio-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.portfolio-index .portfolio-kicker{grid-column:1/-1;margin-bottom:2px}.portfolio .portfolio-description{font-size:13px}.portfolio-index a{min-height:44px}}
+@media(max-width:350px){.portfolio-index{grid-template-columns:1fr}}
+
+/* Compact project overview; preserve type legibility and existing illustrations. */
+.portfolio-overview .portfolio-section{margin-top:clamp(32px,4vw,56px)}
+.portfolio-overview .portfolio-feature{margin-bottom:clamp(28px,4vw,52px)}
+.portfolio-overview .portfolio-feature:last-child{margin-bottom:0}
+.portfolio-overview .portfolio-feature h2{font-size:clamp(24px,2.4vw,34px)}
+.portfolio-overview .project-visual svg{max-height:190px}
+.portfolio-overview .lab-project{margin-top:16px}
+.portfolio-overview .lab-links a{min-height:44px}
+
+/* v0.51.2: paired project catalogue, illustrations above editorial content. */
+.portfolio-overview .portfolio-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px) clamp(20px,4vw,48px);align-items:start}
+.portfolio-overview .portfolio-feature,.portfolio-overview .portfolio-card{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:0;min-width:0;scroll-margin-top:20px}
+.portfolio-overview .portfolio-feature .project-visual{margin:0 0 14px}
+.portfolio-overview .portfolio-project-grid .project-visual svg{width:100%;height:clamp(120px,15vw,184px);max-height:none;object-fit:contain}
+.portfolio-overview .portfolio-project-grid .motif-caption{margin-top:5px}
+.portfolio-overview .portfolio-project-grid .lab-motif{height:clamp(120px,15vw,184px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;align-self:center;line-height:1.55;margin-bottom:28px}
+.portfolio-overview .portfolio-project-grid h2{font-size:clamp(21px,2.1vw,30px);margin:5px 0 9px}
+.portfolio-overview .portfolio-project-grid p:not(.project-meta):not(.project-state){font-size:14px;line-height:1.6}
+.portfolio-overview .portfolio-project-grid .lab-project{display:block;margin:8px 0 0}
+.portfolio-overview .portfolio-project-grid .lab-links{margin:0}
+.portfolio-overview .portfolio-project-grid .dataset-list{gap:16px;margin:12px 0 0}
+.portfolio-overview .portfolio-project-grid .portfolio-section-head{margin:0;gap:5px;align-items:center}
+.portfolio-overview .portfolio-project-grid .portfolio-section-head h2{margin:0 0 8px}
+.portfolio-overview .portfolio-project-grid .portfolio-up{flex-basis:32px}
+@media(max-width:700px){.portfolio-overview .portfolio-project-grid{grid-template-columns:1fr;gap:30px}.portfolio-overview .portfolio-project-grid .project-visual svg,.portfolio-overview .portfolio-project-grid .lab-motif{height:150px}.portfolio-overview .portfolio-project-grid .lab-motif{margin-bottom:18px}}
+
+/* v0.80.1: only available projects expose real, keyboard-accessible entry links. */
+.portfolio-overview .project-title-link{color:inherit;text-decoration:none}
+.portfolio-overview .project-title-link:is(:hover,:focus-visible){color:var(--accent);text-decoration:underline}
+.portfolio-overview a.project-visual:is(:hover,:focus-visible){color:var(--accent)}
+.portfolio-overview a.project-visual:is(:hover,:focus-visible) .motif-caption{color:var(--accent);text-decoration:underline}
+.portfolio-overview a.lab-motif{align-items:center;align-self:stretch;width:100%;margin-left:0;margin-right:0}
+.portfolio-overview a.lab-motif span{width:13ch;max-width:100%;text-align:left}
+@media(prefers-reduced-motion:reduce){.portfolio-overview .feature-visual .motif{transition:none}.portfolio-overview .feature-visual:is(:hover,:focus-visible) .motif{transform:none}}

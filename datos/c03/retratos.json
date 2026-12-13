@@ -1,0 +1,847 @@
+{
+  "version": "1.0.0-c03",
+  "referencia_cientifica": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "candidato",
+  "datos": [
+    {
+      "id": "nuevas-formas",
+      "titulo_corto": "Oficio, espacio y buen pan",
+      "referencia": {
+        "id": "nuevas-formas",
+        "titulo": "Nuevas formas y espacios de vivir el pan. Una descripción etnográfica del ‘buen pan’ del siglo XXI",
+        "anio": 2023,
+        "revista": "Encrucijadas. Revista Crítica de Ciencias Sociales",
+        "doi": null,
+        "paginas_pdf": 24,
+        "paginacion_bibliografica": null,
+        "identificador_articulo": "a2307",
+        "volumen": "23",
+        "numero": "1",
+        "tokens_generales": 8640,
+        "tokens_contenido": 3956
+      },
+      "pregunta": "¿Qué hace que un pan sea considerado bueno en el siglo XXI?",
+      "objeto": "Dos obradores madrileños de masa madre y sus vínculos con productores y consumidores.",
+      "materiales_y_metodo": "Observación, entrevistas y fotoelicitación. Las imágenes se emplean para suscitar comentarios y seguir la relación entre maneras de hacer, objetos y sensibilidades.",
+      "argumento": "El buen pan adquiere valor mediante la destreza artesanal, la visibilidad de la producción y la percepción de quienes lo consumen.",
+      "categorias": [
+        "oficio",
+        "materialidad",
+        "espacio",
+        "nostalgia",
+        "valor"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "oficio",
+          "id": "t-0d8c2c134948e920892b9e64",
+          "n": 4,
+          "por_mil": 1.0111223458038423,
+          "denominador": 3956,
+          "especificidad": 5.552119918651216
+        },
+        {
+          "lema": "sector",
+          "id": "t-9d5d7fcf3aa35a4809f92551",
+          "n": 6,
+          "por_mil": 1.5166835187057635,
+          "denominador": 3956,
+          "especificidad": 6.082634635349995
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "harina",
+            "pan"
+          ],
+          "red": "red-10-nuevas-formas",
+          "ventana": 10,
+          "documento": "nuevas-formas",
+          "origen": "t-a79cedc24cde1a06930c793d",
+          "destino": "t-00e37ffae0562ab6818d8f4f",
+          "n": 4,
+          "pmi_bits": -0.6873866018697611,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "masa",
+            "pan"
+          ],
+          "red": "red-10-nuevas-formas",
+          "ventana": 10,
+          "documento": "nuevas-formas",
+          "origen": "t-e7b69c7f6d8d805ee89ceadb",
+          "destino": "t-00e37ffae0562ab6818d8f4f",
+          "n": 47,
+          "pmi_bits": 1.1697650198283074,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "pan",
+            "panadero"
+          ],
+          "red": "red-10-nuevas-formas",
+          "ventana": 10,
+          "documento": "nuevas-formas",
+          "origen": "t-00e37ffae0562ab6818d8f4f",
+          "destino": "t-097cc227ae4f970ead8bfd72",
+          "n": 8,
+          "pmi_bits": -0.8929707355196553,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "Henri Lefebvre",
+        "Douglas Harper",
+        "Jesús Contreras"
+      ],
+      "citas": [
+        "ref-nuevas-formas-16"
+      ],
+      "conexiones": [
+        {
+          "documento": "cuando-pan",
+          "lectura": "Volver al pan se examina desde la experiencia de consumo."
+        },
+        {
+          "documento": "reinvencion-pan",
+          "lectura": "La reinvención desarrolla explícitamente la eficacia estética."
+        }
+      ],
+      "hallazgos": [
+        "nuevas-formas-oficio-visible",
+        "nuevas-formas-fotoelicitacion",
+        "nuevas-formas-criterios-del-pan"
+      ]
+    },
+    {
+      "id": "ishi",
+      "titulo_corto": "Derechos y traducción de mundos",
+      "referencia": {
+        "id": "ishi",
+        "titulo": "Releyendo ‘Ishi’. Una mirada a los Derechos indígenas y los Derechos universales desde la Antropología social y cultural",
+        "anio": 2023,
+        "revista": "Antropología Experimental",
+        "doi": "10.17561/rae.v23.7819",
+        "paginas_pdf": 15,
+        "paginacion_bibliografica": "263–277",
+        "identificador_articulo": "Texto 19",
+        "volumen": null,
+        "numero": "23",
+        "tokens_generales": 8206,
+        "tokens_contenido": 3652
+      },
+      "pregunta": "¿Qué revela la historia de Ishi sobre los derechos indígenas y las pretensiones de universalidad?",
+      "objeto": "Relectura de la historia del Yahi Ishi y de las representaciones antropológicas sobre pueblos indígenas.",
+      "materiales_y_metodo": "Ensayo de lectura comparada. Confronta la narración de Theodora Kroeber con otras versiones y con debates antropológicos y jurídicos.",
+      "argumento": "El relato vuelve visibles los límites de las categorías universales cuando se aplican sin atender a historias, perspectivas y modos de vida.",
+      "categorias": [
+        "paisaje",
+        "cosmología",
+        "derechos",
+        "universalidad",
+        "traducción"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "indígena",
+          "id": "t-13638f23dc7b33e134536a41",
+          "n": 41,
+          "por_mil": 11.22672508214677,
+          "denominador": 3652,
+          "especificidad": 8.893664857896226
+        },
+        {
+          "lema": "sueño",
+          "id": "t-2ffbe0e5c92a43f14ea4b953",
+          "n": 26,
+          "por_mil": 7.119386637458927,
+          "denominador": 3652,
+          "especificidad": 8.2465458811125
+        },
+        {
+          "lema": "derecho",
+          "id": "t-bf11f5652fbf62ba920488ea",
+          "n": 33,
+          "por_mil": 9.036144578313253,
+          "denominador": 3652,
+          "especificidad": 4.497251775756734
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "derecho",
+            "indígena"
+          ],
+          "red": "red-10-ishi",
+          "ventana": 10,
+          "documento": "ishi",
+          "origen": "t-bf11f5652fbf62ba920488ea",
+          "destino": "t-13638f23dc7b33e134536a41",
+          "n": 15,
+          "pmi_bits": 2.534396246251854,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "poder",
+            "sueño"
+          ],
+          "red": "red-10-ishi",
+          "ventana": 10,
+          "documento": "ishi",
+          "origen": "t-8c2128df69530229492c7054",
+          "destino": "t-2ffbe0e5c92a43f14ea4b953",
+          "n": 8,
+          "pmi_bits": 2.0550038858836692,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "Theodora Kroeber",
+        "R. Stavenhagen",
+        "P. Pitarch"
+      ],
+      "citas": [
+        "ref-ishi-15",
+        "ref-ishi-24",
+        "ref-ishi-28"
+      ],
+      "conexiones": [
+        {
+          "documento": "traducir-mundos",
+          "lectura": "Ambos problematizan la traslación de conceptos. Ishi lo hace desde los derechos indígenas."
+        },
+        {
+          "documento": "dato-construido",
+          "lectura": "Ambos confrontan la evidencia con las mediaciones del relato, usando fuentes distintas."
+        }
+      ],
+      "hallazgos": [
+        "ishi-paisaje",
+        "ishi-versiones",
+        "ishi-derechos"
+      ]
+    },
+    {
+      "id": "reinvencion-pan",
+      "titulo_corto": "Destreza, estética y moralidad",
+      "referencia": {
+        "id": "reinvencion-pan",
+        "titulo": "La reinvención moral del pan a través de la experiencia y eficacia estéticas",
+        "anio": 2024,
+        "revista": "Perifèria, revista de recerca i formació en antropologia",
+        "doi": "10.5565/rev/periferia.945",
+        "paginas_pdf": 25,
+        "paginacion_bibliografica": "56–80",
+        "identificador_articulo": null,
+        "volumen": "29",
+        "numero": "1",
+        "tokens_generales": 6879,
+        "tokens_contenido": 3104
+      },
+      "pregunta": "¿Cómo se vuelve el pan artesano una experiencia estética con significación emotiva y moral?",
+      "objeto": "Prácticas artesanales y formas de valoración del pan en obradores contemporáneos.",
+      "materiales_y_metodo": "Observación directa y participante, entrevistas y fotoelicitación. Análisis material y simbólico.",
+      "argumento": "La reinvención del pan enlaza destrezas materiales, juicios estéticos y una atribución moral de valor.",
+      "categorias": [
+        "eficacia estética",
+        "destreza",
+        "bricolaje",
+        "consumo",
+        "moralidad"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "eficacia",
+          "id": "t-53fae68c7c4c247865a963f4",
+          "n": 9,
+          "por_mil": 2.899484536082474,
+          "denominador": 3104,
+          "especificidad": 7.038323496218742
+        },
+        {
+          "lema": "habilidad",
+          "id": "t-610c01cacbeb479338ae9321",
+          "n": 5,
+          "por_mil": 1.6108247422680413,
+          "denominador": 3104,
+          "especificidad": 6.249827601412454
+        },
+        {
+          "lema": "prototípico",
+          "id": "t-302024ed357b394f727d6256",
+          "n": 4,
+          "por_mil": 1.288659793814433,
+          "denominador": 3104,
+          "especificidad": 5.960320984217469
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "concepto",
+            "eficacia"
+          ],
+          "red": "red-10-reinvencion-pan",
+          "ventana": 10,
+          "documento": "reinvencion-pan",
+          "origen": "t-c8bab1cf865bc44734f2f78b",
+          "destino": "t-53fae68c7c4c247865a963f4",
+          "n": 7,
+          "pmi_bits": 3.8172903073732285,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "eficacia",
+            "estético"
+          ],
+          "red": "red-10-reinvencion-pan",
+          "ventana": 10,
+          "documento": "reinvencion-pan",
+          "origen": "t-53fae68c7c4c247865a963f4",
+          "destino": "t-d9714598a1f9654944eced1a",
+          "n": 8,
+          "pmi_bits": 4.618983504561093,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "masa",
+            "pan"
+          ],
+          "red": "red-10-reinvencion-pan",
+          "ventana": 10,
+          "documento": "reinvencion-pan",
+          "origen": "t-e7b69c7f6d8d805ee89ceadb",
+          "destino": "t-00e37ffae0562ab6818d8f4f",
+          "n": 19,
+          "pmi_bits": 2.248615264346103,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "C. Lévi-Strauss",
+        "A. Gell",
+        "M. Douglas",
+        "Svetlana Boym"
+      ],
+      "citas": [
+        "ref-reinvencion-pan-20",
+        "ref-reinvencion-pan-07"
+      ],
+      "conexiones": [
+        {
+          "documento": "nuevas-formas",
+          "lectura": "Comparte el ámbito del oficio y explicita la elaboración teórica de la estética."
+        },
+        {
+          "documento": "cuando-pan",
+          "lectura": "Diversifica los puentes entre cualidades sensibles, nostalgia y consumo."
+        }
+      ],
+      "hallazgos": [
+        "reinvencion-pan-habilidad",
+        "reinvencion-pan-prototipo",
+        "reinvencion-pan-bricolaje"
+      ]
+    },
+    {
+      "id": "cuando-pan",
+      "titulo_corto": "Memoria y valoración del consumo",
+      "referencia": {
+        "id": "cuando-pan",
+        "titulo": "Cuando el pan, volvió a ser pan. Nostalgia y afectividad en el consumo del ‘pan de masa madre’",
+        "anio": 2025,
+        "revista": "Ensamblajes. Revista de Antropología Predoctoral",
+        "doi": "10.71405/ensamblajes/2025/v2.1.12",
+        "paginas_pdf": 20,
+        "paginacion_bibliografica": "91–110",
+        "identificador_articulo": null,
+        "volumen": "2",
+        "numero": "1",
+        "tokens_generales": 5550,
+        "tokens_contenido": 2517
+      },
+      "pregunta": "¿Cómo intervienen la nostalgia y los afectos en la recuperación de valor del pan de masa madre?",
+      "objeto": "Relaciones de consumo, espacios de compra y valoraciones vinculadas a la vuelta al pan artesano.",
+      "materiales_y_metodo": "Lectura antropológica de material etnográfico de dos obradores con relatos de consumo y comparación de prácticas. Hay materiales relacionados con otros artículos.",
+      "argumento": "Recordar un pan perdido interviene en la valoración contemporánea junto con vínculos, sensibilidad, precio, salud y sostenibilidad.",
+      "categorias": [
+        "nostalgia reflexiva",
+        "afecto",
+        "espacio",
+        "gourmetización"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "gourmetización",
+          "id": "t-4d6cff237f79ce3b2cf85c5b",
+          "n": 5,
+          "por_mil": 1.986491855383393,
+          "denominador": 2517,
+          "especificidad": 6.591037316051374
+        },
+        {
+          "lema": "barrio",
+          "id": "t-19e14bb77ed51f4285e5c949",
+          "n": 4,
+          "por_mil": 1.5891934843067144,
+          "denominador": 2517,
+          "especificidad": 6.301530698856389
+        },
+        {
+          "lema": "restaurante",
+          "id": "t-6ebac15514af3d94d30ba10f",
+          "n": 4,
+          "por_mil": 1.5891934843067144,
+          "denominador": 2517,
+          "especificidad": 6.301530698856389
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "consumo",
+            "pan"
+          ],
+          "red": "red-10-cuando-pan",
+          "ventana": 10,
+          "documento": "cuando-pan",
+          "origen": "t-129c0fccb84c454e777178ea",
+          "destino": "t-00e37ffae0562ab6818d8f4f",
+          "n": 15,
+          "pmi_bits": 1.0974965282773157,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "masa",
+            "pan"
+          ],
+          "red": "red-10-cuando-pan",
+          "ventana": 10,
+          "documento": "cuando-pan",
+          "origen": "t-e7b69c7f6d8d805ee89ceadb",
+          "destino": "t-00e37ffae0562ab6818d8f4f",
+          "n": 25,
+          "pmi_bits": 1.1548627475842907,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "pan",
+            "vida"
+          ],
+          "red": "red-10-cuando-pan",
+          "ventana": 10,
+          "documento": "cuando-pan",
+          "origen": "t-00e37ffae0562ab6818d8f4f",
+          "destino": "t-d036968052cedfb026596da8",
+          "n": 6,
+          "pmi_bits": -0.028289044431423632,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "Svetlana Boym",
+        "Henri Lefebvre",
+        "Jesús Contreras"
+      ],
+      "citas": [
+        "ref-cuando-pan-05",
+        "ref-cuando-pan-18"
+      ],
+      "conexiones": [
+        {
+          "documento": "nuevas-formas",
+          "lectura": "Comparte léxico y pasajes de investigación, pero el foco recae aquí en el consumo."
+        },
+        {
+          "documento": "pan-ateneo",
+          "lectura": "En Ateneo cambia el archivo y la función del pan a escala ritual."
+        }
+      ],
+      "hallazgos": [
+        "cuando-pan-nostalgia",
+        "cuando-pan-espacio",
+        "cuando-pan-gourmet"
+      ]
+    },
+    {
+      "id": "pan-ateneo",
+      "titulo_corto": "El pan como mediador ritual",
+      "referencia": {
+        "id": "pan-ateneo",
+        "titulo": "El pan en la cultura popular española. Análisis de la Encuesta del Ateneo de Madrid (1901-1902)",
+        "anio": 2026,
+        "revista": "EMPIRIA. Revista de Metodología de Ciencias Sociales",
+        "doi": "10.5944/empiria.44808",
+        "paginas_pdf": 28,
+        "paginacion_bibliografica": "93–120",
+        "identificador_articulo": null,
+        "volumen": null,
+        "numero": "68",
+        "tokens_generales": 7181,
+        "tokens_contenido": 3695
+      },
+      "pregunta": "¿Qué permite conocer la Encuesta del Ateneo sobre el pan en los ritos del ciclo vital?",
+      "objeto": "Fichas etnográficas históricas de 1901–1902 sobre nacimiento, matrimonio y muerte.",
+      "materiales_y_metodo": "Búsqueda en el archivo digital, lectura situada de fichas, comparación socioeconómica, estética y culinaria y visualización espacial exploratoria.",
+      "argumento": "La forma, circulación y función ritual del pan dependen de relaciones locales. La forma del archivo condiciona lo que puede sostenerse.",
+      "categorias": [
+        "mediación ritual",
+        "materialidad documental",
+        "ciclo vital",
+        "distribución espacial"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "ficha",
+          "id": "t-a71701aa189a94cd7e35e1fb",
+          "n": 45,
+          "por_mil": 12.178619756427604,
+          "denominador": 3695,
+          "especificidad": 9.00657047073711
+        },
+        {
+          "lema": "mediador",
+          "id": "t-11318b138c1d82fe8a465324",
+          "n": 15,
+          "por_mil": 4.059539918809202,
+          "denominador": 3695,
+          "especificidad": 7.452972140925288
+        },
+        {
+          "lema": "caridad",
+          "id": "t-75436b40b6d471297390cf42",
+          "n": 12,
+          "por_mil": 3.2476319350473615,
+          "denominador": 3695,
+          "especificidad": 7.142632020313138
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "encuesta",
+            "ficha"
+          ],
+          "red": "red-10-pan-ateneo",
+          "ventana": 10,
+          "documento": "pan-ateneo",
+          "origen": "t-918555044d4945875ec2d5b1",
+          "destino": "t-a71701aa189a94cd7e35e1fb",
+          "n": 7,
+          "pmi_bits": 1.7006952468725802,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "pan",
+            "ritual"
+          ],
+          "red": "red-10-pan-ateneo",
+          "ventana": 10,
+          "documento": "pan-ateneo",
+          "origen": "t-00e37ffae0562ab6818d8f4f",
+          "destino": "t-7920fdeff9c52c2497a0cb07",
+          "n": 33,
+          "pmi_bits": 1.0594930847112785,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "pan",
+            "uso"
+          ],
+          "red": "red-10-pan-ateneo",
+          "ventana": 10,
+          "documento": "pan-ateneo",
+          "origen": "t-00e37ffae0562ab6818d8f4f",
+          "destino": "t-9c5a2b2a6419710bedb8de8d",
+          "n": 12,
+          "pmi_bits": 0.8341529160968159,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "M. Douglas",
+        "Jesús Contreras"
+      ],
+      "citas": [
+        "ref-pan-ateneo-10"
+      ],
+      "conexiones": [
+        {
+          "documento": "cuando-pan",
+          "lectura": "El alimento sigue siendo relacional, pero el argumento pasa del consumo actual a registros históricos."
+        },
+        {
+          "documento": "dato-construido",
+          "lectura": "Ambos explicitan los efectos de la digitalización sobre la evidencia."
+        }
+      ],
+      "hallazgos": [
+        "pan-ateneo-mediador",
+        "pan-ateneo-silencios",
+        "pan-ateneo-mapas"
+      ]
+    },
+    {
+      "id": "traducir-mundos",
+      "titulo_corto": "Comunicar ciencia como traducción",
+      "referencia": {
+        "id": "traducir-mundos",
+        "titulo": "Traducir mundos, no simplificar verdades. La comunicación científica desde una antropología relacional",
+        "anio": 2026,
+        "revista": "Revista Uruguaya de Antropología y Etnografía",
+        "doi": "10.29112/ruae.v1iXI.2638",
+        "paginas_pdf": 17,
+        "paginacion_bibliografica": "1–17",
+        "identificador_articulo": null,
+        "volumen": "XI",
+        "numero": "1",
+        "tokens_generales": 5114,
+        "tokens_contenido": 2549
+      },
+      "pregunta": "¿Cómo pensar la comunicación científica donde se disputan credibilidad y autoridad?",
+      "objeto": "Ensayo sobre mediación pública de la ciencia y límites del modelo del déficit.",
+      "materiales_y_metodo": "Discusión conceptual de estudios de la ciencia y antropología, con escenas publicadas de traducción y una propuesta de principios heurísticos.",
+      "argumento": "Comunicar ciencia implica reorganizar relaciones de confianza, equivalencias y criterios de validez en situaciones concretas.",
+      "categorias": [
+        "traducción relacional",
+        "fricción",
+        "credibilidad",
+        "autoridad epistémica",
+        "desacuerdo"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "déficit",
+          "id": "t-28f569645a0526df5f96929d",
+          "n": 17,
+          "por_mil": 6.669282071400549,
+          "denominador": 2549,
+          "especificidad": 8.240576232763837
+        },
+        {
+          "lema": "fricción",
+          "id": "t-f8f671a8c519c2ed1250f53a",
+          "n": 11,
+          "por_mil": 4.315417810906237,
+          "denominador": 2549,
+          "especificidad": 7.634855171875883
+        },
+        {
+          "lema": "credibilidad",
+          "id": "t-f549cea2d40aad56de885dd0",
+          "n": 9,
+          "por_mil": 3.5307963907414672,
+          "denominador": 2549,
+          "especificidad": 7.359220729262455
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "científico",
+            "traducción"
+          ],
+          "red": "red-10-traducir-mundos",
+          "ventana": 10,
+          "documento": "traducir-mundos",
+          "origen": "t-512a2a827a36c39e5a47fafa",
+          "destino": "t-cfedc14a33938988d228d60d",
+          "n": 9,
+          "pmi_bits": 1.0711647240671875,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "relacional",
+            "traducción"
+          ],
+          "red": "red-10-traducir-mundos",
+          "ventana": 10,
+          "documento": "traducir-mundos",
+          "origen": "t-d16181d36c6b22f472eae633",
+          "destino": "t-cfedc14a33938988d228d60d",
+          "n": 12,
+          "pmi_bits": 2.4940217278053307,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "A. Irwin",
+        "L. Bohannan",
+        "F. Cruces",
+        "B. Latour"
+      ],
+      "citas": [
+        "ref-traducir-mundos-12",
+        "ref-traducir-mundos-13",
+        "ref-traducir-mundos-03",
+        "ref-traducir-mundos-06"
+      ],
+      "conexiones": [
+        {
+          "documento": "ishi",
+          "lectura": "La traducción abre la discusión sobre marcos de inteligibilidad; aquí se aplica a ciencia y públicos."
+        },
+        {
+          "documento": "dato-construido",
+          "lectura": "Ambos hacen explícitas operaciones que median entre evidencia y lectura."
+        }
+      ],
+      "hallazgos": [
+        "traducir-mundos-deficit",
+        "traducir-mundos-traduccion",
+        "traducir-mundos-principios"
+      ]
+    },
+    {
+      "id": "dato-construido",
+      "titulo_corto": "La evidencia digital prepara la lectura",
+      "referencia": {
+        "id": "dato-construido",
+        "titulo": "Del dato construido a la lectura: un flujo de trabajo reproducible para etnografía digital reflexiva en un corpus XML-TEI gallego (1860-1950)",
+        "anio": 2026,
+        "revista": "Revista de Humanidades Digitales",
+        "doi": "10.5944/rhd.vol.11.2026.48074",
+        "paginas_pdf": 26,
+        "paginacion_bibliografica": "138–163",
+        "identificador_articulo": null,
+        "volumen": "11",
+        "numero": null,
+        "tokens_generales": 9383,
+        "tokens_contenido": 5111
+      },
+      "pregunta": "¿Cómo usar un corpus XML-TEI para construir evidencia reproducible sobre la figura del emigrante?",
+      "objeto": "Corpus literario gallego de 1860–1950 y escenas donde se representa al emigrante o circulan signos y objetos americanos.",
+      "materiales_y_metodo": "Flujo trazable con metadatos externos, marcadores, normalización por tokens, auditorías y lectura cercana de casos, incluido un control negativo.",
+      "argumento": "Los recuentos orientan la selección de pasajes. La interpretación distingue volumen documental, intensidad de marcadores y significado contextual.",
+      "categorias": [
+        "representación",
+        "escena",
+        "mediación",
+        "reflexividad",
+        "reproducibilidad"
+      ],
+      "vocabulario_distintivo": [
+        {
+          "lema": "emigrante",
+          "id": "t-1f67949b97324582213d34bc",
+          "n": 60,
+          "por_mil": 11.739385638818236,
+          "denominador": 5111,
+          "especificidad": 8.848452742927444
+        },
+        {
+          "lema": "autoría",
+          "id": "t-e7953d064d0c911842afc850",
+          "n": 28,
+          "por_mil": 5.478379964781843,
+          "denominador": 5111,
+          "especificidad": 7.762479519817591
+        },
+        {
+          "lema": "módulo",
+          "id": "t-8bcf94b370cdfed92bd899c1",
+          "n": 47,
+          "por_mil": 9.19585208374095,
+          "denominador": 5111,
+          "especificidad": 8.499445113983796
+        }
+      ],
+      "asociaciones": [
+        {
+          "lemas": [
+            "escena",
+            "lectura"
+          ],
+          "red": "red-10-dato-construido",
+          "ventana": 10,
+          "documento": "dato-construido",
+          "origen": "t-e5f5935c4caa5b8ac7310295",
+          "destino": "t-9c7c5f63075bc49e83263b93",
+          "n": 6,
+          "pmi_bits": 0.3861618017037575,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "escena",
+            "marcador"
+          ],
+          "red": "red-10-dato-construido",
+          "ventana": 10,
+          "documento": "dato-construido",
+          "origen": "t-e5f5935c4caa5b8ac7310295",
+          "destino": "t-08ff464087023c194e0520b9",
+          "n": 10,
+          "pmi_bits": 0.9912157203643827,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "escena",
+            "narrativo"
+          ],
+          "red": "red-10-dato-construido",
+          "ventana": 10,
+          "documento": "dato-construido",
+          "origen": "t-e5f5935c4caa5b8ac7310295",
+          "destino": "t-06ab91ab4177f53de96c1c9a",
+          "n": 5,
+          "pmi_bits": 2.2182846289103035,
+          "documentos": 1
+        },
+        {
+          "lemas": [
+            "marcador",
+            "módulo"
+          ],
+          "red": "red-10-dato-construido",
+          "ventana": 10,
+          "documento": "dato-construido",
+          "origen": "t-08ff464087023c194e0520b9",
+          "destino": "t-8bcf94b370cdfed92bd899c1",
+          "n": 38,
+          "pmi_bits": 2.737133522442122,
+          "documentos": 1
+        }
+      ],
+      "referentes": [
+        "F. Moretti",
+        "B. Latour",
+        "A. Appadurai",
+        "I. Kopytoff"
+      ],
+      "citas": [
+        "ref-dato-construido-19",
+        "ref-dato-construido-16"
+      ],
+      "conexiones": [
+        {
+          "documento": "pan-ateneo",
+          "lectura": "La infraestructura documental condiciona la evidencia en ambos estudios."
+        },
+        {
+          "documento": "traducir-mundos",
+          "lectura": "Aquí la mediación se examina en operaciones empíricas de archivo y lectura."
+        }
+      ],
+      "hallazgos": [
+        "dato-construido-archivo",
+        "dato-construido-marcadores",
+        "dato-construido-control"
+      ]
+    }
+  ]
+}

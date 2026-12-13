@@ -1,0 +1,395 @@
+{
+  "version": "0.3.0-c01b",
+  "fuente_version": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "propuesta",
+  "datos": {
+    "entidades": [
+      {
+        "id": "bourdieu",
+        "tipo": "responsable_publicado",
+        "etiqueta": "Pierre Bourdieu",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "obra-bourdieu",
+        "tipo": "obra",
+        "etiqueta": "La distinción. Criterio y bases sociales del gusto",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "edicion-bourdieu-2016",
+        "tipo": "edicion",
+        "etiqueta": "La distinción. Criterio y bases sociales del gusto",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": 2016,
+        "editorial": "Penguin Random House",
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "lefebvre",
+        "tipo": "responsable_publicado",
+        "etiqueta": "Henri Lefebvre",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "obra-lefebvre",
+        "tipo": "obra",
+        "etiqueta": "La producción del espacio",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "edicion-lefebvre-2013",
+        "tipo": "edicion",
+        "etiqueta": "La producción del espacio",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": 2013,
+        "editorial": "Capitán Swing",
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "boym",
+        "tipo": "responsable_publicado",
+        "etiqueta": "Svetlana Boym",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "obra-boym-ingles",
+        "tipo": "obra",
+        "etiqueta": "The Future of Nostalgia",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "edicion-boym-2001",
+        "tipo": "edicion",
+        "etiqueta": "The Future of Nostalgia",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": 2001,
+        "editorial": "Basic Books",
+        "isbn": "0465007074",
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "obra-boym-espanol",
+        "tipo": "obra",
+        "etiqueta": "El futuro de la nostalgia",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "edicion-boym-2015",
+        "tipo": "edicion",
+        "etiqueta": "El futuro de la nostalgia",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": 2015,
+        "editorial": "Antonio Machado Libros",
+        "isbn": "9788477747888",
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "appadurai",
+        "tipo": "responsable_publicado",
+        "etiqueta": "Arjun Appadurai",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "obra-appadurai-capitulo",
+        "tipo": "obra",
+        "etiqueta": "Introduction: commodities and the politics of value",
+        "doi": "10.1017/CBO9780511819582.003",
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "ambas"
+      },
+      {
+        "id": "kopytoff",
+        "tipo": "responsable_publicado",
+        "etiqueta": "Igor Kopytoff",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "autoridad_externa"
+      },
+      {
+        "id": "obra-kopytoff-capitulo",
+        "tipo": "obra",
+        "etiqueta": "The cultural biography of things",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "autoridad_externa"
+      },
+      {
+        "id": "edicion-kopytoff-cambridge",
+        "tipo": "edicion",
+        "etiqueta": "The cultural biography of things",
+        "doi": "10.1017/CBO9780511819582.004",
+        "estado": "verificada_editorialmente",
+        "anio": 1986,
+        "editorial": "Cambridge University Press",
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "autoridad_externa"
+      },
+      {
+        "id": "pitarch",
+        "tipo": "responsable_publicado",
+        "etiqueta": "Pitarch, P.",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "id": "obra-pitarch-ciudad",
+        "tipo": "obra",
+        "etiqueta": "La ciudad de los espíritus europeos. Notas sobre la modernidad de los mundos virtuales indígenas",
+        "doi": null,
+        "estado": "verificada_editorialmente",
+        "anio": null,
+        "editorial": null,
+        "isbn": null,
+        "identificadores": [],
+        "evidencia": "evidencia_corpus"
+      }
+    ],
+    "relaciones": [
+      {
+        "origen": "bourdieu",
+        "destino": "obra-bourdieu",
+        "tipo": "responsabilidad",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "edicion-bourdieu-2016",
+        "destino": "obra-bourdieu",
+        "tipo": "edicion",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "cuando-pan",
+        "destino": "edicion-bourdieu-2016",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "nuevas-formas",
+        "destino": "edicion-bourdieu-2016",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "reinvencion-pan",
+        "destino": "edicion-bourdieu-2016",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "lefebvre",
+        "destino": "obra-lefebvre",
+        "tipo": "responsabilidad",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "edicion-lefebvre-2013",
+        "destino": "obra-lefebvre",
+        "tipo": "edicion",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "cuando-pan",
+        "destino": "edicion-lefebvre-2013",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "nuevas-formas",
+        "destino": "edicion-lefebvre-2013",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "reinvencion-pan",
+        "destino": "edicion-lefebvre-2013",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "boym",
+        "destino": "obra-boym-ingles",
+        "tipo": "responsabilidad",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "edicion-boym-2001",
+        "destino": "obra-boym-ingles",
+        "tipo": "edicion",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "cuando-pan",
+        "destino": "edicion-boym-2001",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "boym",
+        "destino": "obra-boym-espanol",
+        "tipo": "responsabilidad",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "edicion-boym-2015",
+        "destino": "obra-boym-espanol",
+        "tipo": "edicion",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "reinvencion-pan",
+        "destino": "edicion-boym-2015",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "appadurai",
+        "destino": "obra-appadurai-capitulo",
+        "tipo": "responsabilidad",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "dato-construido",
+        "destino": "obra-appadurai-capitulo",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "contraste_editorial_y_corpus"
+      },
+      {
+        "origen": "pitarch",
+        "destino": "obra-pitarch-ciudad",
+        "tipo": "responsabilidad",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "ishi",
+        "destino": "obra-pitarch-ciudad",
+        "tipo": "presencia",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      },
+      {
+        "origen": "ishi",
+        "destino": "obra-pitarch-ciudad",
+        "tipo": "citacion_textual",
+        "soporte": 1,
+        "estado": "verificada_editorialmente",
+        "evidencia": "evidencia_corpus"
+      }
+    ]
+  }
+}

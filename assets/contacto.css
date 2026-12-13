@@ -1,0 +1,15 @@
+/* Contacto v0.13.1: composición breve, sin impedir el desplazamiento ni el zoom. */
+.contact-page{padding-bottom:clamp(24px,3vw,44px)}
+.contact-intro{margin-bottom:clamp(24px,4vh,40px)}
+.contact-page .research-lead{margin-bottom:0;max-width:44ch}
+.contact-details{display:grid;gap:clamp(16px,2.8vh,28px)}
+.contact-details section{display:grid;grid-template-columns:minmax(0,29%) minmax(0,1fr);gap:clamp(12px,3vw,36px);align-items:baseline}
+.contact-page .contact-details h2{font-size:clamp(16px,1.45vw,20px);line-height:1.4}
+.contact-details p{font-size:14px;line-height:1.65;margin:0;max-width:65ch;overflow-wrap:anywhere}
+.contact-details p+p{margin-top:7px}
+.contact-details a{color:var(--accent);overflow-wrap:anywhere}
+.contact-related{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:clamp(22px,3vh,32px);font-size:12px}
+.contact-related a{display:inline-flex;align-items:center;min-height:24px}
+@media(max-width:700px){.contact-details section{grid-template-columns:1fr;gap:7px}.contact-intro{margin-bottom:24px}.contact-related{gap:8px 18px}}
+
+.contact-licence{font-size:12px;margin-top:18px}.contact-licence a{color:var(--accent);overflow-wrap:anywhere}

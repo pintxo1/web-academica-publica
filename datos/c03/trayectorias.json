@@ -1,0 +1,471 @@
+{
+  "version": "1.0.0-c03",
+  "referencia_cientifica": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "candidato",
+  "datos": [
+    {
+      "id": "eje-oficio-materialidad",
+      "titulo": "Materialidad, prácticas y oficio",
+      "alcance_y_consulta": "Sigue cómo objetos, espacios y destrezas organizan la práctica. Las claves alternan conceptos amplios y marcadores del trabajo observado.",
+      "claves": [
+        {
+          "lema": "materialidad",
+          "termino": "t-cdc3b4861117f12afb752f17",
+          "n": 4,
+          "documentos": 2
+        },
+        {
+          "lema": "material",
+          "termino": "t-40b30b4e8f0d137056ac497e",
+          "n": 61,
+          "documentos": 7
+        },
+        {
+          "lema": "práctica",
+          "termino": "t-742c77a37f1777650c4b72c2",
+          "n": 77,
+          "documentos": 7
+        },
+        {
+          "lema": "oficio",
+          "termino": "t-0d8c2c134948e920892b9e64",
+          "n": 4,
+          "documentos": 1
+        },
+        {
+          "lema": "obrador",
+          "termino": "t-0ae6295d2ccd63997607d86f",
+          "n": 84,
+          "documentos": 3
+        },
+        {
+          "lema": "habilidad",
+          "termino": "t-610c01cacbeb479338ae9321",
+          "n": 5,
+          "documentos": 1
+        },
+        {
+          "lema": "masa",
+          "termino": "t-e7b69c7f6d8d805ee89ceadb",
+          "n": 98,
+          "documentos": 4
+        }
+      ],
+      "documentos_relevantes": [
+        "nuevas-formas",
+        "reinvencion-pan",
+        "cuando-pan",
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            7,
+            9,
+            10
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            7,
+            14
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            13
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            7,
+            10,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "lectura": "Continuidad en los trabajos artesanales, con formación del valor en el lugar y la práctica. En el Ateneo, la materialidad se desplaza a la mediación ritual y documental.",
+      "limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz."
+    },
+    {
+      "id": "eje-memoria-temporalidad",
+      "titulo": "Memoria, nostalgia y temporalidad",
+      "alcance_y_consulta": "Distingue experiencia del pasado, prácticas de recuerdo y temporalidad. La consulta reúne pistas léxicas que requieren distinguir quién recuerda y qué se compara.",
+      "claves": [
+        {
+          "lema": "memoria",
+          "termino": "t-0c9a4577a1c63a51c8d3f37e",
+          "n": 15,
+          "documentos": 6
+        },
+        {
+          "lema": "nostalgia",
+          "termino": "t-f0cc9b7bf0cb92e5bca6d191",
+          "n": 37,
+          "documentos": 4
+        },
+        {
+          "lema": "recuerdo",
+          "termino": "t-b539dc0c7061b2a33b1bdb87",
+          "n": 12,
+          "documentos": 4
+        },
+        {
+          "lema": "recordar",
+          "termino": "t-1ca1f2f19eb206e0e714d05e",
+          "n": 12,
+          "documentos": 6
+        },
+        {
+          "lema": "temporalidad",
+          "termino": "t-7ce7f00bbff61ad0e43029b9",
+          "n": 2,
+          "documentos": 1
+        },
+        {
+          "lema": "pasado",
+          "termino": "t-e520f182d4ee1dd6f3fd2aa9",
+          "n": 32,
+          "documentos": 6
+        }
+      ],
+      "documentos_relevantes": [
+        "nuevas-formas",
+        "cuando-pan",
+        "reinvencion-pan",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            6,
+            7,
+            9
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            19,
+            20
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            15,
+            24
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "lectura": "Continuidad de nostalgia y recuerdo en el pan artesano. La historia de archivo o la comparación por décadas son problemas temporales diferentes.",
+      "limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz."
+    },
+    {
+      "id": "eje-juicios-y-afectos",
+      "titulo": "Afectos, moralidad y valoración",
+      "alcance_y_consulta": "Explora sensibilidad, juicio y criterios de valor. Las voces y los casos aportan el contexto para diferenciar gusto, emoción y moralidad.",
+      "claves": [
+        {
+          "lema": "afecto",
+          "termino": "t-33ebcffcac93ea573dfaa1e4",
+          "n": 5,
+          "documentos": 3
+        },
+        {
+          "lema": "afectivo",
+          "termino": "t-00c25d99191f9b7cced33415",
+          "n": 11,
+          "documentos": 5
+        },
+        {
+          "lema": "emoción",
+          "termino": "t-693cdcbd54ca278001aa6c80",
+          "n": 14,
+          "documentos": 3
+        },
+        {
+          "lema": "emocional",
+          "termino": "t-510f639e799bd6f60caf8a2c",
+          "n": 10,
+          "documentos": 2
+        },
+        {
+          "lema": "moral",
+          "termino": "t-6d11e92bbc4db371a2cf15bb",
+          "n": 33,
+          "documentos": 4
+        },
+        {
+          "lema": "moralidad",
+          "termino": "t-92cdbe043a59829dc1868226",
+          "n": 3,
+          "documentos": 1
+        },
+        {
+          "lema": "gusto",
+          "termino": "t-95f3aff4188f8ccf6f443b55",
+          "n": 19,
+          "documentos": 4
+        },
+        {
+          "lema": "estético",
+          "termino": "t-d9714598a1f9654944eced1a",
+          "n": 30,
+          "documentos": 5
+        },
+        {
+          "lema": "estética",
+          "termino": "t-c0b7dc2d1ba8e86ead3416f5",
+          "n": 13,
+          "documentos": 3
+        }
+      ],
+      "documentos_relevantes": [
+        "reinvencion-pan",
+        "cuando-pan",
+        "nuevas-formas",
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "reinvencion-pan",
+          "paginas": [
+            4,
+            14,
+            22
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "cuando-pan",
+          "paginas": [
+            9,
+            13,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "nuevas-formas",
+          "paginas": [
+            5,
+            16
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            14,
+            17,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "lectura": "La eficacia estética y la recuperación del valor del pan ofrecen formulaciones emparentadas. El material del Ateneo desplaza la lectura a situaciones rituales.",
+      "limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz."
+    },
+    {
+      "id": "eje-relacion-mediacion",
+      "titulo": "Relación, mediación y traducción",
+      "alcance_y_consulta": "Sigue operaciones que ponen en relación prácticas y marcos de inteligibilidad. Una mención a relación o derecho tiene por sí sola poco poder diagnóstico.",
+      "claves": [
+        {
+          "lema": "relación",
+          "termino": "t-c1ce6993ecfe5e6e2e1644a2",
+          "n": 86,
+          "documentos": 7
+        },
+        {
+          "lema": "relacional",
+          "termino": "t-d16181d36c6b22f472eae633",
+          "n": 25,
+          "documentos": 3
+        },
+        {
+          "lema": "mediación",
+          "termino": "t-b32ee7781cb6a689121d5807",
+          "n": 52,
+          "documentos": 3
+        },
+        {
+          "lema": "mediador",
+          "termino": "t-11318b138c1d82fe8a465324",
+          "n": 15,
+          "documentos": 1
+        },
+        {
+          "lema": "traducción",
+          "termino": "t-cfedc14a33938988d228d60d",
+          "n": 30,
+          "documentos": 4
+        },
+        {
+          "lema": "fricción",
+          "termino": "t-f8f671a8c519c2ed1250f53a",
+          "n": 11,
+          "documentos": 1
+        },
+        {
+          "lema": "derecho",
+          "termino": "t-bf11f5652fbf62ba920488ea",
+          "n": 41,
+          "documentos": 5
+        }
+      ],
+      "documentos_relevantes": [
+        "ishi",
+        "traducir-mundos",
+        "pan-ateneo",
+        "dato-construido"
+      ],
+      "fuentes": [
+        {
+          "documento": "ishi",
+          "paginas": [
+            6,
+            11,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "traducir-mundos",
+          "paginas": [
+            8,
+            10,
+            14,
+            15
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            10,
+            26
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            11,
+            21
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "lectura": "Analogías entre paisaje y derechos, traducción en ciencia y mediación ritual. El corpus ofrece desplazamientos de problema y escala, sin una secuencia evolutiva acreditada.",
+      "limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz."
+    },
+    {
+      "id": "eje-emigracion-y-archivo",
+      "titulo": "Migración, escenas y evidencia de archivo",
+      "alcance_y_consulta": "La familia de migración se coteja con las escenas y el procedimiento que las vuelve legibles. Las claves de método tienen un alcance más amplio.",
+      "claves": [
+        {
+          "lema": "migración",
+          "termino": "t-77ef46fef6505eecba207e46",
+          "n": 2,
+          "documentos": 2
+        },
+        {
+          "lema": "emigración",
+          "termino": "t-602f68b367a8caec96232596",
+          "n": 19,
+          "documentos": 1
+        },
+        {
+          "lema": "migrante",
+          "termino": "t-43d689e6233ddef69b3d2617",
+          "n": 4,
+          "documentos": 1
+        },
+        {
+          "lema": "emigrante",
+          "termino": "t-1f67949b97324582213d34bc",
+          "n": 60,
+          "documentos": 1
+        },
+        {
+          "lema": "escena",
+          "termino": "t-e5f5935c4caa5b8ac7310295",
+          "n": 54,
+          "documentos": 3
+        },
+        {
+          "lema": "marcador",
+          "termino": "t-08ff464087023c194e0520b9",
+          "n": 77,
+          "documentos": 2
+        },
+        {
+          "lema": "archivo",
+          "termino": "t-247a8174ec0c61e4f6c2f029",
+          "n": 71,
+          "documentos": 4
+        },
+        {
+          "lema": "lectura",
+          "termino": "t-9c7c5f63075bc49e83263b93",
+          "n": 104,
+          "documentos": 4
+        }
+      ],
+      "documentos_relevantes": [
+        "dato-construido",
+        "pan-ateneo"
+      ],
+      "fuentes": [
+        {
+          "documento": "dato-construido",
+          "paginas": [
+            6,
+            10,
+            11,
+            17,
+            19,
+            21,
+            24
+          ],
+          "tipo": "pagina_fisica_pdf"
+        },
+        {
+          "documento": "pan-ateneo",
+          "paginas": [
+            5,
+            7,
+            12
+          ],
+          "tipo": "pagina_fisica_pdf"
+        }
+      ],
+      "lectura": "La figura del emigrante se concentra en el estudio literario, donde cambia entre escenas. La relación con el Ateneo se da en el método de archivo.",
+      "limites": "Continuidad o distribución contextual. La consulta recupera claves exactas, sin resolver sinonimia ni voz."
+    }
+  ]
+}

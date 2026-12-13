@@ -1,0 +1,161 @@
+{
+  "version": "1.0.0-c03",
+  "referencia_cientifica": "DMP-2c-d09fd3add4f5e1dc",
+  "base": "C-02-R1",
+  "contrato_base": "0.3.0-c01b",
+  "perfil_base": "c01b-dmp-1",
+  "base_sha256": {
+    "afinidades.json": "e01a36d79ed1cb6c92059d269fcaa3726bf24b16490d050d84a1a50adeab8a14",
+    "bibliografia.json": "04cf202b1dee56cc6999504b061c54be873a9cbb71b12a8d27072135b86b3136",
+    "catalogo.json": "d2ee7007e190c236dc40b4f3bbb4e82659835193e50bf9fe53cca1bec1ad7b58",
+    "metodologia.json": "428bb7564e229ca7ffa944fe507d4ab7ab0ae17d9a45667d1ddfe985d841b610",
+    "publicaciones.json": "571d043d6654feb9acbbba99477d83f4c641951f116f9954e6d922ef8f50544c",
+    "trayectorias.json": "193e7c2ba1aa89ecdc842c417da33a9b375508c98a4af8bd1ec0c443c1e92190",
+    "universo-lexico.json": "80c0fe9ae836fdc784237dc46708751f3552409addc45e7e1ec1a269f09ba0b1"
+  },
+  "metricas": {
+    "documentos": 7,
+    "hallazgos": 44,
+    "ejes": 5,
+    "terminos": 3807,
+    "asociaciones": 2488,
+    "referencias": 214,
+    "obras": 185,
+    "compartidas": 21,
+    "firmas": 221,
+    "ediciones": 214,
+    "citas": 15
+  },
+  "archivos": [
+    {
+      "ruta": "Contrato de integracion.md",
+      "bytes": 3810,
+      "sha256": "381bc40264492c2db0e268da5572a5981191f38584156b164c69a6a44a08f47f"
+    },
+    {
+      "ruta": "datos/afinidades.json",
+      "bytes": 118828,
+      "sha256": "0de16cfb9e787a530a448ee8c72b813466f33e4505f10ada3e1e78099786c433"
+    },
+    {
+      "ruta": "datos/bibliografia.json",
+      "bytes": 256548,
+      "sha256": "1caa13642004bbed59069429c1917d27a9786a29dd9a9b3be9cdf244e824610d"
+    },
+    {
+      "ruta": "datos/diccionario.json",
+      "bytes": 9099892,
+      "sha256": "f79233a0c6f05405b3657a424c8613b4e310ea74af9ae8fd2e86043a348a9f8d"
+    },
+    {
+      "ruta": "datos/hallazgos.json",
+      "bytes": 107746,
+      "sha256": "8e64dc841ac951cd20d71dfde053b650c2f883ab9996c687a39722a7c5bb059e"
+    },
+    {
+      "ruta": "datos/metodologia.json",
+      "bytes": 4122,
+      "sha256": "7435615bb3029f33123cce32a83e3f61763a77a3560436c25ecd5e89a154c3bb"
+    },
+    {
+      "ruta": "datos/retratos.json",
+      "bytes": 27360,
+      "sha256": "a71b553e56dd1220aeb1daf7e6fa8119ca77695369a01d9ff181c44f51c3f9e2"
+    },
+    {
+      "ruta": "datos/trayectorias.json",
+      "bytes": 12650,
+      "sha256": "e923df2c4be089f12b1bcf3d33c98adb4d1c17901e9eb2a71a4c8a9dbbaeb475"
+    },
+    {
+      "ruta": "esquemas/afinidades.schema.json",
+      "bytes": 5172,
+      "sha256": "407e4152857234e694f68a45ea2db8cac2420229bbefb7c437be7a5e994024cf"
+    },
+    {
+      "ruta": "esquemas/bibliografia.schema.json",
+      "bytes": 14905,
+      "sha256": "d6ff9d45f3af261e4c609ea91f894c76a3810764aee4b7d6669aca5ca663be6b"
+    },
+    {
+      "ruta": "esquemas/diccionario.schema.json",
+      "bytes": 6909,
+      "sha256": "e0b1592ec1d9b49275e2204b29f48aeab496cdb8f84901ddbe8a4c153c816729"
+    },
+    {
+      "ruta": "esquemas/hallazgos.schema.json",
+      "bytes": 4107,
+      "sha256": "2a61fd7cf422a24b79eba85c8d229084ee266eb12a20c718d3275ec08bde0f0b"
+    },
+    {
+      "ruta": "esquemas/metodologia.schema.json",
+      "bytes": 1316,
+      "sha256": "6ab160b6d917678581cbeca2c84723100fcd38e0023c59f465eeee243bb158f4"
+    },
+    {
+      "ruta": "esquemas/retratos.schema.json",
+      "bytes": 10193,
+      "sha256": "22d0be88d250eeb8bde7b502b91849bb20eaa82eada2e427916294951ac6febe"
+    },
+    {
+      "ruta": "esquemas/trayectorias.schema.json",
+      "bytes": 4250,
+      "sha256": "85d0749bedb4164e2f603ff4f3c1fe236d27a0f49140e8f7acc9e173a05d4d20"
+    },
+    {
+      "ruta": "lecturas/Alcance y limites de las redes.md",
+      "bytes": 1856,
+      "sha256": "0193b99dc2c8e1e41dd0ce5a519fabbee8d1626dcbd4fcd7bb4e061cd7b60858"
+    },
+    {
+      "ruta": "lecturas/Anatomia intelectual.md",
+      "bytes": 9723,
+      "sha256": "ca70023147808668a0441626789c494ddcf2705d13a8f360b5f14a3e952b708a"
+    },
+    {
+      "ruta": "lecturas/Dialogos bibliograficos.md",
+      "bytes": 5005,
+      "sha256": "8fe4a54e8e55c61b7891c9ad86c421d1a30cf89eecc7bc0439040db0ff76b0bc"
+    },
+    {
+      "ruta": "lecturas/Metodologia publica.md",
+      "bytes": 3593,
+      "sha256": "710dda0cecb10c5432fe0b0c061044551c0c6dd3b76dd566f67be6d55d600b77"
+    },
+    {
+      "ruta": "lecturas/retratos/cuando-pan.md",
+      "bytes": 2442,
+      "sha256": "38b24436a6086d3c469a63759480e66b5857539808c8b59cc0ebb74e8a869794"
+    },
+    {
+      "ruta": "lecturas/retratos/dato-construido.md",
+      "bytes": 2654,
+      "sha256": "7a20738e6d6d519a1b6f317519262f42136972dcd9ea6b722de4d67563e2d450"
+    },
+    {
+      "ruta": "lecturas/retratos/ishi.md",
+      "bytes": 2413,
+      "sha256": "651f5fe46d4ea9757236b476cbdf4d60a94d265f44692b82d61baa6ab11579d4"
+    },
+    {
+      "ruta": "lecturas/retratos/nuevas-formas.md",
+      "bytes": 2267,
+      "sha256": "855544d750c9502033c8b373cf04da773a75f9bacae9cf497c2bca473586ce42"
+    },
+    {
+      "ruta": "lecturas/retratos/pan-ateneo.md",
+      "bytes": 2378,
+      "sha256": "76a914e1fa4a9a830b7f0a208e0184696daddb17a77b111e968bcb974b399c32"
+    },
+    {
+      "ruta": "lecturas/retratos/reinvencion-pan.md",
+      "bytes": 2407,
+      "sha256": "6ea212ecfb5d5c5e05de41d010e3f1af4e883b2e5a7028a31db663d37b342fb3"
+    },
+    {
+      "ruta": "lecturas/retratos/traducir-mundos.md",
+      "bytes": 2499,
+      "sha256": "f64a8d4f9ac10638ad9a2e2d7d6687f5690a4750123563a8228e2301734515e3"
+    }
+  ]
+}

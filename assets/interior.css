@@ -1,0 +1,73 @@
+/* v0.9.4 — shared navigation; collapsible compact map. */
+:root{color-scheme:light;--ink:#111;--accent:#2545b8;--font:"IBM Plex Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);line-height:1.55}a{color:inherit;text-underline-offset:.25em}a:hover,a:focus-visible{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.interior{display:grid;grid-template-columns:clamp(205px,20vw,285px) minmax(0,1fr);min-height:100svh;max-width:1800px;margin:auto}
+.sidebar{position:sticky;top:0;align-self:start;padding:clamp(22px,2.4vw,36px) clamp(12px,1.2vw,20px) 24px;max-height:100svh;overflow:auto}
+.home{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1.2;letter-spacing:-.045em}.given{font-size:13px;font-weight:400}.surname{font-size:clamp(16px,1.35vw,20px);font-weight:600}.home .arr{color:var(--accent);font-size:.7em;font-weight:400}
+.personal,.contact{display:flex;gap:14px;font-size:12px}.personal{margin-top:13px}.contact{margin-top:16px}.personal a[aria-current=page],.contact a[aria-current=page]{font-weight:600;color:var(--accent)}
+.navmap{position:relative;margin-top:20px;display:grid;gap:4px}.navmap svg{display:none}.navlink{display:flex;align-items:center;gap:4px;min-width:0;min-height:44px;padding:4px 0;font-size:13px;line-height:1.25;letter-spacing:-.035em;text-decoration:none;overflow-wrap:normal;background:transparent;z-index:1}.navlink.selected{font-size:14px;font-weight:600;z-index:2}.navlink .arr{font-size:.8em;color:#707070;white-space:nowrap;flex:none}.navlink.selected .arr,.navlink:hover .arr{color:var(--accent)}.navlink.selected::after{content:"";position:absolute;left:0;bottom:4px;width:35%;height:1px;background:var(--accent)}.navlink:hover{text-decoration:underline}
+.navmap.enhanced{display:block;height:300px}.navmap.enhanced svg{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.navmap svg path{vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}.navmap.enhanced .navlink{position:absolute;display:block;transform:translateY(-50%);padding:7px 0 8px;background:transparent;align-content:center}.navmap:not(.enhanced) .navlink.selected{position:relative}
+.interior-content{padding:clamp(32px,5vw,80px) clamp(22px,4.5vw,75px) 60px;border-left:1px solid #e2e2e2;min-width:0}.page-body{max-width:850px;transition:opacity .22s ease,transform .22s ease}.page-body.leaving{opacity:0;transform:translateY(5px)}h1{font-size:clamp(27px,4vw,48px);line-height:1.17;font-weight:600;letter-spacing:-.045em;margin:0 0 1em;overflow-wrap:break-word}p{max-width:66ch;overflow-wrap:break-word}small{display:block;margin-top:3em;color:#555}
+@media(max-width:900px), (max-height:520px){.interior{display:block}.sidebar{position:relative;max-height:none;padding:14px clamp(15px,4vw,30px) 10px;overflow:visible;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;column-gap:8px}.sidebar-head{grid-column:1;display:flex;align-items:flex-start;gap:10px 18px;flex-wrap:wrap}.personal{margin-top:5px;gap:12px}.contact{grid-column:2;grid-row:1;margin-top:5px}.navmap{grid-column:1/-1;margin-top:7px;grid-template-columns:minmax(0,1fr);gap:0}.navmap.enhanced{height:220px}.navmap:not(.enhanced) .navlink{padding-left:44px}.navlink{font-size:12px;letter-spacing:-.04em}.navlink.selected{font-size:13px}.interior-content{border-left:0;border-top:1px solid #e2e2e2;padding:22px clamp(16px,4vw,36px) 48px}.surname{font-size:17px}}
+@media(max-width:350px){.navlink{font-size:11px}.navlink.selected{font-size:12px}.personal,.contact{font-size:11px}.sidebar-head{gap:6px 10px}.surname{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* Keep arrow with its final word; mask only text, never the connection itself. */
+.nav-label{background:#fff;box-decoration-break:clone;-webkit-box-decoration-break:clone}.nav-tail{white-space:nowrap}
+
+/* Identity and navigation accents, shared across interior pages. */
+.home .given{color:var(--ink)}
+.home .surname{color:var(--accent)}
+.home:hover .given,.home:focus-visible .given{color:var(--accent)}
+.home:hover .surname,.home:focus-visible .surname{color:var(--ink)}
+.navlink{color:var(--ink)}
+.navlink.selected,.navlink:hover,.navlink:focus-visible{color:var(--accent)}
+
+/* Desktop: distribute the relational map through the available viewport. */
+@media(min-width:901px) and (min-height:521px){
+ .sidebar{height:100svh;display:flex;flex-direction:column}
+ .sidebar-head,.contact{flex:none}
+ .navmap{flex:1;min-height:300px;grid-template-rows:repeat(5,minmax(44px,1fr));align-items:center}
+ .navmap.enhanced{height:auto}
+}
+
+/* Compact-only disclosure: preserve the identity and free the reading area. */
+.menu-toggle{display:none}
+@media(max-width:900px), (max-height:520px){
+ .menu-toggle{display:block;grid-column:1/-1;grid-row:2;justify-self:end;align-self:center;min-height:44px;padding:4px 0;border:0;background:transparent;color:var(--ink);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+ .menu-toggle:hover,.menu-toggle:focus-visible{color:var(--accent)}
+ .menu-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+ .sidebar.menu-collapsed .navmap,.sidebar.menu-collapsed .personal,.sidebar.menu-collapsed .contact{display:none}
+ .sidebar.menu-collapsed .menu-toggle{grid-column:2;grid-row:1;white-space:nowrap}
+ .sidebar.menu-collapsed .home{max-width:100%}
+}
+
+/* v0.15 — visible focus and keyboard bypass, without layout changes. */
+.skip-content{position:fixed;top:8px;left:8px;z-index:1000;padding:10px 14px;background:#fff;color:var(--accent);border:2px solid var(--accent);transform:translateY(calc(-100% - 16px));font-size:14px}
+.skip-content:focus{transform:none;outline:2px solid var(--accent);outline-offset:2px}
+:where(button,input,select,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#contenido:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+@media print{.skip-content{display:none!important}}
+
+/* v0.50.1 — desktop rail; transient navigation overlays rather than reflows. */
+.desktop-rail,.desktop-pin{display:none}
+@media(min-width:901px) and (min-height:521px){
+ .interior.desktop-nav{--sidebar-width:clamp(205px,20vw,285px);--rail-width:44px;grid-template-columns:var(--sidebar-width) minmax(0,1fr);transition:grid-template-columns .28s ease}
+ .interior.desktop-nav.rail-layout{grid-template-columns:var(--rail-width) minmax(0,1fr)}
+ .desktop-nav>.sidebar{grid-column:1;grid-row:1;width:var(--sidebar-width);background:#fff;z-index:30;transition:transform .28s ease,visibility .28s;overflow:auto}
+ .desktop-nav>.interior-content{grid-column:2;grid-row:1}
+ .desktop-nav.rail-layout>.sidebar{border-right:1px solid #ddd}
+ .desktop-nav.rail-closed>.sidebar{transform:translateX(-100%);visibility:hidden;pointer-events:none}
+ .desktop-nav>.desktop-rail:not([hidden]){display:flex;grid-column:1;grid-row:1;position:sticky;top:0;align-self:start;width:44px;height:100svh;z-index:29;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border:0;border-right:1px solid #ddd;background:#fff;color:var(--accent);font:inherit;cursor:pointer}
+ .desktop-nav .rail-name,.desktop-nav .rail-menu{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;white-space:nowrap}
+ .desktop-nav .rail-name{margin-bottom:auto;font-weight:500}
+ .desktop-nav .desktop-pin:not([hidden]){display:flex;align-items:center;gap:6px;min-height:44px;flex:none;align-self:flex-start;background:#fff;border:0;padding:4px 0;color:#555;font:inherit;font-size:11px;cursor:pointer}
+ .desktop-nav .desktop-pin[aria-pressed=true]{color:var(--accent);font-weight:600}
+ .desktop-nav .desktop-pin:hover{color:var(--accent)}
+ .desktop-nav .desktop-rail:focus-visible{outline-offset:-3px}
+}
+@media print{.desktop-rail,.desktop-pin{display:none!important}.interior.desktop-nav{display:block}.interior.desktop-nav>.sidebar{display:none!important}}
+
+/* v0.83.0: visible focus, including disclosures, and wrapping at narrow widths. */
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+:where(button,select,input,textarea){max-width:100%}
+@media(max-width:360px){.sidebar-head,.sidebar .home{min-width:0}.sidebar .surname{overflow-wrap:anywhere}.nav-tail{white-space:normal}}

@@ -1,0 +1,61 @@
+/* Relational laboratory landing; list remains functional without JavaScript. */
+.anatomy .portfolio-body{max-width:1300px}
+.anatomy .portfolio-header{display:block}
+.anatomy .portfolio-lead{max-width:65ch;font-size:clamp(16px,1.55vw,22px);margin-bottom:0}
+.anatomy .portfolio-section{margin-top:clamp(24px,3vw,42px)}
+.anatomia-modules{list-style:none;padding:0;margin:0}
+.anatomia-modules li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;padding:18px 0;border-top:1px solid #ccc;scroll-margin-top:20px}
+.anatomia-modules li[hidden],.anatomy-map[hidden],.anatomy-hint[hidden]{display:none}
+.anatomia-modules h3{margin-top:0}
+.anatomia-modules .project-link{min-height:44px}
+.anatomy-map{position:relative;height:clamp(235px,32vh,340px);max-width:1100px;margin:0 auto;isolation:isolate}
+.anatomy-edges{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.anatomy-edges path{fill:none;stroke:var(--accent);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.32;transition:opacity .2s}
+.anatomy-edges path.highlight{opacity:.95;stroke-width:1.5}
+.anatomy-node{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-12px) translate(var(--dx,0px),var(--dy,0px));display:flex;flex-direction:column;align-items:center;gap:7px;width:min(28%,250px);min-height:44px;padding:4px;border:0;background:transparent;color:var(--ink);font:inherit;cursor:pointer;z-index:1;transition:transform .18s ease,color .18s ease}
+.anatomy-node[data-node="0"]{--x:24%;--y:18%}.anatomy-node[data-node="1"]{--x:76%;--y:18%}.anatomy-node[data-node="2"]{--x:50%;--y:72%}
+.anatomy-dot{display:block;width:13px;height:13px;border:1.5px solid var(--accent);background:#fff;border-radius:50%;flex:none}
+.anatomy-dot.ready{background:var(--accent)}
+.anatomy-label{background:#fff;padding:2px 5px;font-size:clamp(13px,1.35vw,19px);line-height:1.4;overflow-wrap:anywhere}
+.anatomy-node[aria-expanded=true],.anatomy-node:hover{color:var(--accent)}
+.anatomy-node[aria-expanded=true] .anatomy-dot{outline:1px solid var(--accent);outline-offset:4px}
+.anatomy-enhanced .anatomy-panels{min-height:155px;max-width:850px;margin:0 auto;border-top:1px solid #ccc;padding-top:12px}
+.anatomy-enhanced .anatomia-modules li{border:0;padding:0;display:block}
+.anatomy-enhanced .anatomia-modules li[hidden]{display:none}
+.anatomy-enhanced .project-number{display:none}
+.anatomy-enhanced .anatomy-hint{color:#555}
+@media(max-width:640px){.anatomy-map{height:auto;display:grid;grid-template-columns:1fr;gap:4px;margin:10px 0 18px}.anatomy-map[hidden]{display:none}.anatomy-edges{display:none}.anatomy-node{position:relative;left:auto;top:auto;transform:none;width:100%;flex-direction:row;text-align:left;gap:12px}.anatomy-node .anatomy-label{font-size:14px}.anatomy-enhanced .anatomy-panels{min-height:180px}}
+@media(prefers-reduced-motion:reduce) and (min-width:641px){.anatomy-node{transition:none;transform:translate(-50%,-12px)}}
+@media print{.anatomy-map,.anatomy-hint{display:none!important}.anatomia-modules li[hidden]{display:grid!important}}
+/* v0.50.2: editorial context beside the map; anchored floating descriptions. */
+.anatomy-columns{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:start}
+.anatomy .anatomy-context{border-left:1px solid #ddd;padding-left:clamp(20px,2vw,32px);font-size:clamp(14px,1.05vw,16px);line-height:1.65}
+.anatomy .anatomy-context h2{font-size:clamp(19px,1.6vw,25px);margin:24px 0 12px}
+.anatomy .anatomy-context p{margin:0 0 12px}
+.anatomy-enhanced .anatomy-panels{min-height:0;margin:0;padding:0;border:0;max-width:none}
+.anatomy-enhanced .anatomy-popover:not([hidden]){position:fixed;z-index:30;width:min(330px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box;background:#fff;border:1px solid #aaa;border-top:2px solid var(--accent);padding:16px;box-shadow:0 3px 10px #0000000d;margin:0}
+.anatomy-enhanced .anatomy-popover h3{font-size:18px;line-height:1.35;color:var(--accent);margin:0 0 10px}
+.anatomy-enhanced .anatomy-popover p{font-size:14px;line-height:1.55;margin:0 0 10px}
+.anatomy-enhanced .anatomy-popover .project-link{font-size:14px;display:inline-flex;align-items:center;margin:0}
+.anatomy .anatomy-node{width:min(32%,250px)}
+@media(max-width:1050px){.anatomy-columns{grid-template-columns:1fr;gap:0}.anatomy .anatomy-context{border-left:0;border-top:1px solid #ddd;padding:24px 0 0}}
+@media(max-width:640px){.anatomy .anatomy-node{width:100%}}
+@media print{.anatomy-columns{display:block}.anatomy-enhanced .anatomia-modules li{position:static!important;width:auto!important;max-height:none!important;box-shadow:none!important}}
+.anatomy-popover[hidden]{display:none!important}
+@media print{.anatomy-enhanced .anatomy-map{display:block!important;height:auto}.anatomy-map .anatomy-node,.anatomy-map .anatomy-edges{display:none!important}.anatomy-enhanced .anatomy-popover[hidden],.anatomy-enhanced .anatomy-popover:not([hidden]){display:block!important;position:static!important;width:auto!important;max-height:none!important;box-shadow:none!important;border:0;padding:10px 0}}
+
+/* Persistent shortcuts; the three-node diagram and its interaction remain unchanged. */
+.anatomy .anatomy-direct{margin:8px 0 12px}
+.anatomy .anatomy-direct h2{margin:8px 0 0;font-size:clamp(16px,1.25vw,19px)}
+.anatomy-direct a{color:var(--accent);display:flex;align-items:center;width:fit-content;max-width:100%;min-height:44px;font-size:14px;overflow-wrap:anywhere}
+.anatomy .anatomy-context #criterios-title{margin:12px 0 8px}
+
+/* v0.51.2: direct title links; separate contextual information buttons. */
+.anatomy .anatomy-node{cursor:default;padding:0 4px;gap:0;align-items:center;transform:translate(-50%,-12px) translate(var(--dx,0px),var(--dy,0px))}
+.anatomy-info{display:grid;place-items:center;min-width:28px;min-height:24px;padding:0;border:0;background:transparent;color:var(--accent);cursor:pointer;font:inherit}
+.anatomy-info:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.anatomy-info[aria-expanded=true] .anatomy-dot{outline:1px solid var(--accent);outline-offset:4px}
+.anatomy-label{display:flex;align-items:center;justify-content:center;text-align:center;min-height:32px;text-decoration:none;color:var(--ink)}
+.anatomy-label:hover,.anatomy-label:focus-visible{color:var(--accent);text-decoration:underline}
+@media(max-width:640px){.anatomy .anatomy-node{transform:none;gap:8px;align-items:center}.anatomy-info{min-width:44px;min-height:44px}.anatomy-label{min-height:44px;justify-content:flex-start;text-align:left}}
+@media(prefers-reduced-motion:reduce) and (min-width:641px){.anatomy .anatomy-node{transform:translate(-50%,-12px)}}

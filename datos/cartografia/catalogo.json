@@ -1,0 +1,33 @@
+{
+  "version": "0.3.0-c01b",
+  "fuente_version": "DMP-2c-d09fd3add4f5e1dc",
+  "estado": "propuesta",
+  "datos": {
+    "archivos": [
+      {
+        "modulo": "publicaciones",
+        "archivo": "publicaciones.json"
+      },
+      {
+        "modulo": "universo-lexico",
+        "archivo": "universo-lexico.json"
+      },
+      {
+        "modulo": "afinidades",
+        "archivo": "afinidades.json"
+      },
+      {
+        "modulo": "bibliografia",
+        "archivo": "bibliografia.json"
+      },
+      {
+        "modulo": "trayectorias",
+        "archivo": "trayectorias.json"
+      },
+      {
+        "modulo": "metodologia",
+        "archivo": "metodologia.json"
+      }
+    ]
+  }
+}
