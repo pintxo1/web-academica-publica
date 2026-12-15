@@ -35,7 +35,7 @@ html.dmp-embedded body {display:flex;flex-direction:column;min-height:0;height:1
 .dmp-map-key{grid-area:key;box-sizing:border-box;justify-self:end;align-self:start;width:min(248px,100%);max-height:100%;overflow:auto;background:#142230;color:#dce6f2;border:1px solid #405365;font:14px/1.45 system-ui,sans-serif;overscroll-behavior:contain;margin:0}
 .dmp-embedded main[data-dmp-key-layout="side"]{grid-template-columns:minmax(0,1fr) min(248px,30%);grid-template-rows:minmax(0,1fr);grid-template-areas:"map key";gap:8px}
 .dmp-embedded main[data-dmp-key-layout="side"] > .dmp-map-key{width:100%;align-self:stretch}
-.dmp-embedded main[data-dmp-key-layout="closed"] > .dmp-map-key{display:none}
+.dmp-embedded main[data-dmp-key-layout="closed"] > .dmp-map-key{display:block;position:absolute;inset:8px 8px auto auto;width:auto;max-width:calc(100% - 16px);max-height:none;z-index:3;justify-self:auto;align-self:auto;overflow:visible}
 .dmp-embedded main[data-dmp-key-layout="stack"]{grid-template-areas:"key" "map";grid-template-rows:minmax(0,min(40%,250px)) minmax(0,1fr)}
 .dmp-embedded main[data-dmp-key-layout="stack"] > .dmp-map-key{width:100%;align-self:stretch}
 .dmp-map-key summary{cursor:pointer;font-weight:650;padding:9px 10px;min-height:24px}
@@ -59,3 +59,9 @@ html.dmp-embedded body {display:flex;flex-direction:column;min-height:0;height:1
 .dmp-embedded .node:focus-visible .core{stroke:#f5fcff;stroke-width:3;vector-effect:non-scaling-stroke}
 .dmp-embedded body.theme-light .node:focus-visible .core{stroke:#2545b8}
 .dmp-embedded [id^="pan-"][hidden]{display:none!important}
+
+/* v1.0.0: keep the common circular event symbol in the embedded legend. */
+.dmp-embedded .dmp-key-event{background:transparent}
+
+/* Keep the collapsed legend available in place, without reserving the side column. */
+.dmp-embedded main[data-dmp-key-layout="closed"] > .dmp-map-key summary{white-space:normal;min-height:24px;padding:6px 9px}

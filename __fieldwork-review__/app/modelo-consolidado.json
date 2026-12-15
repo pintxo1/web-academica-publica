@@ -1,5 +1,5 @@
 {
-  "fecha_corte": "2026-12-06",
+  "fecha_corte": "2026-12-15",
   "nodos": [
     {
       "Id": "n-beccd95329f7",
@@ -206,10 +206,10 @@
     },
     {
       "Id": "n-6f4fa38472f2",
-      "Tipo": "reference",
+      "Tipo": "comparative",
       "Clase_nodo": "Persona",
       "Label": "A-883",
-      "Estado_acceso": "Contacto establecido; entrevista pendiente de concretar"
+      "Estado_acceso": "Entrevista realizada"
     },
     {
       "Id": "n-32d72da46f5e",
@@ -437,10 +437,10 @@
     },
     {
       "Id": "n-12178fcb7c38",
-      "Tipo": "reference",
+      "Tipo": "g1",
       "Clase_nodo": "Persona",
       "Label": "A-189",
-      "Estado_acceso": "Pendiente de seguimiento"
+      "Estado_acceso": "Entrevista realizada"
     },
     {
       "Id": "n-df0bab7a045a",
@@ -578,8 +578,8 @@
     {
       "Id": "n-fdf9ba845165",
       "Tipo": "prospect",
-      "Clase_nodo": "Referencia futura",
-      "Label": "Contactos en España · por identificar",
+      "Clase_nodo": "Persona",
+      "Label": "A-332",
       "Estado_acceso": "Seguimiento enero 2027"
     },
     {
@@ -619,10 +619,10 @@
     },
     {
       "Id": "n-c57f9f77df7d",
-      "Tipo": "bridge",
+      "Tipo": "reference",
       "Clase_nodo": "Persona",
       "Label": "A-542",
-      "Estado_acceso": "Encuentro presencial y contacto facilitado"
+      "Estado_acceso": "Contacto establecido; entrevista pendiente"
     },
     {
       "Id": "n-720742e4407c",
@@ -987,6 +987,20 @@
       "Clase_nodo": "Evento",
       "Label": "V-447",
       "Estado_acceso": "Actividad realizada"
+    },
+    {
+      "Id": "n-fdfdf3701ce2",
+      "Tipo": "prospect",
+      "Clase_nodo": "Referencia futura",
+      "Label": "X-838",
+      "Estado_acceso": "Seguimiento enero 2027"
+    },
+    {
+      "Id": "n-806bd9ccf69d",
+      "Tipo": "prospect",
+      "Clase_nodo": "Persona",
+      "Label": "A-981",
+      "Estado_acceso": "Seguimiento enero 2027"
     }
   ],
   "aristas": [
@@ -1887,7 +1901,7 @@
       "Target": "n-fdf9ba845165",
       "Type": "Directed",
       "Capa": "followup",
-      "Estado": "Prospectivo",
+      "Estado": "Seguimiento pendiente",
       "Relacion": "Referencia futura"
     },
     {
@@ -2576,7 +2590,7 @@
     },
     {
       "Id_arista": "r-710dbf62949d",
-      "Source": "n-00e6c581d327",
+      "Source": "n-db75304af9a4",
       "Target": "n-6f4fa38472f2",
       "Type": "Directed",
       "Capa": "access",
@@ -2887,7 +2901,7 @@
       "Type": "Directed",
       "Capa": "reference",
       "Estado": "Contacto establecido",
-      "Relacion": "Referencia al taller, no facilitación de contacto"
+      "Relacion": "Referencia contextual a una actividad"
     },
     {
       "Id_arista": "r-3c06fc6837f9",
@@ -2896,7 +2910,7 @@
       "Type": "Directed",
       "Capa": "access",
       "Estado": "Contacto establecido",
-      "Relacion": "Encuentro directo en taller"
+      "Relacion": "Encuentro directo"
     },
     {
       "Id_arista": "r-7f0efa45478d",
@@ -3462,7 +3476,7 @@
       "Target": "n-12178fcb7c38",
       "Type": "Directed",
       "Capa": "access",
-      "Estado": "Seguimiento pendiente",
+      "Estado": "Estado documentado (detalle reservado)",
       "Relacion": "Encuentro espontáneo en actividad"
     },
     {
@@ -3507,7 +3521,7 @@
       "Target": "n-6f4fa38472f2",
       "Type": "Directed",
       "Capa": "access",
-      "Estado": "Contacto establecido; entrevista pendiente",
+      "Estado": "Estado documentado (detalle reservado)",
       "Relacion": "Contacto directo por Instagram y WhatsApp"
     },
     {
@@ -3617,6 +3631,60 @@
       "Capa": "social",
       "Estado": "Contacto contextual",
       "Relacion": "Encuentro contextual"
+    },
+    {
+      "Id_arista": "r-92433cbe4cc5",
+      "Source": "investigator",
+      "Target": "n-12178fcb7c38",
+      "Type": "Directed",
+      "Capa": "interview",
+      "Estado": "Entrevista realizada",
+      "Relacion": "Entrevista etnográfica"
+    },
+    {
+      "Id_arista": "r-4390ada4e9e5",
+      "Source": "investigator",
+      "Target": "n-6f4fa38472f2",
+      "Type": "Directed",
+      "Capa": "interview",
+      "Estado": "Entrevista realizada",
+      "Relacion": "Entrevista etnográfica"
+    },
+    {
+      "Id_arista": "r-05afaaca7e30",
+      "Source": "n-12178fcb7c38",
+      "Target": "n-fdfdf3701ce2",
+      "Type": "Directed",
+      "Capa": "followup",
+      "Estado": "Seguimiento pendiente",
+      "Relacion": "Referencia futura"
+    },
+    {
+      "Id_arista": "r-4bd813ad2a1f",
+      "Source": "n-6f4fa38472f2",
+      "Target": "n-a767ed242b0c",
+      "Type": "Undirected",
+      "Capa": "historical",
+      "Estado": "Vínculo histórico",
+      "Relacion": "Vínculo histórico"
+    },
+    {
+      "Id_arista": "r-d67e75301ed8",
+      "Source": "n-6f4fa38472f2",
+      "Target": "n-fa9a5236c5f6",
+      "Type": "Undirected",
+      "Capa": "historical",
+      "Estado": "Vínculo histórico",
+      "Relacion": "Vínculo histórico"
+    },
+    {
+      "Id_arista": "r-69a9d2f52210",
+      "Source": "n-d0838a797159",
+      "Target": "n-806bd9ccf69d",
+      "Type": "Directed",
+      "Capa": "followup",
+      "Estado": "Seguimiento pendiente",
+      "Relacion": "Referencia futura"
     }
   ],
   "semantica_tabla": [
@@ -4787,6 +4855,30 @@
     {
       "Id_arista": "r-8c9fefcb15d9",
       "Expandir": "0"
+    },
+    {
+      "Id_arista": "r-92433cbe4cc5",
+      "Expandir": "0"
+    },
+    {
+      "Id_arista": "r-4390ada4e9e5",
+      "Expandir": "0"
+    },
+    {
+      "Id_arista": "r-05afaaca7e30",
+      "Expandir": "0"
+    },
+    {
+      "Id_arista": "r-4bd813ad2a1f",
+      "Expandir": "0"
+    },
+    {
+      "Id_arista": "r-d67e75301ed8",
+      "Expandir": "0"
+    },
+    {
+      "Id_arista": "r-69a9d2f52210",
+      "Expandir": "0"
     }
   ],
   "roles_tabla": [
@@ -4977,10 +5069,6 @@
     {
       "Id_nodo": "n-6f4fa38472f2",
       "Rol": "Persona"
-    },
-    {
-      "Id_nodo": "n-6f4fa38472f2",
-      "Rol": "Contacto establecido; entrevista pendiente"
     },
     {
       "Id_nodo": "n-32d72da46f5e",
@@ -5485,6 +5573,54 @@
     {
       "Id_nodo": "n-e2641f9af573",
       "Rol": "Evento"
+    },
+    {
+      "Id_nodo": "n-12178fcb7c38",
+      "Rol": "G1 · Hijo/a de migrante gallego nacido/a y residente en Uruguay"
+    },
+    {
+      "Id_nodo": "n-12178fcb7c38",
+      "Rol": "Entrevista realizada"
+    },
+    {
+      "Id_nodo": "n-6f4fa38472f2",
+      "Rol": "Comparativo · otras trayectorias migratorias/familiares"
+    },
+    {
+      "Id_nodo": "n-6f4fa38472f2",
+      "Rol": "Entrevista realizada"
+    },
+    {
+      "Id_nodo": "n-d36d1a7096df",
+      "Rol": "Referencia futura"
+    },
+    {
+      "Id_nodo": "n-630ce6fb137b",
+      "Rol": "Referencia futura"
+    },
+    {
+      "Id_nodo": "n-720742e4407c",
+      "Rol": "Referencia futura"
+    },
+    {
+      "Id_nodo": "n-fdfdf3701ce2",
+      "Rol": "Referencia futura"
+    },
+    {
+      "Id_nodo": "n-806bd9ccf69d",
+      "Rol": "Referencia futura"
+    },
+    {
+      "Id_nodo": "n-c57f9f77df7d",
+      "Rol": "Contacto establecido; entrevista pendiente"
+    },
+    {
+      "Id_nodo": "n-c57f9f77df7d",
+      "Rol": "Posible participante en la fase española"
+    },
+    {
+      "Id_nodo": "n-c57f9f77df7d",
+      "Rol": "Referencia prospectiva sin activar"
     }
   ],
   "adscripciones_tabla": [
@@ -6523,6 +6659,22 @@
     {
       "Id_nodo": "n-9891397e947a",
       "Id_subred": "s-c6f82a036b2c"
+    },
+    {
+      "Id_nodo": "n-fdfdf3701ce2",
+      "Id_subred": "s-56fa9a698d56"
+    },
+    {
+      "Id_nodo": "n-806bd9ccf69d",
+      "Id_subred": "s-56fa9a698d56"
+    },
+    {
+      "Id_nodo": "n-12178fcb7c38",
+      "Id_subred": "s-56fa9a698d56"
+    },
+    {
+      "Id_nodo": "n-6f4fa38472f2",
+      "Id_subred": "s-1a7ae0fedd0e"
     }
   ],
   "catalogo_subredes": [
@@ -6738,7 +6890,8 @@
         "n-931f9ecb4763",
         "n-a767ed242b0c",
         "n-d51bd6e412a5",
-        "n-c5d57119561d"
+        "n-c5d57119561d",
+        "n-6f4fa38472f2"
       ]
     },
     {
@@ -7420,7 +7573,8 @@
         "r-87c0588d615f",
         "r-e0054b9c3234",
         "r-78afd6e3bbd1",
-        "r-3ab09a49ea11"
+        "r-3ab09a49ea11",
+        "r-d67e75301ed8"
       ]
     },
     "n-0ba81b2b9fbb": {
@@ -7498,7 +7652,8 @@
       ],
       "entradas_alternativas_sin_expansion": [],
       "terminales_opcionales": [
-        "r-a0f3a6c1783c"
+        "r-a0f3a6c1783c",
+        "r-05afaaca7e30"
       ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
@@ -7528,7 +7683,8 @@
       ],
       "entradas_alternativas_sin_expansion": [],
       "terminales_opcionales": [
-        "r-86d61f5a7216"
+        "r-86d61f5a7216",
+        "r-69a9d2f52210"
       ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
@@ -7536,7 +7692,8 @@
         "r-22912c06a354",
         "r-1763f89b29b8",
         "r-86d61f5a7216",
-        "r-7f8de2c82099"
+        "r-7f8de2c82099",
+        "r-69a9d2f52210"
       ]
     },
     "n-c8ff53e28283": {
@@ -7608,12 +7765,15 @@
         "r-972681ba54f6"
       ],
       "entradas_alternativas_sin_expansion": [],
-      "terminales_opcionales": [],
+      "terminales_opcionales": [
+        "r-710dbf62949d"
+      ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
         "r-7dea255e1cd9",
         "r-73da593d46ec",
-        "r-c4712bb7571a"
+        "r-c4712bb7571a",
+        "r-710dbf62949d"
       ]
     },
     "n-74d963fffc73": {
@@ -7930,7 +8090,9 @@
         "r-7f0efa45478d",
         "r-f2e61edf96ac",
         "r-d99006385df0",
-        "r-af25aa8e885f"
+        "r-af25aa8e885f",
+        "r-05afaaca7e30",
+        "r-69a9d2f52210"
       ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
@@ -8037,7 +8199,9 @@
         "r-d229796f50b9",
         "r-c14d40fa2519",
         "r-34dc4498140c",
-        "r-7bffd6b0f76a"
+        "r-7bffd6b0f76a",
+        "r-92433cbe4cc5",
+        "r-4390ada4e9e5"
       ]
     },
     "n-3502fd41cf33": {
@@ -8087,7 +8251,8 @@
         "r-420a36f622f5",
         "r-3a761884ed9f",
         "r-3b279cda84bc",
-        "r-f2e61edf96ac"
+        "r-f2e61edf96ac",
+        "r-05afaaca7e30"
       ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
@@ -8213,7 +8378,10 @@
         "r-710dbf62949d",
         "r-4b490fdb39f6",
         "r-c14d40fa2519",
-        "r-d99006385df0"
+        "r-d99006385df0",
+        "r-4390ada4e9e5",
+        "r-4bd813ad2a1f",
+        "r-d67e75301ed8"
       ]
     },
     "n-32d72da46f5e": {
@@ -8361,7 +8529,6 @@
         "r-ee9b8eac6df4",
         "r-972681ba54f6",
         "r-1fe6907b7e3d",
-        "r-710dbf62949d",
         "r-2ef24c7cecab"
       ]
     },
@@ -8459,7 +8626,8 @@
         "r-420a36f622f5",
         "r-3a761884ed9f",
         "r-3b279cda84bc",
-        "r-f2e61edf96ac"
+        "r-f2e61edf96ac",
+        "r-05afaaca7e30"
       ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
@@ -8575,7 +8743,8 @@
         "r-c8c0e5692f58",
         "r-7744ed4fd63f",
         "r-4375197758e1",
-        "r-5804ef790c31"
+        "r-5804ef790c31",
+        "r-4bd813ad2a1f"
       ]
     },
     "n-d51bd6e412a5": {
@@ -8820,11 +8989,15 @@
         "r-f34929605dc4"
       ],
       "entradas_alternativas_sin_expansion": [],
-      "terminales_opcionales": [],
+      "terminales_opcionales": [
+        "r-05afaaca7e30"
+      ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
         "r-e72e6dc43b47",
-        "r-f34929605dc4"
+        "r-f34929605dc4",
+        "r-92433cbe4cc5",
+        "r-05afaaca7e30"
       ]
     },
     "n-df0bab7a045a": {
@@ -9938,7 +10111,9 @@
         "r-1c2996ef35c8"
       ],
       "entradas_alternativas_sin_expansion": [],
-      "terminales_opcionales": [],
+      "terminales_opcionales": [
+        "r-05afaaca7e30"
+      ],
       "referencias_y_facilitaciones_entrantes": [],
       "contexto_incidente": [
         "r-d94063885078",
@@ -10095,6 +10270,34 @@
       "contexto_incidente": [
         "r-7bffd6b0f76a",
         "r-d0ba87bde3cc"
+      ]
+    },
+    "n-fdfdf3701ce2": {
+      "descendientes": [],
+      "antecedentes": [],
+      "aristas_descendientes": [],
+      "aristas_antecedentes": [],
+      "entradas_alternativas_sin_expansion": [],
+      "terminales_opcionales": [],
+      "referencias_y_facilitaciones_entrantes": [
+        "r-05afaaca7e30"
+      ],
+      "contexto_incidente": [
+        "r-05afaaca7e30"
+      ]
+    },
+    "n-806bd9ccf69d": {
+      "descendientes": [],
+      "antecedentes": [],
+      "aristas_descendientes": [],
+      "aristas_antecedentes": [],
+      "entradas_alternativas_sin_expansion": [],
+      "terminales_opcionales": [],
+      "referencias_y_facilitaciones_entrantes": [
+        "r-69a9d2f52210"
+      ],
+      "contexto_incidente": [
+        "r-69a9d2f52210"
       ]
     }
   },
@@ -10295,7 +10498,8 @@
         "n-b8af07abf53d",
         "n-931f9ecb4763",
         "n-a767ed242b0c",
-        "n-c5d57119561d"
+        "n-c5d57119561d",
+        "n-6f4fa38472f2"
       ],
       "aristas": [
         "r-7dea255e1cd9",
@@ -10316,7 +10520,9 @@
         "r-0adc4b02e718",
         "r-24be3ee7ad09",
         "r-6618b3f38fdb",
-        "r-5804ef790c31"
+        "r-5804ef790c31",
+        "r-4bd813ad2a1f",
+        "r-d67e75301ed8"
       ]
     },
     "n-d51bd6e412a5": {
@@ -10731,11 +10937,16 @@
         "n-7447c6bd160a",
         "n-a48e2410b892",
         "n-d36d1a7096df",
-        "n-630ce6fb137b"
+        "n-630ce6fb137b",
+        "n-fdfdf3701ce2",
+        "n-806bd9ccf69d",
+        "n-12178fcb7c38"
       ],
       "aristas": [
         "r-86d61f5a7216",
-        "r-7f0efa45478d"
+        "r-7f0efa45478d",
+        "r-05afaaca7e30",
+        "r-69a9d2f52210"
       ]
     },
     "s-6f6a0c11da4b": {
@@ -10755,7 +10966,7 @@
       1800,
       1100
     ],
-    "nodes": [
+    "nodos": [
       {
         "Id": "n-beccd95329f7",
         "x": 1107.0,
@@ -10968,8 +11179,8 @@
       },
       {
         "Id": "n-d36d1a7096df",
-        "x": 172.0,
-        "y": 173.0,
+        "x": 376,
+        "y": 454,
         "shape": "circle"
       },
       {
@@ -11250,8 +11461,8 @@
       },
       {
         "Id": "n-fdf9ba845165",
-        "x": 1650.0,
-        "y": 938.0,
+        "x": 357,
+        "y": 562,
         "shape": "circle"
       },
       {
@@ -11292,14 +11503,14 @@
       },
       {
         "Id": "n-720742e4407c",
-        "x": 1135.0,
-        "y": 120.0,
+        "x": 602,
+        "y": 487,
         "shape": "circle"
       },
       {
         "Id": "n-630ce6fb137b",
-        "x": 951.0,
-        "y": 120.0,
+        "x": 528,
+        "y": 437,
         "shape": "circle"
       },
       {
@@ -11588,6 +11799,30 @@
         "Id": "n-25cea907abae",
         "x": 1071.0,
         "y": 340.5,
+        "shape": "circle"
+      },
+      {
+        "Id": "n-c5d57119561d",
+        "x": 1500.0,
+        "y": 125.0,
+        "shape": "circle"
+      },
+      {
+        "Id": "n-e2641f9af573",
+        "x": 1720.0,
+        "y": 710.0,
+        "shape": "circle"
+      },
+      {
+        "Id": "n-fdfdf3701ce2",
+        "x": 413,
+        "y": 510,
+        "shape": "circle"
+      },
+      {
+        "Id": "n-806bd9ccf69d",
+        "x": 568,
+        "y": 559,
         "shape": "circle"
       }
     ]

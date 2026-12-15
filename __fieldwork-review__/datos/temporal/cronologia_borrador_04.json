@@ -1,9 +1,9 @@
 {
   "version": "D1_borrador_04",
   "inicio": "2026-02-26",
-  "corte": "2026-12-07",
-  "modelo_nodos": 141,
-  "modelo_aristas": 292,
+  "corte": "2026-12-15",
+  "modelo_nodos": 143,
+  "modelo_aristas": 298,
   "nodos": [
     {
       "id_nodo": "n-beccd95329f7",
@@ -850,6 +850,18 @@
       "fecha_aparicion": "2026-11-04",
       "precision": "exacta",
       "id_evento": "t-9c1d1eda7534"
+    },
+    {
+      "id_nodo": "n-fdfdf3701ce2",
+      "fecha_aparicion": null,
+      "precision": "desconocida",
+      "id_evento": null
+    },
+    {
+      "id_nodo": "n-806bd9ccf69d",
+      "fecha_aparicion": null,
+      "precision": "desconocida",
+      "id_evento": null
     }
   ],
   "aristas": [
@@ -2263,7 +2275,7 @@
     },
     {
       "id_arista": "r-710dbf62949d",
-      "origen": "n-00e6c581d327",
+      "origen": "n-db75304af9a4",
       "destino": "n-6f4fa38472f2",
       "fecha_aparicion": "2026-12-01",
       "precision": "exacta",
@@ -3188,6 +3200,54 @@
       "fecha_aparicion": "2026-10-08",
       "precision": "exacta",
       "id_evento": "t-433fd7f346e3"
+    },
+    {
+      "id_arista": "r-92433cbe4cc5",
+      "origen": "investigator",
+      "destino": "n-12178fcb7c38",
+      "fecha_aparicion": "2026-12-10",
+      "precision": "exacta",
+      "id_evento": "t-24b1bbff3c69"
+    },
+    {
+      "id_arista": "r-4390ada4e9e5",
+      "origen": "investigator",
+      "destino": "n-6f4fa38472f2",
+      "fecha_aparicion": "2026-12-14",
+      "precision": "exacta",
+      "id_evento": "t-d5369dfa4088"
+    },
+    {
+      "id_arista": "r-05afaaca7e30",
+      "origen": "n-12178fcb7c38",
+      "destino": "n-fdfdf3701ce2",
+      "fecha_aparicion": null,
+      "precision": "desconocida",
+      "id_evento": null
+    },
+    {
+      "id_arista": "r-4bd813ad2a1f",
+      "origen": "n-6f4fa38472f2",
+      "destino": "n-a767ed242b0c",
+      "fecha_aparicion": "2026-12-14",
+      "precision": "exacta",
+      "id_evento": "t-6b32bd47480d"
+    },
+    {
+      "id_arista": "r-d67e75301ed8",
+      "origen": "n-6f4fa38472f2",
+      "destino": "n-fa9a5236c5f6",
+      "fecha_aparicion": "2026-12-14",
+      "precision": "exacta",
+      "id_evento": "t-c9935babec3d"
+    },
+    {
+      "id_arista": "r-69a9d2f52210",
+      "origen": "n-d0838a797159",
+      "destino": "n-806bd9ccf69d",
+      "fecha_aparicion": null,
+      "precision": "desconocida",
+      "id_evento": null
     }
   ],
   "acontecimientos": [
@@ -3956,6 +4016,19 @@
       "fecha_visual": "2026-09-08",
       "fuente": "Registro etnográfico privado (no publicado).",
       "desempate_local": 3
+    },
+    {
+      "id_evento": "t-24b1bbff3c69",
+      "id_arista": "r-92433cbe4cc5",
+      "id_nodo": null,
+      "origen": "investigator",
+      "destino": "n-12178fcb7c38",
+      "tipo": "entrevista_realizada",
+      "fecha_desde": "2026-12-10",
+      "fecha_hasta": "2026-12-10",
+      "precision": "exacta",
+      "fecha_visual": "2026-12-10",
+      "fuente": "Registro etnográfico privado (no publicado)."
     },
     {
       "id_evento": "t-254e5f8b56d1",
@@ -5460,6 +5533,19 @@
       "fuente": "Registro etnográfico privado (no publicado)."
     },
     {
+      "id_evento": "t-6b32bd47480d",
+      "id_arista": "r-4bd813ad2a1f",
+      "id_nodo": null,
+      "origen": "n-6f4fa38472f2",
+      "destino": "n-a767ed242b0c",
+      "tipo": "vinculo_conocido",
+      "fecha_desde": "2026-12-14",
+      "fecha_hasta": "2026-12-14",
+      "precision": "exacta",
+      "fecha_visual": "2026-12-14",
+      "fuente": "Registro etnográfico privado (no publicado)."
+    },
+    {
       "id_evento": "t-6b7b731c2c9d",
       "id_arista": "r-d5d2c8a6e76f",
       "id_nodo": null,
@@ -5857,6 +5943,19 @@
       "fecha_visual": "2026-11-01",
       "fuente": "Registro etnográfico privado (no publicado).",
       "desempate_local": 5
+    },
+    {
+      "id_evento": "t-806a3b3cb81c",
+      "id_arista": "r-69a9d2f52210",
+      "id_nodo": null,
+      "origen": "n-d0838a797159",
+      "destino": "n-806bd9ccf69d",
+      "tipo": "pendiente_fecha",
+      "fecha_desde": null,
+      "fecha_hasta": null,
+      "precision": "desconocida",
+      "fecha_visual": null,
+      "fuente": "Registro etnográfico privado (no publicado)."
     },
     {
       "id_evento": "t-807bc4bc6d6a",
@@ -6940,7 +7039,7 @@
       "id_evento": "t-b582daf39f07",
       "id_arista": "r-710dbf62949d",
       "id_nodo": null,
-      "origen": "n-00e6c581d327",
+      "origen": "n-db75304af9a4",
       "destino": "n-6f4fa38472f2",
       "tipo": "facilitacion",
       "fecha_desde": "2026-12-01",
@@ -7419,6 +7518,19 @@
       "fuente": "Registro etnográfico privado (no publicado)."
     },
     {
+      "id_evento": "t-c9935babec3d",
+      "id_arista": "r-d67e75301ed8",
+      "id_nodo": null,
+      "origen": "n-6f4fa38472f2",
+      "destino": "n-fa9a5236c5f6",
+      "tipo": "vinculo_conocido",
+      "fecha_desde": "2026-12-14",
+      "fecha_hasta": "2026-12-14",
+      "precision": "exacta",
+      "fecha_visual": "2026-12-14",
+      "fuente": "Registro etnográfico privado (no publicado)."
+    },
+    {
       "id_evento": "t-caf34bcf6b0d",
       "id_arista": "r-ac73e4ec00d1",
       "id_nodo": null,
@@ -7653,6 +7765,19 @@
       "desempate_local": 2
     },
     {
+      "id_evento": "t-d313d889c27f",
+      "id_arista": "r-05afaaca7e30",
+      "id_nodo": null,
+      "origen": "n-12178fcb7c38",
+      "destino": "n-fdfdf3701ce2",
+      "tipo": "pendiente_fecha",
+      "fecha_desde": null,
+      "fecha_hasta": null,
+      "precision": "desconocida",
+      "fecha_visual": null,
+      "fuente": "Registro etnográfico privado (no publicado)."
+    },
+    {
       "id_evento": "t-d37824a20755",
       "id_arista": "r-f530ecd9cf2f",
       "id_nodo": null,
@@ -7733,6 +7858,19 @@
       "fecha_hasta": "2026-10-09",
       "precision": "hasta",
       "fecha_visual": "2026-10-09",
+      "fuente": "Registro etnográfico privado (no publicado)."
+    },
+    {
+      "id_evento": "t-d5369dfa4088",
+      "id_arista": "r-4390ada4e9e5",
+      "id_nodo": null,
+      "origen": "investigator",
+      "destino": "n-6f4fa38472f2",
+      "tipo": "entrevista_realizada",
+      "fecha_desde": "2026-12-14",
+      "fecha_hasta": "2026-12-14",
+      "precision": "exacta",
+      "fecha_visual": "2026-12-14",
       "fuente": "Registro etnográfico privado (no publicado)."
     },
     {
@@ -8575,5 +8713,5 @@
       "desempate_local": 6
     }
   ],
-  "modelo_sha256": "08c5472c97c68b589fd776be8b027d3d4a5468a7eec3a0f340553da42334d4b1"
+  "modelo_sha256": "c295c387386065ed9959d8393e59061c75234995f3efa39c9a75194fbafe94bf"
 }

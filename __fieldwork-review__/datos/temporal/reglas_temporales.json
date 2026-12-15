@@ -1,7 +1,7 @@
 {
   "version": "D2-01",
   "inicio": "2026-02-26",
-  "corte": "2026-12-07",
+  "corte": "2026-12-15",
   "categorias": {
     "red_inicial": "contexto_inicial",
     "vinculo_preexistente": "contexto_inicial",
@@ -40,7 +40,9 @@
   },
   "aristas_sin_activacion": [
     "r-86d61f5a7216",
-    "r-2dc852f75c17"
+    "r-2dc852f75c17",
+    "r-05afaaca7e30",
+    "r-69a9d2f52210"
   ],
   "aristas_con_alerta": [],
   "excepciones_evento": {
@@ -65,6 +67,9 @@
     "t-6af912c57ca4": {
       "categoria": "encuentro"
     },
+    "t-6b32bd47480d": {
+      "categoria": "contexto"
+    },
     "t-773f2b3c3aad": {
       "categoria": "gestion"
     },
@@ -73,6 +78,9 @@
       "alerta": "Advertencia documental"
     },
     "t-bb1b9a55954e": {
+      "categoria": "contexto"
+    },
+    "t-c9935babec3d": {
       "categoria": "contexto"
     },
     "t-d1c3c2071f0d": {
@@ -102,5 +110,5 @@
       "nota": "Seguimiento contextual documentado; detalle reservado."
     }
   ],
-  "modelo_sha256": "08c5472c97c68b589fd776be8b027d3d4a5468a7eec3a0f340553da42334d4b1"
+  "modelo_sha256": "c295c387386065ed9959d8393e59061c75234995f3efa39c9a75194fbafe94bf"
 }

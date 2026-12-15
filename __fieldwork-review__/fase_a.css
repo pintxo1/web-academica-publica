@@ -1291,3 +1291,92 @@ body.mobile-map #temporal-ticks { font-size: 8px; bottom: -3px; }
   body.mobile-map #ritmos-semana { grid-column: 2; grid-row: 1; }
   body.mobile-map #ritmos-grafica { height: 34px; }
 }
+
+/* Estado anterior a la entrevista. */
+.temporal-active .node[data-interview-transition="1"]:not(.temporal-interview-completed) .core { fill: #8393a8; }
+
+/* Ensayo visual: proyección española, solo en panorama. */
+main svg.temporal-active [data-proyeccion-espana="1"] { display:none; }
+main svg text[data-proyeccion-espana="1"] { paint-order:stroke fill; stroke:#0d151f; stroke-width:2px; stroke-linejoin:round; pointer-events:none; }
+body.theme-light main svg text[data-proyeccion-espana="1"] { fill:#43566d; stroke:#fff; }
+
+/* Interfaz común: leyenda separada, sin ocultar controles autónomos. */
+html.dmp-standalone body.temporal-ready main {display:grid;isolation:isolate;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"map" "key";gap:4px;min-width:0;min-height:0;overflow:hidden}
+html.dmp-standalone main > svg {grid-area:map;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%}
+html.dmp-standalone main > svg > #map-legend,html.dmp-standalone main > svg > path[d="M58 1026 H1742"] {display:none!important}
+html.dmp-standalone .dmp-map-key {grid-area:key;box-sizing:border-box;min-width:0;max-height:100%;overflow:auto;background:#142230;color:#dce6f2;border:1px solid #405365;font:14px/1.45 system-ui,sans-serif;overscroll-behavior:contain;margin:0;width:100%}
+html.dmp-standalone main[data-dmp-key-layout="side"] {grid-template-columns:minmax(0,1fr) min(248px,30%);grid-template-rows:minmax(0,1fr);grid-template-areas:"map key";gap:8px}
+html.dmp-standalone main[data-dmp-key-layout="stack"] {grid-template-areas:"key" "map";grid-template-rows:minmax(0,min(40%,250px)) minmax(0,1fr)}
+html.dmp-standalone main[data-dmp-key-layout="closed"] {grid-template-areas:"map" "key";grid-template-rows:minmax(0,1fr) auto}
+html.dmp-standalone .dmp-map-key:not([open]) .dmp-map-key-content {display:none}
+html.dmp-standalone .dmp-pan-controls {display:inline-flex;gap:3px;flex-wrap:wrap}
+html.dmp-standalone .dmp-pan-controls button {min-width:32px;min-height:28px}
+@media(prefers-reduced-motion:reduce){html.dmp-standalone *,html.dmp-standalone *::before,html.dmp-standalone *::after{transition:none!important;animation:none!important}}
+.dmp-map-key summary{cursor:pointer;font-weight:650;padding:9px 10px;min-height:24px}
+.dmp-map-key summary:focus-visible{outline:2px solid #7fb9e9;outline-offset:-3px}
+.dmp-map-key-content{padding:0 10px 10px}
+.dmp-map-key h3{margin:12px 0 6px;font-size:13px;font-weight:650;color:inherit}
+.dmp-map-key p{margin:6px 0;font-size:12px;line-height:1.45}
+.dmp-map-key-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.dmp-map-key-list li{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:baseline;gap:6px;font-size:13px}
+.dmp-key-dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid #8393a8;justify-self:center;align-self:start;margin-top:3px;box-sizing:border-box}
+.dmp-key-g1{background:#65d4b4}.dmp-key-comparative{background:#efb86b}.dmp-key-expert{background:#c8a3ef}.dmp-key-bridge{background:#7fb9e9}.dmp-key-reference{background:#8393a8}
+.dmp-key-line{display:inline-block;width:24px;border-top:2px solid currentColor;align-self:start;margin-top:8px}.dmp-key-dashed{border-top-style:dashed}
+html.dmp-standalone body.theme-light .dmp-map-key{background:#fff;color:#243340;border-color:#aab8c5}
+html.dmp-standalone #info.open{z-index:5}
+/* Shapes verified against the pinned model and the rendered original SVG. */
+.dmp-key-shape{width:10px;height:10px;background:currentColor;justify-self:center;align-self:start;margin-top:3px}
+.dmp-key-diamond{transform:rotate(45deg);width:8px;height:8px;margin-top:4px}
+.dmp-key-triangle{clip-path:polygon(50% 0,100% 100%,0 100%);width:12px;height:11px}
+
+/* v0.83.0: focus marker follows the node, including in SVG. */
+html.dmp-standalone .node:focus-visible .core{stroke:#f5fcff;stroke-width:3;vector-effect:non-scaling-stroke}
+html.dmp-standalone body.theme-light .node:focus-visible .core{stroke:#2545b8}
+
+
+/* REV3: layout efectivo, con la misma especificidad en todos los modos. */
+html.dmp-standalone body.temporal-ready main {
+  flex: 1 1 0; height: auto; min-height: 0; min-width: 0;
+  grid-template-columns: minmax(0,1fr);
+  grid-template-rows: minmax(0,1fr) auto;
+  grid-template-areas: "map" "key";
+}
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="side"] {
+  grid-template-columns: minmax(0,1fr) min(248px,30%);
+  grid-template-rows: minmax(0,1fr); grid-template-areas: "map key"; gap: 8px;
+}
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="stack"] {
+  grid-template-columns: minmax(0,1fr);
+  grid-template-rows: minmax(0,min(40%,250px)) minmax(0,1fr);
+  grid-template-areas: "key" "map";
+}
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="closed"] {
+  grid-template-columns: minmax(0,1fr);
+  grid-template-rows: minmax(0,1fr) auto; grid-template-areas: "map" "key";
+}
+html.dmp-standalone body.temporal-ready main > .dmp-map-key {
+  min-height: 0; min-width: 0; width: 100%; max-height: 100%;
+  align-self: stretch; justify-self: stretch; overflow: auto;
+}
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="closed"] > .dmp-map-key {
+  align-self: end; overflow: hidden;
+}
+
+/* REV3: posición independiente del plegado; escritorio sin salto de encuadre. */
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="side"] > .dmp-map-key:not([open]) {
+  align-self: start; height: auto; overflow: hidden;
+}
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="stack"]:has(> .dmp-map-key:not([open])) {
+  grid-template-rows: auto minmax(0,1fr);
+}
+html.dmp-standalone body.temporal-ready main[data-dmp-key-layout="stack"] > .dmp-map-key:not([open]) {
+  align-self: start; height: auto; overflow: hidden;
+}
+
+/* Cierre Uruguay: simbología de acontecimientos y cabecera sin franjas vacías. */
+.dmp-key-event{box-sizing:border-box;border:1.5px solid currentColor;border-radius:50%;background:transparent;position:relative}
+.dmp-key-event::after{content:"";position:absolute;inset:2.5px;border-radius:50%;background:currentColor}
+/* La vista general no necesita un contenedor de opciones vacío. No afecta al menú de mapa. */
+#mode-control:has([data-exploration-choice="panorama"][aria-pressed="true"]) > .exploration-disclosure{display:none!important}
+body:not(.mobile-map) #mode-control .exploration-context{block-size:auto;min-block-size:0}
+body:not(.mobile-map) #mode-control .exploration-context:not(:has(> :not([hidden]))){display:none}

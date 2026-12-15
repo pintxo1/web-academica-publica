@@ -28,5 +28,35 @@
     "x": 0,
     "y": 14,
     "alineacion": "middle"
+  },
+  "n-d36d1a7096df": {
+    "x": 10,
+    "y": 4,
+    "alineacion": "start"
+  },
+  "n-630ce6fb137b": {
+    "x": 10,
+    "y": 4,
+    "alineacion": "start"
+  },
+  "n-720742e4407c": {
+    "x": -10,
+    "y": -12,
+    "alineacion": "end"
+  },
+  "n-fdfdf3701ce2": {
+    "x": 10,
+    "y": 4,
+    "alineacion": "start"
+  },
+  "n-fdf9ba845165": {
+    "x": 10,
+    "y": 4,
+    "alineacion": "start"
+  },
+  "n-806bd9ccf69d": {
+    "x": 10,
+    "y": 4,
+    "alineacion": "start"
   }
 }

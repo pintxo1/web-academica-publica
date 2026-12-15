@@ -131,3 +131,43 @@
 .fieldwork-date-row input{min-height:24px}
 .fieldwork-map-actions input[type="range"]{min-height:24px}
 .fieldwork-review iframe:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Cartografía v1.0.0: controles cercanos al cronograma y estados explícitos. */
+.fieldwork-review .fieldwork-temporal[data-field-temporal]{padding:6px 8px;background:#f3f4f8;color:#111;flex:none;border-top:1px solid #d5d9e3}
+.fieldwork-review .fieldwork-exploration{gap:4px 6px;padding:3px 0}
+.fieldwork-review .fieldwork-exploration button{border:1px solid #b8c2df;border-radius:3px;background:#fff;color:var(--accent);min-height:36px;padding:5px 9px}
+.fieldwork-review .fieldwork-exploration button[aria-pressed="true"]{border-color:var(--accent);background:#e5e9f5;font-weight:600;box-shadow:inset 0 -2px 0 var(--accent)}
+.fieldwork-review .fieldwork-map-actions .fieldwork-theme-switch{gap:7px;min-height:34px;background:#fff}
+.fieldwork-theme-track{display:inline-flex;position:relative;align-items:center;justify-content:space-around;flex:none;width:46px;height:24px;border:1px solid #8e9bb8;background:#dce4ef;border-radius:999px;box-sizing:border-box;line-height:1}
+.fieldwork-theme-track::before{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#2545b8;transition:transform .15s ease}
+.fieldwork-theme-track span{position:relative;z-index:1;display:grid;place-items:center;width:18px;height:18px;color:#31436a;font-size:15px}
+.fieldwork-theme-switch[aria-checked="false"] .fieldwork-theme-track span:first-child,.fieldwork-theme-switch[aria-checked="true"] .fieldwork-theme-track span:last-child{color:#fff}
+.fieldwork-theme-switch[aria-checked="true"] .fieldwork-theme-track::before{transform:translateX(22px)}
+.fieldwork-review .fieldwork-map-actions .fieldwork-theme-switch[aria-checked="true"]{background:#fff}
+@media(prefers-reduced-motion:reduce){.fieldwork-theme-track::before{transition:none}}
+@media(max-width:650px){.fieldwork-review .fieldwork-exploration button,.fieldwork-review .fieldwork-map-actions .fieldwork-theme-switch{min-height:44px}}
+
+/* Reproductor compacto: dos filas de mandos más fecha, sin reducir el mapa en escritorio. */
+.fieldwork-workspace{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0}
+.fieldwork-review:fullscreen .fieldwork-workspace{flex:1 1 0;min-height:200px}
+.fieldwork-review .fieldwork-temporal[data-field-temporal]{box-sizing:border-box;padding:6px 8px;display:grid;gap:3px;max-width:100%;font-size:11px;line-height:1.25;color:#111;background:#f8f9fc;border:1px solid #b8c2df;border-radius:4px}
+.fieldwork-temporal .fieldwork-date-row{gap:5px;min-height:24px}
+.fieldwork-temporal .fieldwork-date-row label{min-height:24px}
+.fieldwork-temporal .fieldwork-date-row output{font-size:11px}
+.fieldwork-temporal .fieldwork-player{display:grid;gap:4px;padding:0;min-width:0}
+.fieldwork-temporal .fieldwork-transport{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.fieldwork-review .fieldwork-temporal .fieldwork-transport-button{position:relative;min-width:0;min-height:30px;padding:3px;gap:0;justify-content:center;text-align:center}
+.fieldwork-review .fieldwork-temporal .fieldwork-transport-button svg{width:17px;height:17px}
+.fieldwork-review .fieldwork-temporal .fieldwork-transport-button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fieldwork-temporal .fieldwork-play-options{display:flex;gap:4px 7px;justify-content:space-between;align-items:center}
+.fieldwork-temporal .fieldwork-play-options label{min-height:24px;gap:3px;white-space:nowrap}
+.fieldwork-review .fieldwork-temporal .fieldwork-play-options select{min-height:24px;padding:1px 3px}
+@media(min-width:1000px){
+ .fieldwork-review .fieldwork-temporal[data-field-temporal]{position:absolute;top:8px;left:8px;width:272px;z-index:4;box-shadow:0 2px 8px #11182720}
+ .fieldwork-review[data-map-theme="dark"] .fieldwork-temporal[data-field-temporal]{background:#142330;color:#dce7f1;border-color:#516275}
+}
+@media(max-width:999px){
+ .fieldwork-review .fieldwork-temporal[data-field-temporal]{position:static;width:min(100%,360px);margin:0 auto;border-radius:0 0 4px 4px}
+ .fieldwork-review .fieldwork-temporal .fieldwork-transport-button{min-height:44px}
+ .fieldwork-temporal .fieldwork-play-options label{min-height:36px}
+}

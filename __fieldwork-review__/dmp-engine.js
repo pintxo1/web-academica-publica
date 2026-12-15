@@ -102,6 +102,7 @@ const PRESENTACION_VALORES = Object.freeze({
   event: "Evento",
   business: "Empresa",
   reference: "Referencia",
+  prospect: "Referencia prospectiva",
 });
 
 async function load() {
@@ -148,39 +149,15 @@ async function load() {
 }
 
 function reconcileConsolidatedGeometry() {
-  edges.forEach(edge => {
-    if (edge.dataset.a === "n-6f4fa38472f2" && edge.dataset.b === "n-311564c63476") {
-      edge.dataset.arista = "r-3ad72ae7a2fc";
-      edge.dataset.layer = "historical";
-      edge.setAttribute("data-arista", "r-3ad72ae7a2fc");
-      edge.setAttribute("data-layer", "historical");
-    }
-  });
-  const byKey = new Map();
-  edges.forEach((edge, index) => {
-    const key = `${edge.dataset.a}|${edge.dataset.b}|${edge.dataset.layer}`;
-    if (!byKey.has(key)) byKey.set(key, []);
-    byKey.get(key).push(edge);
-  });
-  consolidated.aristas.forEach((edge, index) => {
-    if (edge.Id_arista) {
-      const possible = byKey.get(`${edge.Source}|${edge.Target}|${edge.Capa}`)
-        || byKey.get(`${edge.Target}|${edge.Source}|${edge.Capa}`);
-      if (possible?.length) {
-        const element = possible.shift();
-        element.dataset.arista = edge.Id_arista;
-      }
-    }
-  });
-  edges.forEach(edge => {
-    if (!edge.dataset.arista) edge.dataset.arista = "";
-  });
+  const expectedNodes = new Set(consolidated.nodos.map(n => n.Id));
+  const expectedEdges = new Map(consolidated.aristas.map(e => [e.Id_arista, e]));
+  const valid = (values, expected) => values.length === expected.size && new Set(values).size === values.length && values.every(id => expected.has(id));
+  if (!valid(nodes.map(n => n.dataset.id), expectedNodes) || !valid(labels.map(n => n.dataset.id), expectedNodes) || !valid(edges.map(e => e.dataset.arista), expectedEdges) || !edges.every(el => {
+    const e = expectedEdges.get(el.dataset.arista);
+    return e && e.Source === el.dataset.a && e.Target === el.dataset.b && e.Capa === el.dataset.layer;
+  })) throw new Error("SVG y modelo consolidado no coinciden");
   svg.querySelectorAll(".node title, .edge title").forEach(title => title.remove());
-  addConsolidatedNodes();
-  addConsolidatedEdges();
 }
-
-
 
 function applyC5Geometry() {
   const effective = {
@@ -196,7 +173,7 @@ function applyC5Geometry() {
   for (const [id, position] of Object.entries(effective)) {
     const node = document.querySelector(`.node[data-id="${id}"]`);
     if (!node) continue;
-    const old = consolidated.geometria.nodes.find(n => n.Id === id);
+    const old = consolidated.geometria.nodos.find(n => n.Id === id);
     node.removeAttribute("transform");
     node.querySelectorAll("circle").forEach(element => {
       if (element.classList.contains("core") || element.getAttribute("r")) {
@@ -226,8 +203,8 @@ function applyC5Geometry() {
     if (!allMovedIds.has(edge.dataset.a) && !allMovedIds.has(edge.dataset.b)) return;
     const sourceId = edge.dataset.a;
     const targetId = edge.dataset.b;
-    const source = effective[sourceId] || consolidated.geometria.nodes.find(n => n.Id === sourceId);
-    const target = effective[targetId] || consolidated.geometria.nodes.find(n => n.Id === targetId);
+    const source = effective[sourceId] || consolidated.geometria.nodos.find(n => n.Id === sourceId);
+    const target = effective[targetId] || consolidated.geometria.nodos.find(n => n.Id === targetId);
     if (!source || !target) return;
     const mx = (source.x + target.x) / 2;
     const my = (source.y + target.y) / 2;
@@ -241,7 +218,7 @@ function applyC5Geometry() {
 }
 
 function applyLabelPresentation() {
-  const positions = new Map(consolidated.geometria.nodes.map(n => [n.Id, n]));
+  const positions = new Map(consolidated.geometria.nodos.map(n => [n.Id, n]));
   for (const label of labels) {
     const id = label.dataset.id;
     if (shortLabels[id]) label.textContent = shortLabels[id];
@@ -257,98 +234,17 @@ function applyLabelPresentation() {
   }
 }
 
-function addConsolidatedNodes() {
-  const approved = consolidated.geometria;
-  const extra = [
-    { Id: "n-c5d57119561d", x: 1500, y: 125, shape: "circle", label: "A-832" },
-    { Id: "n-e2641f9af573", x: 1720, y: 710, shape: "triangle", label: "V-447" },
-  ];
-  extra.forEach(item => {
-    if (document.querySelector(`.node[data-id="${item.Id}"]`)) return;
-    const group = document.createElementNS("http://www.w3.org/2000/svg", "g");
-    group.setAttribute("class", "node");
-    group.setAttribute("data-id", item.Id);
-    group.setAttribute("transform", `translate(${item.x} ${item.y})`);
-    let core;
-    if (item.shape === "triangle") {
-      core = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
-      core.setAttribute("points", "0,-9 8,7 -8,7");
-    } else {
-      core = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-      core.setAttribute("r", "8");
-    }
-    core.setAttribute("class", "core");
-    core.setAttribute("fill", item.shape === "triangle" ? "#8fbaae" : "#7fb9e9");
-    core.setAttribute("stroke", "#111d29");
-    core.setAttribute("stroke-width", "1.1");
-    group.appendChild(core);
-    const label = document.createElementNS("http://www.w3.org/2000/svg", "text");
-    label.setAttribute("class", "label");
-    label.setAttribute("data-id", item.Id);
-    label.setAttribute("data-default", "1");
-    label.setAttribute("x", "11");
-    label.setAttribute("y", "4");
-    label.setAttribute("font-size", "12.5");
-    label.setAttribute("fill", "#c0cfdf");
-    label.textContent = item.label;
-    group.appendChild(label);
-    svg.appendChild(group);
-  });
-  nodes.push(...[...document.querySelectorAll(".node")].filter(n => ["n-c5d57119561d", "n-e2641f9af573"].includes(n.dataset.id)));
-  labels.push(...[...document.querySelectorAll(".label")].filter(l => ["n-c5d57119561d", "n-e2641f9af573"].includes(l.dataset.id)));
-}
-
-function addConsolidatedEdges() {
-  const represented = new Set([...edges].map(edge => edge.dataset.arista).filter(Boolean));
-  const additions = consolidated.aristas.filter(edge => !represented.has(edge.Id_arista));
-  const approved = consolidated.geometria.nodes.find(n => n.Id === "n-c5d57119561d");
-  const positions = Object.fromEntries(consolidated.geometria.nodes.map(n => [n.Id, n]));
-  additions.forEach(edge => {
-    if (!positions[edge.Source] || !positions[edge.Target]) {
-      if (edge.Source === "n-c5d57119561d") positions[edge.Source] = { x: 1500, y: 125 };
-      if (edge.Target === "n-c5d57119561d") positions[edge.Target] = { x: 1500, y: 125 };
-      if (edge.Source === "n-e2641f9af573") positions[edge.Source] = { x: 1720, y: 710 };
-      if (edge.Target === "n-e2641f9af573") positions[edge.Target] = { x: 1720, y: 710 };
-      if (edge.Source === "n-df0bab7a045a") positions[edge.Source] = { x: 1680.1, y: 792.6 };
-      if (edge.Target === "n-df0bab7a045a") positions[edge.Target] = { x: 1680.1, y: 792.6 };
-    }
-    const a = positions[edge.Source];
-    const b = positions[edge.Target];
-    if (!a || !b) return;
-    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    path.setAttribute("class", "edge");
-    path.setAttribute("data-a", edge.Source);
-    path.setAttribute("data-b", edge.Target);
-    path.setAttribute("data-layer", edge.Capa);
-    path.setAttribute("data-arista", edge.Id_arista);
-    const mx = (a.x + b.x) / 2;
-    const my = (a.y + b.y) / 2;
-    const dx = b.x - a.x;
-    const dy = b.y - a.y;
-    const length = Math.sqrt(dx * dx + dy * dy) || 1;
-    const cx = mx - dy / length * 14;
-    const cy = my + dx / length * 14;
-    path.setAttribute("d", `M${a.x} ${a.y} Q${cx} ${cy} ${b.x} ${b.y}`);
-    path.setAttribute("fill", "none");
-    path.setAttribute("stroke", edgeColor(edge.Capa));
-    path.setAttribute("stroke-width", edge.Capa === "access" ? "1.4" : "0.95");
-    path.setAttribute("stroke-opacity", "0.28");
-    if (edge.Capa === "reference" || edge.Capa === "attempt") path.setAttribute("stroke-dasharray", "4 5");
-    svg.insertBefore(path, svg.querySelector(".node"));
-    edges.push(path);
-  });
-}
-
 function initialize() {
   mapCountLabel = [...svg.querySelectorAll("text")].find(text => /^\d+ nodos · \d+ relaciones$/.test(text.textContent.trim())) || null;
   updateMapCountLabel(consolidated.nodos.length, consolidated.aristas.length);
   for (const node of nodes) node.tabIndex = 0;
-  applyTheme(localStorage.getItem("cartografia-publica-theme") || "dark");
+  applyTheme(localStorage.getItem("cartografia-web-theme-v1") || "light");
   applyViewBox();
   bindInteractions();
   installConsolidatedControls();
   installTemporalControls();
   installPresentationControls();
+  // Legend controlled by dmp-bridge.js in the embedded edition.
   labels.forEach(label => label.classList.toggle("hide", !allLabels && label.dataset.default === "0"));
   if ("ResizeObserver" in window) {
     const observer = new ResizeObserver(entries => {
@@ -366,15 +262,6 @@ function bindInteractions() {
   svg.setAttribute("role", "group");
   svg.setAttribute("aria-label", "Red interactiva de actores y relaciones");
   panel.setAttribute("aria-label", "Ficha del actor");
-  for (const [direction, dx, dy] of [["left",-.15,0],["up",0,-.15],["down",0,.15],["right",.15,0]]) {
-    const control = document.createElement("button");
-    control.type = "button"; control.id = "pan-" + direction; control.hidden = true;
-    control.addEventListener("click", () => {
-      const [x,y,w,h] = viewBox;
-      viewBox = [x+dx*w,y+dy*h,w,h]; applyViewBox();
-    });
-    document.querySelector("header").append(control);
-  }
   nodes.forEach(node => {
     const id = node.dataset.id;
     node.setAttribute("role", "button");
@@ -887,7 +774,7 @@ function renderTemporalTicks() {
     { date: RITMOS_MARCAS.llegada, label: "21 sep · llegada a Uruguay" },
     { date: "2026-09-29", label: "29 sep · entrevistas" },
     { date: RITMOS_MARCAS.buenosAiresDesde, label: "29 nov–4 dic · Buenos Aires" },
-    { date: temporalData.corte, label: "7 dic" },
+    { date: temporalData.corte, label: new Intl.DateTimeFormat("es-ES", {day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(temporalData.corte + "T00:00:00Z")).replace(/\.$/, "") },
   ];
   container.replaceChildren();
   const milestones = document.querySelector("#temporal-milestones");
@@ -1142,6 +1029,7 @@ function applyTemporalProjection(date, animate = false) {
     node.classList.toggle("temporal-preexisting", Boolean(state?.preexistente));
     node.classList.toggle("temporal-uncertain", Boolean(state && state.precision !== "exacta" && state.precision !== "preexistente"));
     TEMPORAL_NODE_STATES.forEach(name => node.classList.toggle(`temporal-node-${name}`, state?.estado === name));
+    node.classList.toggle("temporal-interview-completed", Boolean(state?.entrevista));
     if (state) {
       node.dataset.temporalState = state.estado;
       const marker = ensureTemporalMarker(node);
@@ -1179,7 +1067,8 @@ function applyTemporalProjection(date, animate = false) {
     localStorage.removeItem("cartografia-publica-selection");
     closeDetail();
   } else if (selectedId && panel.classList.contains("open")) {
-    showPublicFicha(selectedId);
+    if (renderPublicFicha) showPublicFicha(selectedId);
+    else { const scroll = detail.scrollTop; selectNode(selectedId); detail.scrollTop = scroll; }
   }
   refreshActiveExploration();
   if (animate && previousDate && date > previousDate) flashTemporalEvents(temporalProjection);
@@ -1890,7 +1779,7 @@ function clearHighlight() {
 
 function fichaActions(id) {
   const actionRow = document.createElement("div");
-  if (temporalMode && document.documentElement.classList.contains("dmp-embedded")) return actionRow;
+  if (temporalMode) return actionRow;
   const immediate = document.createElement("button");
   immediate.textContent = "Explorar un actor";
   immediate.addEventListener("click", () => setExplorationMode("immediate"));
@@ -2074,7 +1963,7 @@ function toggleTheme() {
 function applyTheme(theme) {
   document.body.classList.toggle("theme-light", theme === "light");
   document.body.dataset.theme = theme;
-  localStorage.setItem("cartografia-publica-theme", theme);
+  localStorage.setItem("cartografia-web-theme-v1", theme);
   const button = document.querySelector("#theme-light");
   button.setAttribute("aria-checked", String(theme === "light"));
   button.querySelector(".theme-name").textContent = theme === "light" ? "Tema claro" : "Tema nocturno";
@@ -2447,6 +2336,15 @@ function installPresentationControls() {
   mapTools.innerHTML = '<summary>Mapa</summary><div class="map-tools-controls"></div>';
   const mapToolsControls = mapTools.querySelector(".map-tools-controls");
   mapToolsControls.append(zoom, document.querySelector("#fit"), reset, document.querySelector("#all"));
+  const panControls = document.createElement("div"); panControls.className = "dmp-pan-controls";
+  panControls.setAttribute("role", "group"); panControls.setAttribute("aria-label", "Desplazar mapa");
+  for (const [direction, dx, dy, symbol, label] of [["left",-.15,0,"←","Izquierda"],["up",0,-.15,"↑","Arriba"],["down",0,.15,"↓","Abajo"],["right",.15,0,"→","Derecha"]]) {
+    const control = document.createElement("button"); control.type="button"; control.id="pan-"+direction;
+    control.textContent=symbol; control.setAttribute("aria-label", "Desplazar hacia " + label.toLowerCase());
+    control.addEventListener("click", () => { const [x,y,w,h]=viewBox; viewBox=[x+dx*w,y+dy*h,w,h]; applyViewBox(); });
+    panControls.append(control);
+  }
+  mapToolsControls.append(panControls);
   tools.append(modes, mapTools);
   const explorer = document.querySelector("#mode-control");
   const filters = document.createElement("details"); filters.className="presentation-filters"; filters.hidden = true;
@@ -2480,4 +2378,22 @@ function syncPresentationZoom(){
   const value=Math.max(100,Math.round(100*zoomFitWidth()/viewBox[2]));
   slider.value=String(Math.min(700,value));
   document.querySelector("#zoom-percent").textContent=`${value}%`;
+}
+
+
+function installStandaloneMapKey() {
+  const map = document.querySelector("main"), legend = document.querySelector("#dmp-map-key");
+  if (!map || !legend) return;
+  legend.open = map.clientWidth >= 900;
+  const layout = () => {
+    const mode = map.clientWidth >= 900 ? "side" : "stack";
+    if (map.dataset.dmpKeyLayout !== mode) map.dataset.dmpKeyLayout = mode;
+  };
+  layout();
+  legend.addEventListener("toggle", layout);
+  if ("ResizeObserver" in window) new ResizeObserver(layout).observe(map);
+  window.addEventListener("resize", layout);
+  const mode = document.querySelector("#display-mode");
+  const sync = () => { legend.querySelector(".dmp-map-key-temporal").hidden = mode.value !== "temporal"; };
+  mode.addEventListener("change", sync); sync();
 }
