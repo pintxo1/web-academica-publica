@@ -238,7 +238,7 @@ function initialize() {
   mapCountLabel = [...svg.querySelectorAll("text")].find(text => /^\d+ nodos · \d+ relaciones$/.test(text.textContent.trim())) || null;
   updateMapCountLabel(consolidated.nodos.length, consolidated.aristas.length);
   for (const node of nodes) node.tabIndex = 0;
-  applyTheme(localStorage.getItem("cartografia-web-theme-v1") || "light");
+  applyTheme(localStorage.getItem("cartografia-web-theme-v1") || "light"); document.documentElement.classList.add("dmp-theme-ready");
   applyViewBox();
   bindInteractions();
   installConsolidatedControls();

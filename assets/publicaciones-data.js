@@ -62,7 +62,7 @@ window.DMP_PUBLICACIONES = [
     "pdf": "https://hdl.handle.net/20.500.14468/34202",
     "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
     "note": "La copia PDF conserva la maquetación anticipada, con subtítulo «La comunicación científica como traducción relacional» y DOI 10.29112/ruae.v11i1.2638.",
-    "thumbnail": false
+    "thumbnail": true
   },
   {
     "id": "pan-ateneo",
@@ -95,7 +95,7 @@ window.DMP_PUBLICACIONES = [
     "publisher": "https://doi.org/10.5944/empiria.44808",
     "pdf": "https://hdl.handle.net/20.500.14468/32853",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "thumbnail": false
+    "thumbnail": true
   },
   {
     "id": "cuando-pan",
